@@ -2,42 +2,58 @@
   "repositories": [
     {
       "repository": "ermaozi/get_subscribe",
-      "stars": 9562,
+      "stars": 9566,
       "forks": 684,
-      "extracted_nodes": 674,
-      "valid_nodes": 255,
+      "extracted_nodes": 691,
+      "valid_nodes": 257,
       "quality_score": 100
     },
     {
       "repository": "MohammadBahemmat/V2ray-Collector",
       "stars": 98,
       "forks": 84,
-      "extracted_nodes": 653,
-      "valid_nodes": 72,
+      "extracted_nodes": 500,
+      "valid_nodes": 29,
       "quality_score": 100
     },
     {
       "repository": "hello-world-1989/cn-news",
-      "stars": 681,
+      "stars": 683,
       "forks": 32,
       "extracted_nodes": 14,
       "valid_nodes": 6,
       "quality_score": 100
     },
     {
+      "repository": "mohamadfg-dev/telegram-v2ray-configs-collector",
+      "stars": 99,
+      "forks": 8,
+      "extracted_nodes": 376,
+      "valid_nodes": 24,
+      "quality_score": 88.0
+    },
+    {
       "repository": "marshall888666/free_clash_subscribe",
       "stars": 24,
       "forks": 2,
-      "extracted_nodes": 57,
+      "extracted_nodes": 69,
       "valid_nodes": 13,
       "quality_score": 61.2
+    },
+    {
+      "repository": "Leechuihui/FreeHarbor",
+      "stars": 2,
+      "forks": 0,
+      "extracted_nodes": 412,
+      "valid_nodes": 262,
+      "quality_score": 41.6
     },
     {
       "repository": "rrzt/get_subscribe",
       "stars": 0,
       "forks": 0,
       "extracted_nodes": 48,
-      "valid_nodes": 9,
+      "valid_nodes": 6,
       "quality_score": 40.0
     },
     {
@@ -49,31 +65,31 @@
       "quality_score": 40.0
     },
     {
-      "repository": "dioedh/github-sni-bypass",
-      "stars": 4,
+      "repository": "tizizhinan/tizi",
+      "stars": 8,
       "forks": 0,
       "extracted_nodes": 0,
       "valid_nodes": 0,
-      "quality_score": 3.2
+      "quality_score": 6.4
     },
     {
-      "repository": "nichecer/v2ray-node-share",
-      "stars": 3,
-      "forks": 0,
-      "extracted_nodes": 29,
+      "repository": "oplopo/Warp-config-ip-Hiddify-",
+      "stars": 5,
+      "forks": 1,
+      "extracted_nodes": 1,
       "valid_nodes": 0,
-      "quality_score": 2.4
+      "quality_score": 5.0
     },
     {
-      "repository": "dongyu23/ACL4SSR-Luyuyun-Liangxin",
-      "stars": 2,
+      "repository": "hanzili/cbp-1313-section301-duty-drawback-cli",
+      "stars": 0,
       "forks": 0,
       "extracted_nodes": 0,
       "valid_nodes": 0,
-      "quality_score": 1.6
+      "quality_score": 0.0
     },
     {
-      "repository": "nodesire7/60s",
+      "repository": "fastcat920/FC-Pass",
       "stars": 0,
       "forks": 0,
       "extracted_nodes": 0,
@@ -81,5 +97,5 @@
       "quality_score": 0.0
     }
   ],
-  "updated_at": "2026-11-30 04:57:27"
+  "updated_at": "2026-11-30 20:37:02"
 }
