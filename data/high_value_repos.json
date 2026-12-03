@@ -11977,318 +11977,6 @@
       "last_nodes_update": "2026-11-04T03:47:37.579692Z"
     },
     {
-      "repository": "meroseem/acaesub",
-      "stars": 3,
-      "forks": 0,
-      "extracted_nodes": 1559,
-      "valid_nodes": 0,
-      "quality_score": 0.0,
-      "node_files": [
-        {
-          "path": "output/by-country/clash-AE.yaml",
-          "node_count": 3,
-          "last_checked": "2026-10-03T09:30:44.690225Z",
-          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-AE.yaml"
-        },
-        {
-          "path": "output/by-country/clash-AT.yaml",
-          "node_count": 1,
-          "last_checked": "2026-10-03T09:30:44.782105Z",
-          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-AT.yaml"
-        },
-        {
-          "path": "output/by-country/clash-AU.yaml",
-          "node_count": 1,
-          "last_checked": "2026-10-03T09:30:44.872765Z",
-          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-AU.yaml"
-        },
-        {
-          "path": "output/by-country/clash-BG.yaml",
-          "node_count": 4,
-          "last_checked": "2026-10-03T09:30:44.957910Z",
-          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-BG.yaml"
-        },
-        {
-          "path": "output/by-country/clash-BR.yaml",
-          "node_count": 1,
-          "last_checked": "2026-10-03T09:30:45.045415Z",
-          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-BR.yaml"
-        },
-        {
-          "path": "output/by-country/clash-BY.yaml",
-          "node_count": 1,
-          "last_checked": "2026-10-03T09:30:45.118327Z",
-          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-BY.yaml"
-        },
-        {
-          "path": "output/by-country/clash-CA.yaml",
-          "node_count": 23,
-          "last_checked": "2026-10-03T09:30:45.217874Z",
-          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-CA.yaml"
-        },
-        {
-          "path": "output/by-country/clash-CH.yaml",
-          "node_count": 2,
-          "last_checked": "2026-10-03T09:30:45.304131Z",
-          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-CH.yaml"
-        },
-        {
-          "path": "output/by-country/clash-CL.yaml",
-          "node_count": 8,
-          "last_checked": "2026-10-03T09:30:45.390249Z",
-          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-CL.yaml"
-        },
-        {
-          "path": "output/by-country/clash-CO.yaml",
-          "node_count": 1,
-          "last_checked": "2026-10-03T09:30:45.480149Z",
-          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-CO.yaml"
-        },
-        {
-          "path": "output/by-country/clash-CY.yaml",
-          "node_count": 1,
-          "last_checked": "2026-10-03T09:30:45.568339Z",
-          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-CY.yaml"
-        },
-        {
-          "path": "output/by-country/clash-CZ.yaml",
-          "node_count": 1,
-          "last_checked": "2026-10-03T09:30:45.649835Z",
-          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-CZ.yaml"
-        },
-        {
-          "path": "output/by-country/clash-DE.yaml",
-          "node_count": 29,
-          "last_checked": "2026-10-03T09:30:45.775603Z",
-          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-DE.yaml"
-        },
-        {
-          "path": "output/by-country/clash-EE.yaml",
-          "node_count": 3,
-          "last_checked": "2026-10-03T09:30:45.863904Z",
-          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-EE.yaml"
-        },
-        {
-          "path": "output/by-country/clash-ES.yaml",
-          "node_count": 7,
-          "last_checked": "2026-10-03T09:30:45.947224Z",
-          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-ES.yaml"
-        },
-        {
-          "path": "output/by-country/clash-FI.yaml",
-          "node_count": 3,
-          "last_checked": "2026-10-03T09:30:46.033572Z",
-          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-FI.yaml"
-        },
-        {
-          "path": "output/by-country/clash-FR.yaml",
-          "node_count": 17,
-          "last_checked": "2026-10-03T09:30:46.138527Z",
-          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-FR.yaml"
-        },
-        {
-          "path": "output/by-country/clash-GB.yaml",
-          "node_count": 17,
-          "last_checked": "2026-10-03T09:30:46.232067Z",
-          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-GB.yaml"
-        },
-        {
-          "path": "output/by-country/clash-GR.yaml",
-          "node_count": 1,
-          "last_checked": "2026-10-03T09:30:46.319000Z",
-          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-GR.yaml"
-        },
-        {
-          "path": "output/by-country/clash-HK.yaml",
-          "node_count": 11,
-          "last_checked": "2026-10-03T09:30:46.402667Z",
-          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-HK.yaml"
-        },
-        {
-          "path": "output/by-country/clash-ID.yaml",
-          "node_count": 3,
-          "last_checked": "2026-10-03T09:30:46.484556Z",
-          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-ID.yaml"
-        },
-        {
-          "path": "output/by-country/clash-IL.yaml",
-          "node_count": 2,
-          "last_checked": "2026-10-03T09:30:46.565493Z",
-          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-IL.yaml"
-        },
-        {
-          "path": "output/by-country/clash-IN.yaml",
-          "node_count": 1,
-          "last_checked": "2026-10-03T09:30:46.657543Z",
-          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-IN.yaml"
-        },
-        {
-          "path": "output/by-country/clash-IQ.yaml",
-          "node_count": 1,
-          "last_checked": "2026-10-03T09:30:46.745059Z",
-          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-IQ.yaml"
-        },
-        {
-          "path": "output/by-country/clash-IT.yaml",
-          "node_count": 8,
-          "last_checked": "2026-10-03T09:30:46.822488Z",
-          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-IT.yaml"
-        },
-        {
-          "path": "output/by-country/clash-JP.yaml",
-          "node_count": 23,
-          "last_checked": "2026-10-03T09:30:46.926640Z",
-          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-JP.yaml"
-        },
-        {
-          "path": "output/by-country/clash-KR.yaml",
-          "node_count": 14,
-          "last_checked": "2026-10-03T09:30:47.019036Z",
-          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-KR.yaml"
-        },
-        {
-          "path": "output/by-country/clash-LK.yaml",
-          "node_count": 1,
-          "last_checked": "2026-10-03T09:30:47.093210Z",
-          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-LK.yaml"
-        },
-        {
-          "path": "output/by-country/clash-LU.yaml",
-          "node_count": 2,
-          "last_checked": "2026-10-03T09:30:47.182797Z",
-          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-LU.yaml"
-        },
-        {
-          "path": "output/by-country/clash-MY.yaml",
-          "node_count": 1,
-          "last_checked": "2026-10-03T09:30:47.255898Z",
-          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-MY.yaml"
-        },
-        {
-          "path": "output/by-country/clash-NL.yaml",
-          "node_count": 63,
-          "last_checked": "2026-10-03T09:30:47.386731Z",
-          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-NL.yaml"
-        },
-        {
-          "path": "output/by-country/clash-PH.yaml",
-          "node_count": 1,
-          "last_checked": "2026-10-03T09:30:47.464223Z",
-          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-PH.yaml"
-        },
-        {
-          "path": "output/by-country/clash-PL.yaml",
-          "node_count": 10,
-          "last_checked": "2026-10-03T09:30:47.541220Z",
-          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-PL.yaml"
-        },
-        {
-          "path": "output/by-country/clash-RO.yaml",
-          "node_count": 3,
-          "last_checked": "2026-10-03T09:30:47.618033Z",
-          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-RO.yaml"
-        },
-        {
-          "path": "output/by-country/clash-RS.yaml",
-          "node_count": 1,
-          "last_checked": "2026-10-03T09:30:47.700996Z",
-          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-RS.yaml"
-        },
-        {
-          "path": "output/by-country/clash-RU.yaml",
-          "node_count": 3,
-          "last_checked": "2026-10-03T09:30:47.783246Z",
-          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-RU.yaml"
-        },
-        {
-          "path": "output/by-country/clash-SE.yaml",
-          "node_count": 6,
-          "last_checked": "2026-10-03T09:30:47.860626Z",
-          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-SE.yaml"
-        },
-        {
-          "path": "output/by-country/clash-SG.yaml",
-          "node_count": 24,
-          "last_checked": "2026-10-03T09:30:47.965062Z",
-          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-SG.yaml"
-        },
-        {
-          "path": "output/by-country/clash-TH.yaml",
-          "node_count": 1,
-          "last_checked": "2026-10-03T09:30:48.051933Z",
-          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-TH.yaml"
-        },
-        {
-          "path": "output/by-country/clash-TW.yaml",
-          "node_count": 3,
-          "last_checked": "2026-10-03T09:30:48.135112Z",
-          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-TW.yaml"
-        },
-        {
-          "path": "output/by-country/clash-US.yaml",
-          "node_count": 267,
-          "last_checked": "2026-10-03T09:30:48.421392Z",
-          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-US.yaml"
-        },
-        {
-          "path": "output/by-country/clash-ZA.yaml",
-          "node_count": 3,
-          "last_checked": "2026-10-03T09:30:48.507221Z",
-          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-ZA.yaml"
-        },
-        {
-          "path": "output/clash.yaml",
-          "node_count": 500,
-          "last_checked": "2026-10-03T09:30:49.041025Z",
-          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/clash.yaml"
-        },
-        {
-          "path": "output/residential-by-country/clash-TR.yaml",
-          "node_count": 1,
-          "last_checked": "2026-10-03T09:30:49.111997Z",
-          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/residential-by-country/clash-TR.yaml"
-        },
-        {
-          "path": "output/residential-by-country/clash-TW.yaml",
-          "node_count": 1,
-          "last_checked": "2026-10-03T09:30:49.192410Z",
-          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/residential-by-country/clash-TW.yaml"
-        },
-        {
-          "path": "output/residential-by-country/clash-US.yaml",
-          "node_count": 1,
-          "last_checked": "2026-10-03T09:30:49.276626Z",
-          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/residential-by-country/clash-US.yaml"
-        },
-        {
-          "path": "output/residential-clash.yaml",
-          "node_count": 3,
-          "last_checked": "2026-10-03T09:30:49.357197Z",
-          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/residential-clash.yaml"
-        },
-        {
-          "path": "output/residential.txt",
-          "node_count": 3,
-          "last_checked": "2026-10-03T09:30:49.524039Z",
-          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/residential.txt"
-        },
-        {
-          "path": "output/singbox.json",
-          "node_count": 1,
-          "last_checked": "2026-10-03T09:30:49.637925Z",
-          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/singbox.json"
-        },
-        {
-          "path": "output/v2ray.txt",
-          "node_count": 579,
-          "last_checked": "2026-10-03T09:30:49.750619Z",
-          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/v2ray.txt"
-        }
-      ],
-      "last_full_scan": "2026-10-03T09:30:53.358674Z",
-      "last_nodes_update": "2026-10-03T09:30:53.358703Z"
-    },
-    {
       "repository": "bily1258-design/beimi",
       "stars": 1,
       "forks": 0,
@@ -12365,6 +12053,270 @@
       ],
       "last_full_scan": "2026-09-15T02:18:26.756219Z",
       "last_nodes_update": "2026-09-15T02:18:26.756223Z"
+    },
+    {
+      "repository": "meroseem/acaesub",
+      "stars": 8,
+      "forks": 1,
+      "extracted_nodes": 1339,
+      "valid_nodes": 0,
+      "quality_score": 0.0,
+      "node_files": [
+        {
+          "path": "output/by-country/clash-AE.yaml",
+          "node_count": 5,
+          "last_checked": "2026-12-03T17:37:21.324165Z",
+          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-AE.yaml"
+        },
+        {
+          "path": "output/by-country/clash-AT.yaml",
+          "node_count": 3,
+          "last_checked": "2026-12-03T17:37:21.465291Z",
+          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-AT.yaml"
+        },
+        {
+          "path": "output/by-country/clash-BG.yaml",
+          "node_count": 1,
+          "last_checked": "2026-12-03T17:37:21.606896Z",
+          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-BG.yaml"
+        },
+        {
+          "path": "output/by-country/clash-BR.yaml",
+          "node_count": 1,
+          "last_checked": "2026-12-03T17:37:21.733106Z",
+          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-BR.yaml"
+        },
+        {
+          "path": "output/by-country/clash-BY.yaml",
+          "node_count": 1,
+          "last_checked": "2026-12-03T17:37:21.868629Z",
+          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-BY.yaml"
+        },
+        {
+          "path": "output/by-country/clash-CA.yaml",
+          "node_count": 15,
+          "last_checked": "2026-12-03T17:37:22.023776Z",
+          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-CA.yaml"
+        },
+        {
+          "path": "output/by-country/clash-CH.yaml",
+          "node_count": 11,
+          "last_checked": "2026-12-03T17:37:22.153628Z",
+          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-CH.yaml"
+        },
+        {
+          "path": "output/by-country/clash-DE.yaml",
+          "node_count": 23,
+          "last_checked": "2026-12-03T17:37:22.291859Z",
+          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-DE.yaml"
+        },
+        {
+          "path": "output/by-country/clash-EE.yaml",
+          "node_count": 1,
+          "last_checked": "2026-12-03T17:37:22.422787Z",
+          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-EE.yaml"
+        },
+        {
+          "path": "output/by-country/clash-EG.yaml",
+          "node_count": 1,
+          "last_checked": "2026-12-03T17:37:22.565900Z",
+          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-EG.yaml"
+        },
+        {
+          "path": "output/by-country/clash-ES.yaml",
+          "node_count": 2,
+          "last_checked": "2026-12-03T17:37:22.723266Z",
+          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-ES.yaml"
+        },
+        {
+          "path": "output/by-country/clash-FI.yaml",
+          "node_count": 4,
+          "last_checked": "2026-12-03T17:37:22.864204Z",
+          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-FI.yaml"
+        },
+        {
+          "path": "output/by-country/clash-FR.yaml",
+          "node_count": 28,
+          "last_checked": "2026-12-03T17:37:23.005400Z",
+          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-FR.yaml"
+        },
+        {
+          "path": "output/by-country/clash-GB.yaml",
+          "node_count": 16,
+          "last_checked": "2026-12-03T17:37:23.149771Z",
+          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-GB.yaml"
+        },
+        {
+          "path": "output/by-country/clash-HK.yaml",
+          "node_count": 13,
+          "last_checked": "2026-12-03T17:37:23.284533Z",
+          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-HK.yaml"
+        },
+        {
+          "path": "output/by-country/clash-IL.yaml",
+          "node_count": 1,
+          "last_checked": "2026-12-03T17:37:23.425665Z",
+          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-IL.yaml"
+        },
+        {
+          "path": "output/by-country/clash-IN.yaml",
+          "node_count": 3,
+          "last_checked": "2026-12-03T17:37:23.552669Z",
+          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-IN.yaml"
+        },
+        {
+          "path": "output/by-country/clash-IT.yaml",
+          "node_count": 13,
+          "last_checked": "2026-12-03T17:37:23.675359Z",
+          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-IT.yaml"
+        },
+        {
+          "path": "output/by-country/clash-JP.yaml",
+          "node_count": 28,
+          "last_checked": "2026-12-03T17:37:23.811959Z",
+          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-JP.yaml"
+        },
+        {
+          "path": "output/by-country/clash-KR.yaml",
+          "node_count": 7,
+          "last_checked": "2026-12-03T17:37:24.036825Z",
+          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-KR.yaml"
+        },
+        {
+          "path": "output/by-country/clash-LK.yaml",
+          "node_count": 1,
+          "last_checked": "2026-12-03T17:37:24.177544Z",
+          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-LK.yaml"
+        },
+        {
+          "path": "output/by-country/clash-MD.yaml",
+          "node_count": 1,
+          "last_checked": "2026-12-03T17:37:24.315054Z",
+          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-MD.yaml"
+        },
+        {
+          "path": "output/by-country/clash-MY.yaml",
+          "node_count": 1,
+          "last_checked": "2026-12-03T17:37:24.456265Z",
+          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-MY.yaml"
+        },
+        {
+          "path": "output/by-country/clash-NL.yaml",
+          "node_count": 49,
+          "last_checked": "2026-12-03T17:37:24.610589Z",
+          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-NL.yaml"
+        },
+        {
+          "path": "output/by-country/clash-NO.yaml",
+          "node_count": 1,
+          "last_checked": "2026-12-03T17:37:24.746079Z",
+          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-NO.yaml"
+        },
+        {
+          "path": "output/by-country/clash-PL.yaml",
+          "node_count": 10,
+          "last_checked": "2026-12-03T17:37:24.883764Z",
+          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-PL.yaml"
+        },
+        {
+          "path": "output/by-country/clash-RO.yaml",
+          "node_count": 1,
+          "last_checked": "2026-12-03T17:37:25.013899Z",
+          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-RO.yaml"
+        },
+        {
+          "path": "output/by-country/clash-RU.yaml",
+          "node_count": 4,
+          "last_checked": "2026-12-03T17:37:25.154340Z",
+          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-RU.yaml"
+        },
+        {
+          "path": "output/by-country/clash-SC.yaml",
+          "node_count": 2,
+          "last_checked": "2026-12-03T17:37:25.287962Z",
+          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-SC.yaml"
+        },
+        {
+          "path": "output/by-country/clash-SE.yaml",
+          "node_count": 7,
+          "last_checked": "2026-12-03T17:37:25.426905Z",
+          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-SE.yaml"
+        },
+        {
+          "path": "output/by-country/clash-SG.yaml",
+          "node_count": 25,
+          "last_checked": "2026-12-03T17:37:25.647686Z",
+          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-SG.yaml"
+        },
+        {
+          "path": "output/by-country/clash-TW.yaml",
+          "node_count": 2,
+          "last_checked": "2026-12-03T17:37:25.796800Z",
+          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-TW.yaml"
+        },
+        {
+          "path": "output/by-country/clash-US.yaml",
+          "node_count": 162,
+          "last_checked": "2026-12-03T17:37:26.000384Z",
+          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-US.yaml"
+        },
+        {
+          "path": "output/by-country/clash-VN.yaml",
+          "node_count": 1,
+          "last_checked": "2026-12-03T17:37:26.135242Z",
+          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-VN.yaml"
+        },
+        {
+          "path": "output/by-country/clash-ZA.yaml",
+          "node_count": 2,
+          "last_checked": "2026-12-03T17:37:26.267168Z",
+          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/by-country/clash-ZA.yaml"
+        },
+        {
+          "path": "output/clash.yaml",
+          "node_count": 449,
+          "last_checked": "2026-12-03T17:37:26.630260Z",
+          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/clash.yaml"
+        },
+        {
+          "path": "output/residential-by-country/clash-HK.yaml",
+          "node_count": 1,
+          "last_checked": "2026-12-03T17:37:26.762591Z",
+          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/residential-by-country/clash-HK.yaml"
+        },
+        {
+          "path": "output/residential-by-country/clash-TR.yaml",
+          "node_count": 1,
+          "last_checked": "2026-12-03T17:37:26.917543Z",
+          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/residential-by-country/clash-TR.yaml"
+        },
+        {
+          "path": "output/residential-by-country/clash-US.yaml",
+          "node_count": 1,
+          "last_checked": "2026-12-03T17:37:27.168374Z",
+          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/residential-by-country/clash-US.yaml"
+        },
+        {
+          "path": "output/residential-clash.yaml",
+          "node_count": 3,
+          "last_checked": "2026-12-03T17:37:27.284135Z",
+          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/residential-clash.yaml"
+        },
+        {
+          "path": "output/residential.txt",
+          "node_count": 3,
+          "last_checked": "2026-12-03T17:37:27.644025Z",
+          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/residential.txt"
+        },
+        {
+          "path": "output/v2ray.txt",
+          "node_count": 449,
+          "last_checked": "2026-12-03T17:37:28.493287Z",
+          "url": "https://raw.githubusercontent.com/meroseem/acaesub/main/output/v2ray.txt"
+        }
+      ],
+      "last_full_scan": "2026-12-03T17:37:31.597730Z",
+      "last_nodes_update": "2026-12-03T17:37:31.597756Z"
     },
     {
       "repository": "spincat/SmartProxyPipeline",
@@ -14833,7 +14785,7 @@
       "last_nodes_update": "2026-08-15T04:19:48.979177Z"
     }
   ],
-  "updated_at": "2026-12-02 13:22:16",
+  "updated_at": "2026-12-03 17:37:31",
   "total_whitelisted_repos": 64,
-  "total_cached_nodes": 69142
+  "total_cached_nodes": 68922
 }
