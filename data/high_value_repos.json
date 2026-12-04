@@ -12847,30 +12847,6 @@
       "last_nodes_update": "2026-11-04T03:47:37.579666Z"
     },
     {
-      "repository": "lanzm/MetaFetch",
-      "stars": 56,
-      "forks": 9,
-      "extracted_nodes": 765,
-      "valid_nodes": 0,
-      "quality_score": 0.0,
-      "node_files": [
-        {
-          "path": "list.meta.yml",
-          "node_count": 500,
-          "last_checked": "2026-11-14T11:05:16.632086Z",
-          "url": "https://raw.githubusercontent.com/lanzm/MetaFetch/master/list.meta.yml"
-        },
-        {
-          "path": "list.txt",
-          "node_count": 505,
-          "last_checked": "2026-11-14T11:05:16.783253Z",
-          "url": "https://raw.githubusercontent.com/lanzm/MetaFetch/master/list.txt"
-        }
-      ],
-      "last_full_scan": "2026-11-14T11:05:18.148586Z",
-      "last_nodes_update": "2026-11-14T11:05:18.148590Z"
-    },
-    {
       "repository": "ermaozi/get_subscribe",
       "stars": 9575,
       "forks": 684,
@@ -13103,48 +13079,6 @@
       ],
       "last_full_scan": "2026-11-20T22:25:39.929439Z",
       "last_nodes_update": "2026-11-20T22:25:39.929443Z"
-    },
-    {
-      "repository": "kooker/FreeSubsCheck",
-      "stars": 448,
-      "forks": 59,
-      "extracted_nodes": 665,
-      "valid_nodes": 0,
-      "quality_score": 0.0,
-      "node_files": [
-        {
-          "path": "all.yaml",
-          "node_count": 1,
-          "last_checked": "2026-10-31T10:01:07.400999Z",
-          "url": "https://raw.githubusercontent.com/kooker/FreeSubsCheck/main/all.yaml"
-        },
-        {
-          "path": "base64.txt",
-          "node_count": 1,
-          "last_checked": "2026-10-31T10:01:07.559158Z",
-          "url": "https://raw.githubusercontent.com/kooker/FreeSubsCheck/main/base64.txt"
-        },
-        {
-          "path": "byxiaoxi.txt",
-          "node_count": 2,
-          "last_checked": "2026-10-31T10:01:07.733657Z",
-          "url": "https://raw.githubusercontent.com/kooker/FreeSubsCheck/main/byxiaoxi.txt"
-        },
-        {
-          "path": "kooker.jp.txt",
-          "node_count": 676,
-          "last_checked": "2026-10-31T10:01:07.893679Z",
-          "url": "https://raw.githubusercontent.com/kooker/FreeSubsCheck/main/kooker.jp.txt"
-        },
-        {
-          "path": "mihomo.yaml",
-          "node_count": 1,
-          "last_checked": "2026-10-31T10:01:08.058554Z",
-          "url": "https://raw.githubusercontent.com/kooker/FreeSubsCheck/main/mihomo.yaml"
-        }
-      ],
-      "last_full_scan": "2026-10-31T10:01:11.895488Z",
-      "last_nodes_update": "2026-10-31T10:01:11.895515Z"
     },
     {
       "repository": "qjlxg/one",
@@ -13421,6 +13355,36 @@
       ],
       "last_full_scan": "2026-11-18T22:47:08.850281Z",
       "last_nodes_update": "2026-11-18T22:47:08.850308Z"
+    },
+    {
+      "repository": "kooker/FreeSubsCheck",
+      "stars": 535,
+      "forks": 65,
+      "extracted_nodes": 546,
+      "valid_nodes": 0,
+      "quality_score": 0.0,
+      "node_files": [
+        {
+          "path": "base64.txt",
+          "node_count": 8,
+          "last_checked": "2026-12-04T10:01:48.711092Z",
+          "url": "https://raw.githubusercontent.com/kooker/FreeSubsCheck/main/base64.txt"
+        },
+        {
+          "path": "byxiaoxi.txt",
+          "node_count": 2,
+          "last_checked": "2026-12-04T10:01:48.771112Z",
+          "url": "https://raw.githubusercontent.com/kooker/FreeSubsCheck/main/byxiaoxi.txt"
+        },
+        {
+          "path": "kooker.jp.txt",
+          "node_count": 547,
+          "last_checked": "2026-12-04T10:01:48.839016Z",
+          "url": "https://raw.githubusercontent.com/kooker/FreeSubsCheck/main/kooker.jp.txt"
+        }
+      ],
+      "last_full_scan": "2026-12-04T10:01:56.799640Z",
+      "last_nodes_update": "2026-12-04T10:01:56.799674Z"
     },
     {
       "repository": "sdise/vpngate",
@@ -14311,6 +14275,30 @@
       "last_nodes_update": "2026-10-11T23:18:08.515002Z"
     },
     {
+      "repository": "lanzm/MetaFetch",
+      "stars": 65,
+      "forks": 10,
+      "extracted_nodes": 232,
+      "valid_nodes": 0,
+      "quality_score": 0.0,
+      "node_files": [
+        {
+          "path": "list.meta.yml",
+          "node_count": 123,
+          "last_checked": "2026-12-04T10:01:49.931968Z",
+          "url": "https://raw.githubusercontent.com/lanzm/MetaFetch/master/list.meta.yml"
+        },
+        {
+          "path": "list.txt",
+          "node_count": 117,
+          "last_checked": "2026-12-04T10:01:50.041719Z",
+          "url": "https://raw.githubusercontent.com/lanzm/MetaFetch/master/list.txt"
+        }
+      ],
+      "last_full_scan": "2026-12-04T10:01:56.799747Z",
+      "last_nodes_update": "2026-12-04T10:01:56.799754Z"
+    },
+    {
       "repository": "peasoft/NoMoreWalls",
       "stars": 3353,
       "forks": 534,
@@ -14785,7 +14773,7 @@
       "last_nodes_update": "2026-08-15T04:19:48.979177Z"
     }
   ],
-  "updated_at": "2026-12-03 17:37:31",
+  "updated_at": "2026-12-04 10:01:56",
   "total_whitelisted_repos": 64,
-  "total_cached_nodes": 68922
+  "total_cached_nodes": 68270
 }
