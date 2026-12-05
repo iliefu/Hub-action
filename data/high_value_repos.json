@@ -12931,78 +12931,6 @@
       "last_nodes_update": "2026-06-30T17:48:46.673434Z"
     },
     {
-      "repository": "MohammadBahemmat/V2ray-Collector",
-      "stars": 97,
-      "forks": 83,
-      "extracted_nodes": 730,
-      "valid_nodes": 0,
-      "quality_score": 0.0,
-      "node_files": [
-        {
-          "path": "Tested.txt",
-          "node_count": 174,
-          "last_checked": "2026-11-27T23:48:44.577451Z",
-          "url": "https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/main/Tested.txt"
-        },
-        {
-          "path": "all_servers.txt",
-          "node_count": 649,
-          "last_checked": "2026-11-27T23:48:44.737576Z",
-          "url": "https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/main/all_servers.txt"
-        },
-        {
-          "path": "servers/hysteria2_servers.txt",
-          "node_count": 2,
-          "last_checked": "2026-11-27T23:48:46.053134Z",
-          "url": "https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/main/servers/hysteria2_servers.txt"
-        },
-        {
-          "path": "servers/hysteria_servers.txt",
-          "node_count": 18,
-          "last_checked": "2026-11-27T23:48:46.186160Z",
-          "url": "https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/main/servers/hysteria_servers.txt"
-        },
-        {
-          "path": "servers/ss_servers.txt",
-          "node_count": 127,
-          "last_checked": "2026-11-27T23:48:46.595630Z",
-          "url": "https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/main/servers/ss_servers.txt"
-        },
-        {
-          "path": "servers/ssr_servers.txt",
-          "node_count": 29,
-          "last_checked": "2026-11-27T23:48:46.736214Z",
-          "url": "https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/main/servers/ssr_servers.txt"
-        },
-        {
-          "path": "servers/trojan_servers.txt",
-          "node_count": 46,
-          "last_checked": "2026-11-27T23:48:46.849700Z",
-          "url": "https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/main/servers/trojan_servers.txt"
-        },
-        {
-          "path": "servers/tuic_servers.txt",
-          "node_count": 14,
-          "last_checked": "2026-11-27T23:48:46.988532Z",
-          "url": "https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/main/servers/tuic_servers.txt"
-        },
-        {
-          "path": "servers/vless_servers.txt",
-          "node_count": 434,
-          "last_checked": "2026-11-27T23:48:47.152926Z",
-          "url": "https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/main/servers/vless_servers.txt"
-        },
-        {
-          "path": "servers/vmess_servers.txt",
-          "node_count": 42,
-          "last_checked": "2026-11-27T23:48:47.284269Z",
-          "url": "https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/main/servers/vmess_servers.txt"
-        }
-      ],
-      "last_full_scan": "2026-11-27T23:50:18.498467Z",
-      "last_nodes_update": "2026-11-27T23:50:18.498489Z"
-    },
-    {
       "repository": "alireza786786/Free-V2ray-Configs",
       "stars": 3,
       "forks": 0,
@@ -13079,6 +13007,78 @@
       ],
       "last_full_scan": "2026-11-20T22:25:39.929439Z",
       "last_nodes_update": "2026-11-20T22:25:39.929443Z"
+    },
+    {
+      "repository": "MohammadBahemmat/V2ray-Collector",
+      "stars": 100,
+      "forks": 84,
+      "extracted_nodes": 620,
+      "valid_nodes": 0,
+      "quality_score": 0.0,
+      "node_files": [
+        {
+          "path": "Tested.txt",
+          "node_count": 16,
+          "last_checked": "2026-12-05T05:03:42.682567Z",
+          "url": "https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/main/Tested.txt"
+        },
+        {
+          "path": "all_servers.txt",
+          "node_count": 727,
+          "last_checked": "2026-12-05T05:03:42.887335Z",
+          "url": "https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/main/all_servers.txt"
+        },
+        {
+          "path": "servers/hysteria2_servers.txt",
+          "node_count": 3,
+          "last_checked": "2026-12-05T05:03:44.332955Z",
+          "url": "https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/main/servers/hysteria2_servers.txt"
+        },
+        {
+          "path": "servers/hysteria_servers.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-05T05:03:44.502172Z",
+          "url": "https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/main/servers/hysteria_servers.txt"
+        },
+        {
+          "path": "servers/ss_servers.txt",
+          "node_count": 136,
+          "last_checked": "2026-12-05T05:03:45.051203Z",
+          "url": "https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/main/servers/ss_servers.txt"
+        },
+        {
+          "path": "servers/ssr_servers.txt",
+          "node_count": 4,
+          "last_checked": "2026-12-05T05:03:45.204696Z",
+          "url": "https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/main/servers/ssr_servers.txt"
+        },
+        {
+          "path": "servers/trojan_servers.txt",
+          "node_count": 10,
+          "last_checked": "2026-12-05T05:03:45.373087Z",
+          "url": "https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/main/servers/trojan_servers.txt"
+        },
+        {
+          "path": "servers/tuic_servers.txt",
+          "node_count": 2,
+          "last_checked": "2026-12-05T05:03:45.540593Z",
+          "url": "https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/main/servers/tuic_servers.txt"
+        },
+        {
+          "path": "servers/vless_servers.txt",
+          "node_count": 458,
+          "last_checked": "2026-12-05T05:03:45.720206Z",
+          "url": "https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/main/servers/vless_servers.txt"
+        },
+        {
+          "path": "servers/vmess_servers.txt",
+          "node_count": 120,
+          "last_checked": "2026-12-05T05:03:45.866554Z",
+          "url": "https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/main/servers/vmess_servers.txt"
+        }
+      ],
+      "last_full_scan": "2026-12-05T05:03:54.806175Z",
+      "last_nodes_update": "2026-12-05T05:03:54.806202Z"
     },
     {
       "repository": "qjlxg/one",
@@ -14773,7 +14773,7 @@
       "last_nodes_update": "2026-08-15T04:19:48.979177Z"
     }
   ],
-  "updated_at": "2026-12-04 20:02:00",
+  "updated_at": "2026-12-05 05:03:54",
   "total_whitelisted_repos": 64,
-  "total_cached_nodes": 68270
+  "total_cached_nodes": 68160
 }
