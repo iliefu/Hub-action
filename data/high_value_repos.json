@@ -11869,6 +11869,30 @@
       "last_nodes_update": "2026-12-02T13:22:16.336456Z"
     },
     {
+      "repository": "fanqiang123com/free-nodes",
+      "stars": 0,
+      "forks": 0,
+      "extracted_nodes": 2029,
+      "valid_nodes": 0,
+      "quality_score": 0.0,
+      "node_files": [
+        {
+          "path": "clash.yaml",
+          "node_count": 281,
+          "last_checked": "2026-12-06T22:31:12.692470Z",
+          "url": "https://raw.githubusercontent.com/fanqiang123com/free-nodes/main/clash.yaml"
+        },
+        {
+          "path": "v2ray.txt",
+          "node_count": 2178,
+          "last_checked": "2026-12-06T22:31:13.298711Z",
+          "url": "https://raw.githubusercontent.com/fanqiang123com/free-nodes/main/v2ray.txt"
+        }
+      ],
+      "last_full_scan": "2026-12-06T22:31:14.716472Z",
+      "last_nodes_update": "2026-12-06T22:31:14.716477Z"
+    },
+    {
       "repository": "Daizhouhui/CustomNode",
       "stars": 12,
       "forks": 1,
@@ -12905,6 +12929,30 @@
       ],
       "last_full_scan": "2026-12-02T13:22:16.336364Z",
       "last_nodes_update": "2026-12-02T13:22:16.336388Z"
+    },
+    {
+      "repository": "siyuan211/tgsub",
+      "stars": 0,
+      "forks": 0,
+      "extracted_nodes": 747,
+      "valid_nodes": 0,
+      "quality_score": 0.0,
+      "node_files": [
+        {
+          "path": "sub.b64.txt",
+          "node_count": 1178,
+          "last_checked": "2026-12-06T22:31:05.320952Z",
+          "url": "https://raw.githubusercontent.com/siyuan211/tgsub/main/sub.b64.txt"
+        },
+        {
+          "path": "sub.txt",
+          "node_count": 1178,
+          "last_checked": "2026-12-06T22:31:05.446415Z",
+          "url": "https://raw.githubusercontent.com/siyuan211/tgsub/main/sub.txt"
+        }
+      ],
+      "last_full_scan": "2026-12-06T22:31:14.716395Z",
+      "last_nodes_update": "2026-12-06T22:31:14.716426Z"
     },
     {
       "repository": "tonyhuang23-sys/CFnodes",
@@ -14773,7 +14821,7 @@
       "last_nodes_update": "2026-08-15T04:19:48.979177Z"
     }
   ],
-  "updated_at": "2026-12-06 12:44:06",
-  "total_whitelisted_repos": 64,
-  "total_cached_nodes": 68160
+  "updated_at": "2026-12-06 22:31:14",
+  "total_whitelisted_repos": 66,
+  "total_cached_nodes": 70936
 }
