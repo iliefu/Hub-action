@@ -2,59 +2,43 @@
   "repositories": [
     {
       "repository": "ermaozi/get_subscribe",
-      "stars": 9605,
+      "stars": 9607,
       "forks": 683,
-      "extracted_nodes": 716,
-      "valid_nodes": 252,
+      "extracted_nodes": 703,
+      "valid_nodes": 255,
       "quality_score": 100
     },
     {
       "repository": "MohammadBahemmat/V2ray-Collector",
       "stars": 100,
       "forks": 84,
-      "extracted_nodes": 711,
-      "valid_nodes": 120,
+      "extracted_nodes": 493,
+      "valid_nodes": 85,
       "quality_score": 100
     },
     {
-      "repository": "hello-world-1989/cn-news",
-      "stars": 695,
-      "forks": 32,
-      "extracted_nodes": 14,
-      "valid_nodes": 6,
-      "quality_score": 100
+      "repository": "lanzm/MetaFetch",
+      "stars": 69,
+      "forks": 10,
+      "extracted_nodes": 484,
+      "valid_nodes": 273,
+      "quality_score": 90.0
     },
     {
       "repository": "WLget/V2Ray_configs_64",
       "stars": 316,
       "forks": 25,
-      "extracted_nodes": 27,
-      "valid_nodes": 2,
-      "quality_score": 100
-    },
-    {
-      "repository": "marshall888666/free_clash_subscribe",
-      "stars": 25,
-      "forks": 2,
-      "extracted_nodes": 60,
-      "valid_nodes": 12,
-      "quality_score": 62.0
+      "extracted_nodes": 9,
+      "valid_nodes": 0,
+      "quality_score": 60
     },
     {
       "repository": "mirrorrepomagic/free-v2ray-public-list",
       "stars": 2,
       "forks": 1,
       "extracted_nodes": 3000,
-      "valid_nodes": 993,
+      "valid_nodes": 1023,
       "quality_score": 42.6
-    },
-    {
-      "repository": "g-star1024/my-clash-subscribe",
-      "stars": 1,
-      "forks": 0,
-      "extracted_nodes": 90,
-      "valid_nodes": 90,
-      "quality_score": 40.8
     },
     {
       "repository": "rrzt/get_subscribe",
@@ -73,37 +57,21 @@
       "quality_score": 40.0
     },
     {
-      "repository": "siyuan211/tgsub",
-      "stars": 0,
+      "repository": "nichecer/v2ray-node-share",
+      "stars": 3,
       "forks": 0,
-      "extracted_nodes": 747,
-      "valid_nodes": 43,
-      "quality_score": 40.0
+      "extracted_nodes": 40,
+      "valid_nodes": 0,
+      "quality_score": 2.4
     },
     {
-      "repository": "Xitaoyou/xixiduo-loon-plugins",
-      "stars": 0,
-      "forks": 0,
-      "extracted_nodes": 93,
-      "valid_nodes": 55,
-      "quality_score": 40.0
-    },
-    {
-      "repository": "fanqiang123com/free-nodes",
-      "stars": 0,
-      "forks": 0,
-      "extracted_nodes": 2029,
-      "valid_nodes": 401,
-      "quality_score": 40.0
-    },
-    {
-      "repository": "shylock-wu/shadowrocket-rules",
-      "stars": 0,
+      "repository": "mypc1995/headscale-onekey",
+      "stars": 1,
       "forks": 0,
       "extracted_nodes": 0,
       "valid_nodes": 0,
-      "quality_score": 0.0
+      "quality_score": 0.8
     }
   ],
-  "updated_at": "2026-12-06 22:31:29"
+  "updated_at": "2026-12-07 05:01:51"
 }
