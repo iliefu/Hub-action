@@ -12847,6 +12847,102 @@
       "last_nodes_update": "2026-06-18T08:32:15.215981Z"
     },
     {
+      "repository": "xzm1219311/node-pipeline",
+      "stars": 0,
+      "forks": 0,
+      "extracted_nodes": 886,
+      "valid_nodes": 0,
+      "quality_score": 0.0,
+      "node_files": [
+        {
+          "path": "out/1a-us-home.txt",
+          "node_count": 3,
+          "last_checked": "2026-12-07T21:08:55.537630Z",
+          "url": "https://raw.githubusercontent.com/xzm1219311/node-pipeline/main/out/1a-us-home.txt"
+        },
+        {
+          "path": "out/1a-us-home.yaml",
+          "node_count": 3,
+          "last_checked": "2026-12-07T21:08:55.629619Z",
+          "url": "https://raw.githubusercontent.com/xzm1219311/node-pipeline/main/out/1a-us-home.yaml"
+        },
+        {
+          "path": "out/1b-other-home.txt",
+          "node_count": 30,
+          "last_checked": "2026-12-07T21:08:55.719332Z",
+          "url": "https://raw.githubusercontent.com/xzm1219311/node-pipeline/main/out/1b-other-home.txt"
+        },
+        {
+          "path": "out/1b-other-home.yaml",
+          "node_count": 30,
+          "last_checked": "2026-12-07T21:08:55.830156Z",
+          "url": "https://raw.githubusercontent.com/xzm1219311/node-pipeline/main/out/1b-other-home.yaml"
+        },
+        {
+          "path": "out/1c-dc.txt",
+          "node_count": 118,
+          "last_checked": "2026-12-07T21:08:55.921810Z",
+          "url": "https://raw.githubusercontent.com/xzm1219311/node-pipeline/main/out/1c-dc.txt"
+        },
+        {
+          "path": "out/1c-dc.yaml",
+          "node_count": 118,
+          "last_checked": "2026-12-07T21:08:56.080855Z",
+          "url": "https://raw.githubusercontent.com/xzm1219311/node-pipeline/main/out/1c-dc.yaml"
+        },
+        {
+          "path": "out/1d-general.txt",
+          "node_count": 293,
+          "last_checked": "2026-12-07T21:08:56.191724Z",
+          "url": "https://raw.githubusercontent.com/xzm1219311/node-pipeline/main/out/1d-general.txt"
+        },
+        {
+          "path": "out/1d-general.yaml",
+          "node_count": 293,
+          "last_checked": "2026-12-07T21:08:56.453640Z",
+          "url": "https://raw.githubusercontent.com/xzm1219311/node-pipeline/main/out/1d-general.yaml"
+        },
+        {
+          "path": "out/2-fast.txt",
+          "node_count": 130,
+          "last_checked": "2026-12-07T21:08:56.543828Z",
+          "url": "https://raw.githubusercontent.com/xzm1219311/node-pipeline/main/out/2-fast.txt"
+        },
+        {
+          "path": "out/2-fast.yaml",
+          "node_count": 130,
+          "last_checked": "2026-12-07T21:08:56.721936Z",
+          "url": "https://raw.githubusercontent.com/xzm1219311/node-pipeline/main/out/2-fast.yaml"
+        },
+        {
+          "path": "out/3a-us-home-chain.txt",
+          "node_count": 3,
+          "last_checked": "2026-12-07T21:08:56.796229Z",
+          "url": "https://raw.githubusercontent.com/xzm1219311/node-pipeline/main/out/3a-us-home-chain.txt"
+        },
+        {
+          "path": "out/3a-us-home-chain.yaml",
+          "node_count": 11,
+          "last_checked": "2026-12-07T21:08:56.876034Z",
+          "url": "https://raw.githubusercontent.com/xzm1219311/node-pipeline/main/out/3a-us-home-chain.yaml"
+        },
+        {
+          "path": "out/3b-other-home-chain.txt",
+          "node_count": 30,
+          "last_checked": "2026-12-07T21:08:56.968946Z",
+          "url": "https://raw.githubusercontent.com/xzm1219311/node-pipeline/main/out/3b-other-home-chain.txt"
+        },
+        {
+          "path": "out/3b-other-home-chain.yaml",
+          "node_count": 38,
+          "last_checked": "2026-12-07T21:08:57.091021Z",
+          "url": "https://raw.githubusercontent.com/xzm1219311/node-pipeline/main/out/3b-other-home-chain.yaml"
+        }
+      ],
+      "last_full_scan": "2026-12-07T21:09:04.981351Z",
+      "last_nodes_update": "2026-12-07T21:09:04.981357Z"
+    },
+    {
       "repository": "fork-svg/clash-node-subscription",
       "stars": 0,
       "forks": 0,
@@ -13525,6 +13621,66 @@
       "last_nodes_update": "2026-11-25T03:14:12.576504Z"
     },
     {
+      "repository": "Leechuihui/FreeHarbor",
+      "stars": 7,
+      "forks": 0,
+      "extracted_nodes": 498,
+      "valid_nodes": 0,
+      "quality_score": 0.0,
+      "node_files": [
+        {
+          "path": "clients/clash.yaml",
+          "node_count": 252,
+          "last_checked": "2026-12-07T21:09:01.822090Z",
+          "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/clients/clash.yaml"
+        },
+        {
+          "path": "sub/all.base64.txt",
+          "node_count": 252,
+          "last_checked": "2026-12-07T21:09:02.326710Z",
+          "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/all.base64.txt"
+        },
+        {
+          "path": "sub/all.txt",
+          "node_count": 252,
+          "last_checked": "2026-12-07T21:09:02.419085Z",
+          "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/all.txt"
+        },
+        {
+          "path": "sub/best.txt",
+          "node_count": 20,
+          "last_checked": "2026-12-07T21:09:02.496338Z",
+          "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/best.txt"
+        },
+        {
+          "path": "sub/trojan.txt",
+          "node_count": 4,
+          "last_checked": "2026-12-07T21:09:02.569517Z",
+          "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/trojan.txt"
+        },
+        {
+          "path": "sub/verified.txt",
+          "node_count": 252,
+          "last_checked": "2026-12-07T21:09:02.635614Z",
+          "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/verified.txt"
+        },
+        {
+          "path": "sub/vless.txt",
+          "node_count": 191,
+          "last_checked": "2026-12-07T21:09:02.711337Z",
+          "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/vless.txt"
+        },
+        {
+          "path": "sub/vmess.txt",
+          "node_count": 57,
+          "last_checked": "2026-12-07T21:09:02.778021Z",
+          "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/vmess.txt"
+        }
+      ],
+      "last_full_scan": "2026-12-07T21:09:04.981393Z",
+      "last_nodes_update": "2026-12-07T21:09:04.981397Z"
+    },
+    {
       "repository": "xiaxiamu876-prog/FreeProxyHub",
       "stars": 1,
       "forks": 1,
@@ -13553,678 +13709,6 @@
       ],
       "last_full_scan": "2026-10-18T15:06:34.731711Z",
       "last_nodes_update": "2026-10-18T15:06:34.731716Z"
-    },
-    {
-      "repository": "Leechuihui/FreeHarbor",
-      "stars": 2,
-      "forks": 0,
-      "extracted_nodes": 412,
-      "valid_nodes": 0,
-      "quality_score": 0.0,
-      "node_files": [
-        {
-          "path": "clients/clash.yaml",
-          "node_count": 207,
-          "last_checked": "2026-11-30T20:36:53.551613Z",
-          "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/clients/clash.yaml"
-        },
-        {
-          "path": "sub/all.base64.txt",
-          "node_count": 207,
-          "last_checked": "2026-11-30T20:36:54.212562Z",
-          "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/all.base64.txt"
-        },
-        {
-          "path": "sub/all.txt",
-          "node_count": 207,
-          "last_checked": "2026-11-30T20:36:54.312416Z",
-          "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/all.txt"
-        },
-        {
-          "path": "sub/best.txt",
-          "node_count": 20,
-          "last_checked": "2026-11-30T20:36:54.396624Z",
-          "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/best.txt"
-        },
-        {
-          "path": "sub/trojan.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:54.501960Z",
-          "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/trojan.txt"
-        },
-        {
-          "path": "sub/verified.txt",
-          "node_count": 207,
-          "last_checked": "2026-11-30T20:36:54.711783Z",
-          "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/verified.txt"
-        },
-        {
-          "path": "sub/vless.txt",
-          "node_count": 147,
-          "last_checked": "2026-11-30T20:36:54.859170Z",
-          "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/vless.txt"
-        },
-        {
-          "path": "sub/vmess.txt",
-          "node_count": 59,
-          "last_checked": "2026-11-30T20:36:55.002292Z",
-          "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/vmess.txt"
-        }
-      ],
-      "last_full_scan": "2026-11-30T20:36:59.396522Z",
-      "last_nodes_update": "2026-11-30T20:36:59.396526Z"
-    },
-    {
-      "repository": "mohamadfg-dev/telegram-v2ray-configs-collector",
-      "stars": 99,
-      "forks": 8,
-      "extracted_nodes": 376,
-      "valid_nodes": 0,
-      "quality_score": 0.0,
-      "node_files": [
-        {
-          "path": "category/Albania.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:26.678003Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Albania.txt"
-        },
-        {
-          "path": "category/Andorra.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:26.789905Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Andorra.txt"
-        },
-        {
-          "path": "category/Armenia.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:26.881914Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Armenia.txt"
-        },
-        {
-          "path": "category/Australia.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:26.973918Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Australia.txt"
-        },
-        {
-          "path": "category/Austria.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:27.070280Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Austria.txt"
-        },
-        {
-          "path": "category/Azerbaijan.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:27.179536Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Azerbaijan.txt"
-        },
-        {
-          "path": "category/Bahrain.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:27.289092Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Bahrain.txt"
-        },
-        {
-          "path": "category/Belarus.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:27.400059Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Belarus.txt"
-        },
-        {
-          "path": "category/Belgium.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:27.511344Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Belgium.txt"
-        },
-        {
-          "path": "category/Belize.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:27.624060Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Belize.txt"
-        },
-        {
-          "path": "category/Brazil.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:27.737339Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Brazil.txt"
-        },
-        {
-          "path": "category/British Virgin Islands.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:27.867117Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/British Virgin Islands.txt"
-        },
-        {
-          "path": "category/Bulgaria.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:27.985852Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Bulgaria.txt"
-        },
-        {
-          "path": "category/Cambodia.txt",
-          "node_count": 2,
-          "last_checked": "2026-11-30T20:36:28.099413Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Cambodia.txt"
-        },
-        {
-          "path": "category/Canada.txt",
-          "node_count": 52,
-          "last_checked": "2026-11-30T20:36:28.194091Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Canada.txt"
-        },
-        {
-          "path": "category/Chile.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:28.307340Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Chile.txt"
-        },
-        {
-          "path": "category/China.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:28.405942Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/China.txt"
-        },
-        {
-          "path": "category/Colombia.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:28.504657Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Colombia.txt"
-        },
-        {
-          "path": "category/Costa Rica.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:28.610594Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Costa Rica.txt"
-        },
-        {
-          "path": "category/Croatia.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:28.719239Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Croatia.txt"
-        },
-        {
-          "path": "category/Curacao.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:28.829624Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Curacao.txt"
-        },
-        {
-          "path": "category/Cyprus.txt",
-          "node_count": 2,
-          "last_checked": "2026-11-30T20:36:28.929047Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Cyprus.txt"
-        },
-        {
-          "path": "category/Czechia.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:29.027813Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Czechia.txt"
-        },
-        {
-          "path": "category/Denmark.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:29.130570Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Denmark.txt"
-        },
-        {
-          "path": "category/Estonia.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:29.204978Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Estonia.txt"
-        },
-        {
-          "path": "category/Finland.txt",
-          "node_count": 7,
-          "last_checked": "2026-11-30T20:36:29.289737Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Finland.txt"
-        },
-        {
-          "path": "category/France.txt",
-          "node_count": 22,
-          "last_checked": "2026-11-30T20:36:29.401755Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/France.txt"
-        },
-        {
-          "path": "category/Georgia.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:29.506877Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Georgia.txt"
-        },
-        {
-          "path": "category/Germany.txt",
-          "node_count": 71,
-          "last_checked": "2026-11-30T20:36:29.622182Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Germany.txt"
-        },
-        {
-          "path": "category/Greece.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:29.722280Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Greece.txt"
-        },
-        {
-          "path": "category/Hong Kong.txt",
-          "node_count": 4,
-          "last_checked": "2026-11-30T20:36:29.846063Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Hong Kong.txt"
-        },
-        {
-          "path": "category/Hungary.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:29.951274Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Hungary.txt"
-        },
-        {
-          "path": "category/Iceland.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:30.060426Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Iceland.txt"
-        },
-        {
-          "path": "category/India.txt",
-          "node_count": 2,
-          "last_checked": "2026-11-30T20:36:30.169385Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/India.txt"
-        },
-        {
-          "path": "category/Indonesia.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:30.280224Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Indonesia.txt"
-        },
-        {
-          "path": "category/Iran.txt",
-          "node_count": 26,
-          "last_checked": "2026-11-30T20:36:30.364860Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Iran.txt"
-        },
-        {
-          "path": "category/Iraq.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:30.458242Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Iraq.txt"
-        },
-        {
-          "path": "category/Ireland.txt",
-          "node_count": 4,
-          "last_checked": "2026-11-30T20:36:30.559884Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Ireland.txt"
-        },
-        {
-          "path": "category/Isle of Man.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:30.686279Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Isle of Man.txt"
-        },
-        {
-          "path": "category/Israel.txt",
-          "node_count": 2,
-          "last_checked": "2026-11-30T20:36:30.773950Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Israel.txt"
-        },
-        {
-          "path": "category/Italy.txt",
-          "node_count": 2,
-          "last_checked": "2026-11-30T20:36:30.858760Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Italy.txt"
-        },
-        {
-          "path": "category/Japan.txt",
-          "node_count": 7,
-          "last_checked": "2026-11-30T20:36:30.951562Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Japan.txt"
-        },
-        {
-          "path": "category/Kazakhstan.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:31.044636Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Kazakhstan.txt"
-        },
-        {
-          "path": "category/Kyrgyzstan.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:31.135161Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Kyrgyzstan.txt"
-        },
-        {
-          "path": "category/Latvia.txt",
-          "node_count": 2,
-          "last_checked": "2026-11-30T20:36:31.237512Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Latvia.txt"
-        },
-        {
-          "path": "category/Liechtenstein.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:31.346115Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Liechtenstein.txt"
-        },
-        {
-          "path": "category/Lithuania.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:31.463460Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Lithuania.txt"
-        },
-        {
-          "path": "category/Luxembourg.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:31.565607Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Luxembourg.txt"
-        },
-        {
-          "path": "category/Malaysia.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:31.666214Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Malaysia.txt"
-        },
-        {
-          "path": "category/Malta.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:31.763112Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Malta.txt"
-        },
-        {
-          "path": "category/Mexico.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:31.870934Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Mexico.txt"
-        },
-        {
-          "path": "category/Moldova.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:31.969063Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Moldova.txt"
-        },
-        {
-          "path": "category/Montenegro.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:32.066658Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Montenegro.txt"
-        },
-        {
-          "path": "category/Netherlands.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:32.188980Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Netherlands.txt"
-        },
-        {
-          "path": "category/New Zealand.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:32.290273Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/New Zealand.txt"
-        },
-        {
-          "path": "category/Niger.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:32.378543Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Niger.txt"
-        },
-        {
-          "path": "category/Nigeria.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:32.491919Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Nigeria.txt"
-        },
-        {
-          "path": "category/North Macedonia.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:32.586219Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/North Macedonia.txt"
-        },
-        {
-          "path": "category/Norway.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:32.678619Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Norway.txt"
-        },
-        {
-          "path": "category/Oman.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:32.773332Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Oman.txt"
-        },
-        {
-          "path": "category/Pakistan.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:32.870380Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Pakistan.txt"
-        },
-        {
-          "path": "category/Peru.txt",
-          "node_count": 2,
-          "last_checked": "2026-11-30T20:36:32.959636Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Peru.txt"
-        },
-        {
-          "path": "category/Philippines.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:33.044139Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Philippines.txt"
-        },
-        {
-          "path": "category/Poland.txt",
-          "node_count": 2,
-          "last_checked": "2026-11-30T20:36:33.153008Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Poland.txt"
-        },
-        {
-          "path": "category/Portugal.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:33.248279Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Portugal.txt"
-        },
-        {
-          "path": "category/Romania.txt",
-          "node_count": 2,
-          "last_checked": "2026-11-30T20:36:33.332377Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Romania.txt"
-        },
-        {
-          "path": "category/Russia.txt",
-          "node_count": 4,
-          "last_checked": "2026-11-30T20:36:33.444510Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Russia.txt"
-        },
-        {
-          "path": "category/Saudi Arabia.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:33.538626Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Saudi Arabia.txt"
-        },
-        {
-          "path": "category/Serbia.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:33.635403Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Serbia.txt"
-        },
-        {
-          "path": "category/Seychelles.txt",
-          "node_count": 2,
-          "last_checked": "2026-11-30T20:36:33.721429Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Seychelles.txt"
-        },
-        {
-          "path": "category/Singapore.txt",
-          "node_count": 3,
-          "last_checked": "2026-11-30T20:36:33.821367Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Singapore.txt"
-        },
-        {
-          "path": "category/Slovakia.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:33.913763Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Slovakia.txt"
-        },
-        {
-          "path": "category/Slovenia.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:34.013460Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Slovenia.txt"
-        },
-        {
-          "path": "category/South Africa.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:34.111986Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/South Africa.txt"
-        },
-        {
-          "path": "category/South Korea.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:34.209438Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/South Korea.txt"
-        },
-        {
-          "path": "category/Spain.txt",
-          "node_count": 2,
-          "last_checked": "2026-11-30T20:36:34.307309Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Spain.txt"
-        },
-        {
-          "path": "category/Sweden.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:34.394887Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Sweden.txt"
-        },
-        {
-          "path": "category/Switzerland.txt",
-          "node_count": 3,
-          "last_checked": "2026-11-30T20:36:34.483330Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Switzerland.txt"
-        },
-        {
-          "path": "category/Taiwan.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:34.604585Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Taiwan.txt"
-        },
-        {
-          "path": "category/Thailand.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:34.697732Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Thailand.txt"
-        },
-        {
-          "path": "category/The Netherlands.txt",
-          "node_count": 36,
-          "last_checked": "2026-11-30T20:36:34.799642Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/The Netherlands.txt"
-        },
-        {
-          "path": "category/Turkey.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:34.895772Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Turkey.txt"
-        },
-        {
-          "path": "category/T\u00fcrkiye.txt",
-          "node_count": 6,
-          "last_checked": "2026-11-30T20:36:34.982197Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/T\u00fcrkiye.txt"
-        },
-        {
-          "path": "category/Ukraine.txt",
-          "node_count": 2,
-          "last_checked": "2026-11-30T20:36:35.079432Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Ukraine.txt"
-        },
-        {
-          "path": "category/United Arab Emirates.txt",
-          "node_count": 2,
-          "last_checked": "2026-11-30T20:36:35.187008Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/United Arab Emirates.txt"
-        },
-        {
-          "path": "category/United Kingdom.txt",
-          "node_count": 16,
-          "last_checked": "2026-11-30T20:36:35.356475Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/United Kingdom.txt"
-        },
-        {
-          "path": "category/United States.txt",
-          "node_count": 52,
-          "last_checked": "2026-11-30T20:36:35.448503Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/United States.txt"
-        },
-        {
-          "path": "category/Unknown.txt",
-          "node_count": 42,
-          "last_checked": "2026-11-30T20:36:35.546888Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Unknown.txt"
-        },
-        {
-          "path": "category/Uzbekistan.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:35.651334Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Uzbekistan.txt"
-        },
-        {
-          "path": "category/Vietnam.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:35.745917Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Vietnam.txt"
-        },
-        {
-          "path": "category/grpc.txt",
-          "node_count": 12,
-          "last_checked": "2026-11-30T20:36:35.846735Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/grpc.txt"
-        },
-        {
-          "path": "category/http.txt",
-          "node_count": 2,
-          "last_checked": "2026-11-30T20:36:35.940510Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/http.txt"
-        },
-        {
-          "path": "category/httpupgrade.txt",
-          "node_count": 8,
-          "last_checked": "2026-11-30T20:36:36.033885Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/httpupgrade.txt"
-        },
-        {
-          "path": "category/raw.txt",
-          "node_count": 1,
-          "last_checked": "2026-11-30T20:36:36.123393Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/raw.txt"
-        },
-        {
-          "path": "category/ss.txt",
-          "node_count": 51,
-          "last_checked": "2026-11-30T20:36:36.195229Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/ss.txt"
-        },
-        {
-          "path": "category/tcp.txt",
-          "node_count": 243,
-          "last_checked": "2026-11-30T20:36:36.278548Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/tcp.txt"
-        },
-        {
-          "path": "category/trojan.txt",
-          "node_count": 10,
-          "last_checked": "2026-11-30T20:36:36.361117Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/trojan.txt"
-        },
-        {
-          "path": "category/vless.txt",
-          "node_count": 273,
-          "last_checked": "2026-11-30T20:36:36.448517Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/vless.txt"
-        },
-        {
-          "path": "category/vmess.txt",
-          "node_count": 34,
-          "last_checked": "2026-11-30T20:36:36.548021Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/vmess.txt"
-        },
-        {
-          "path": "category/ws.txt",
-          "node_count": 105,
-          "last_checked": "2026-11-30T20:36:36.733882Z",
-          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/ws.txt"
-        }
-      ],
-      "last_full_scan": "2026-11-30T20:36:59.396439Z",
-      "last_nodes_update": "2026-11-30T20:36:59.396466Z"
     },
     {
       "repository": "ShimpleJeaf/v2rayfree",
@@ -14273,6 +13757,624 @@
       ],
       "last_full_scan": "2026-06-23T07:39:46.626331Z",
       "last_nodes_update": "2026-06-23T07:39:46.626363Z"
+    },
+    {
+      "repository": "mohamadfg-dev/telegram-v2ray-configs-collector",
+      "stars": 99,
+      "forks": 8,
+      "extracted_nodes": 368,
+      "valid_nodes": 0,
+      "quality_score": 0.0,
+      "node_files": [
+        {
+          "path": "category/Albania.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:27.650956Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Albania.txt"
+        },
+        {
+          "path": "category/Andorra.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:27.750481Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Andorra.txt"
+        },
+        {
+          "path": "category/Armenia.txt",
+          "node_count": 2,
+          "last_checked": "2026-12-07T21:08:27.832947Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Armenia.txt"
+        },
+        {
+          "path": "category/Australia.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:27.913940Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Australia.txt"
+        },
+        {
+          "path": "category/Austria.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:27.983434Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Austria.txt"
+        },
+        {
+          "path": "category/Azerbaijan.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:28.064643Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Azerbaijan.txt"
+        },
+        {
+          "path": "category/Bahrain.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:28.134084Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Bahrain.txt"
+        },
+        {
+          "path": "category/Belarus.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:28.205539Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Belarus.txt"
+        },
+        {
+          "path": "category/Belgium.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:28.273888Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Belgium.txt"
+        },
+        {
+          "path": "category/Belize.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:28.370975Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Belize.txt"
+        },
+        {
+          "path": "category/Brazil.txt",
+          "node_count": 2,
+          "last_checked": "2026-12-07T21:08:28.437922Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Brazil.txt"
+        },
+        {
+          "path": "category/British Virgin Islands.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:28.499243Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/British Virgin Islands.txt"
+        },
+        {
+          "path": "category/Bulgaria.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:28.567283Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Bulgaria.txt"
+        },
+        {
+          "path": "category/Cambodia.txt",
+          "node_count": 2,
+          "last_checked": "2026-12-07T21:08:28.643599Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Cambodia.txt"
+        },
+        {
+          "path": "category/Canada.txt",
+          "node_count": 19,
+          "last_checked": "2026-12-07T21:08:28.708692Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Canada.txt"
+        },
+        {
+          "path": "category/Chile.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:28.797571Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Chile.txt"
+        },
+        {
+          "path": "category/China.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:28.867594Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/China.txt"
+        },
+        {
+          "path": "category/Colombia.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:28.945549Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Colombia.txt"
+        },
+        {
+          "path": "category/Costa Rica.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:29.011278Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Costa Rica.txt"
+        },
+        {
+          "path": "category/Croatia.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:29.084387Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Croatia.txt"
+        },
+        {
+          "path": "category/Curacao.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:29.153634Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Curacao.txt"
+        },
+        {
+          "path": "category/Cyprus.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:29.246298Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Cyprus.txt"
+        },
+        {
+          "path": "category/Czechia.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:29.309561Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Czechia.txt"
+        },
+        {
+          "path": "category/Denmark.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:29.370571Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Denmark.txt"
+        },
+        {
+          "path": "category/Estonia.txt",
+          "node_count": 3,
+          "last_checked": "2026-12-07T21:08:29.438191Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Estonia.txt"
+        },
+        {
+          "path": "category/Finland.txt",
+          "node_count": 8,
+          "last_checked": "2026-12-07T21:08:29.528389Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Finland.txt"
+        },
+        {
+          "path": "category/France.txt",
+          "node_count": 21,
+          "last_checked": "2026-12-07T21:08:29.602384Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/France.txt"
+        },
+        {
+          "path": "category/Georgia.txt",
+          "node_count": 2,
+          "last_checked": "2026-12-07T21:08:29.681341Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Georgia.txt"
+        },
+        {
+          "path": "category/Germany.txt",
+          "node_count": 52,
+          "last_checked": "2026-12-07T21:08:29.762543Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Germany.txt"
+        },
+        {
+          "path": "category/Greece.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:29.832930Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Greece.txt"
+        },
+        {
+          "path": "category/Hong Kong.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:29.916536Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Hong Kong.txt"
+        },
+        {
+          "path": "category/Hungary.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:29.983499Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Hungary.txt"
+        },
+        {
+          "path": "category/Iceland.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:30.063565Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Iceland.txt"
+        },
+        {
+          "path": "category/India.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:30.143382Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/India.txt"
+        },
+        {
+          "path": "category/Indonesia.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:30.209136Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Indonesia.txt"
+        },
+        {
+          "path": "category/Iran.txt",
+          "node_count": 30,
+          "last_checked": "2026-12-07T21:08:30.293267Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Iran.txt"
+        },
+        {
+          "path": "category/Iraq.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:30.379961Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Iraq.txt"
+        },
+        {
+          "path": "category/Ireland.txt",
+          "node_count": 2,
+          "last_checked": "2026-12-07T21:08:30.473710Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Ireland.txt"
+        },
+        {
+          "path": "category/Isle of Man.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:30.605855Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Isle of Man.txt"
+        },
+        {
+          "path": "category/Israel.txt",
+          "node_count": 2,
+          "last_checked": "2026-12-07T21:08:30.674673Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Israel.txt"
+        },
+        {
+          "path": "category/Italy.txt",
+          "node_count": 2,
+          "last_checked": "2026-12-07T21:08:30.736019Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Italy.txt"
+        },
+        {
+          "path": "category/Japan.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:30.793432Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Japan.txt"
+        },
+        {
+          "path": "category/Kazakhstan.txt",
+          "node_count": 2,
+          "last_checked": "2026-12-07T21:08:30.863396Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Kazakhstan.txt"
+        },
+        {
+          "path": "category/Kyrgyzstan.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:30.952698Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Kyrgyzstan.txt"
+        },
+        {
+          "path": "category/Latvia.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:31.022892Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Latvia.txt"
+        },
+        {
+          "path": "category/Liechtenstein.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:31.109022Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Liechtenstein.txt"
+        },
+        {
+          "path": "category/Lithuania.txt",
+          "node_count": 5,
+          "last_checked": "2026-12-07T21:08:31.167652Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Lithuania.txt"
+        },
+        {
+          "path": "category/Luxembourg.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:31.233653Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Luxembourg.txt"
+        },
+        {
+          "path": "category/Malaysia.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:31.304598Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Malaysia.txt"
+        },
+        {
+          "path": "category/Malta.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:31.412231Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Malta.txt"
+        },
+        {
+          "path": "category/Mexico.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:31.480550Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Mexico.txt"
+        },
+        {
+          "path": "category/Moldova.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:31.574593Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Moldova.txt"
+        },
+        {
+          "path": "category/Montenegro.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:31.731116Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Montenegro.txt"
+        },
+        {
+          "path": "category/Netherlands.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:31.832678Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Netherlands.txt"
+        },
+        {
+          "path": "category/New Zealand.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:31.934397Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/New Zealand.txt"
+        },
+        {
+          "path": "category/Niger.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:32.031283Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Niger.txt"
+        },
+        {
+          "path": "category/Nigeria.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:32.124788Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Nigeria.txt"
+        },
+        {
+          "path": "category/North Macedonia.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:32.192648Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/North Macedonia.txt"
+        },
+        {
+          "path": "category/Norway.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:32.258966Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Norway.txt"
+        },
+        {
+          "path": "category/Oman.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:32.345069Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Oman.txt"
+        },
+        {
+          "path": "category/Pakistan.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:32.440975Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Pakistan.txt"
+        },
+        {
+          "path": "category/Peru.txt",
+          "node_count": 2,
+          "last_checked": "2026-12-07T21:08:32.512705Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Peru.txt"
+        },
+        {
+          "path": "category/Philippines.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:32.583711Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Philippines.txt"
+        },
+        {
+          "path": "category/Poland.txt",
+          "node_count": 6,
+          "last_checked": "2026-12-07T21:08:32.641107Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Poland.txt"
+        },
+        {
+          "path": "category/Portugal.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:32.759661Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Portugal.txt"
+        },
+        {
+          "path": "category/Romania.txt",
+          "node_count": 2,
+          "last_checked": "2026-12-07T21:08:32.811644Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Romania.txt"
+        },
+        {
+          "path": "category/Russia.txt",
+          "node_count": 10,
+          "last_checked": "2026-12-07T21:08:32.873503Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Russia.txt"
+        },
+        {
+          "path": "category/Saudi Arabia.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:32.937681Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Saudi Arabia.txt"
+        },
+        {
+          "path": "category/Serbia.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:33.012577Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Serbia.txt"
+        },
+        {
+          "path": "category/Seychelles.txt",
+          "node_count": 2,
+          "last_checked": "2026-12-07T21:08:33.090650Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Seychelles.txt"
+        },
+        {
+          "path": "category/Singapore.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:33.171514Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Singapore.txt"
+        },
+        {
+          "path": "category/Slovakia.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:33.243173Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Slovakia.txt"
+        },
+        {
+          "path": "category/Slovenia.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:33.314421Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Slovenia.txt"
+        },
+        {
+          "path": "category/South Africa.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:33.366479Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/South Africa.txt"
+        },
+        {
+          "path": "category/South Korea.txt",
+          "node_count": 3,
+          "last_checked": "2026-12-07T21:08:33.429667Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/South Korea.txt"
+        },
+        {
+          "path": "category/Spain.txt",
+          "node_count": 3,
+          "last_checked": "2026-12-07T21:08:33.484616Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Spain.txt"
+        },
+        {
+          "path": "category/Sweden.txt",
+          "node_count": 2,
+          "last_checked": "2026-12-07T21:08:33.547628Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Sweden.txt"
+        },
+        {
+          "path": "category/Switzerland.txt",
+          "node_count": 9,
+          "last_checked": "2026-12-07T21:08:33.606137Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Switzerland.txt"
+        },
+        {
+          "path": "category/Taiwan.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:33.711139Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Taiwan.txt"
+        },
+        {
+          "path": "category/Thailand.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:33.786448Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Thailand.txt"
+        },
+        {
+          "path": "category/The Netherlands.txt",
+          "node_count": 32,
+          "last_checked": "2026-12-07T21:08:33.850459Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/The Netherlands.txt"
+        },
+        {
+          "path": "category/Turkey.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:33.905075Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Turkey.txt"
+        },
+        {
+          "path": "category/T\u00fcrkiye.txt",
+          "node_count": 8,
+          "last_checked": "2026-12-07T21:08:33.991099Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/T\u00fcrkiye.txt"
+        },
+        {
+          "path": "category/Ukraine.txt",
+          "node_count": 2,
+          "last_checked": "2026-12-07T21:08:34.117456Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Ukraine.txt"
+        },
+        {
+          "path": "category/United Arab Emirates.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:34.182473Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/United Arab Emirates.txt"
+        },
+        {
+          "path": "category/United Kingdom.txt",
+          "node_count": 12,
+          "last_checked": "2026-12-07T21:08:34.240489Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/United Kingdom.txt"
+        },
+        {
+          "path": "category/United States.txt",
+          "node_count": 76,
+          "last_checked": "2026-12-07T21:08:34.303254Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/United States.txt"
+        },
+        {
+          "path": "category/Unknown.txt",
+          "node_count": 45,
+          "last_checked": "2026-12-07T21:08:34.382907Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Unknown.txt"
+        },
+        {
+          "path": "category/Uzbekistan.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:34.470280Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Uzbekistan.txt"
+        },
+        {
+          "path": "category/Vietnam.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:34.546901Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/Vietnam.txt"
+        },
+        {
+          "path": "category/grpc.txt",
+          "node_count": 12,
+          "last_checked": "2026-12-07T21:08:34.606844Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/grpc.txt"
+        },
+        {
+          "path": "category/http.txt",
+          "node_count": 2,
+          "last_checked": "2026-12-07T21:08:34.680205Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/http.txt"
+        },
+        {
+          "path": "category/httpupgrade.txt",
+          "node_count": 8,
+          "last_checked": "2026-12-07T21:08:34.801268Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/httpupgrade.txt"
+        },
+        {
+          "path": "category/raw.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-07T21:08:34.865381Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/raw.txt"
+        },
+        {
+          "path": "category/ss.txt",
+          "node_count": 60,
+          "last_checked": "2026-12-07T21:08:34.928033Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/ss.txt"
+        },
+        {
+          "path": "category/tcp.txt",
+          "node_count": 236,
+          "last_checked": "2026-12-07T21:08:34.989525Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/tcp.txt"
+        },
+        {
+          "path": "category/trojan.txt",
+          "node_count": 5,
+          "last_checked": "2026-12-07T21:08:35.046699Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/trojan.txt"
+        },
+        {
+          "path": "category/vless.txt",
+          "node_count": 244,
+          "last_checked": "2026-12-07T21:08:35.155480Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/vless.txt"
+        },
+        {
+          "path": "category/vmess.txt",
+          "node_count": 47,
+          "last_checked": "2026-12-07T21:08:35.227056Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/vmess.txt"
+        },
+        {
+          "path": "category/ws.txt",
+          "node_count": 100,
+          "last_checked": "2026-12-07T21:08:35.365032Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/ws.txt"
+        },
+        {
+          "path": "category/xhttp.txt",
+          "node_count": 2,
+          "last_checked": "2026-12-07T21:08:35.429642Z",
+          "url": "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/main/category/xhttp.txt"
+        }
+      ],
+      "last_full_scan": "2026-12-07T21:09:04.981247Z",
+      "last_nodes_update": "2026-12-07T21:09:04.981274Z"
     },
     {
       "repository": "LancelotRar/free-subs",
@@ -14821,7 +14923,7 @@
       "last_nodes_update": "2026-08-15T04:19:48.979177Z"
     }
   ],
-  "updated_at": "2026-12-07 05:01:36",
-  "total_whitelisted_repos": 66,
-  "total_cached_nodes": 70936
+  "updated_at": "2026-12-07 21:09:04",
+  "total_whitelisted_repos": 67,
+  "total_cached_nodes": 71900
 }
