@@ -2,34 +2,26 @@
   "repositories": [
     {
       "repository": "ermaozi/get_subscribe",
-      "stars": 9611,
+      "stars": 9618,
       "forks": 683,
-      "extracted_nodes": 621,
-      "valid_nodes": 213,
+      "extracted_nodes": 657,
+      "valid_nodes": 242,
       "quality_score": 100
     },
     {
       "repository": "hello-world-1989/cn-news",
-      "stars": 696,
+      "stars": 697,
       "forks": 32,
       "extracted_nodes": 14,
       "valid_nodes": 6,
       "quality_score": 100
     },
     {
-      "repository": "lanzm/MetaFetch",
-      "stars": 69,
-      "forks": 10,
-      "extracted_nodes": 449,
-      "valid_nodes": 265,
-      "quality_score": 90.0
-    },
-    {
       "repository": "mohamadfg-dev/telegram-v2ray-configs-collector",
       "stars": 99,
       "forks": 8,
-      "extracted_nodes": 368,
-      "valid_nodes": 37,
+      "extracted_nodes": 367,
+      "valid_nodes": 31,
       "quality_score": 88.0
     },
     {
@@ -41,20 +33,20 @@
       "quality_score": 62.0
     },
     {
-      "repository": "Leechuihui/FreeHarbor",
-      "stars": 7,
-      "forks": 0,
-      "extracted_nodes": 498,
-      "valid_nodes": 307,
-      "quality_score": 45.6
-    },
-    {
       "repository": "mirrorrepomagic/free-v2ray-public-list",
       "stars": 2,
       "forks": 1,
       "extracted_nodes": 3000,
-      "valid_nodes": 1011,
+      "valid_nodes": 1007,
       "quality_score": 42.6
+    },
+    {
+      "repository": "g-star1024/my-clash-subscribe",
+      "stars": 1,
+      "forks": 0,
+      "extracted_nodes": 86,
+      "valid_nodes": 85,
+      "quality_score": 40.8
     },
     {
       "repository": "rrzt/get_subscribe",
@@ -76,12 +68,28 @@
       "repository": "xzm1219311/node-pipeline",
       "stars": 0,
       "forks": 0,
-      "extracted_nodes": 886,
-      "valid_nodes": 482,
+      "extracted_nodes": 770,
+      "valid_nodes": 452,
       "quality_score": 40.0
     },
     {
-      "repository": "kitze/kitze-theme-engine",
+      "repository": "jiafeimao629/2027clash",
+      "stars": 12,
+      "forks": 0,
+      "extracted_nodes": 0,
+      "valid_nodes": 0,
+      "quality_score": 9.6
+    },
+    {
+      "repository": "fulfillbot/n8n-nodes-fulfillbot",
+      "stars": 1,
+      "forks": 0,
+      "extracted_nodes": 0,
+      "valid_nodes": 0,
+      "quality_score": 0.8
+    },
+    {
+      "repository": "jistudiodev/china-ecommerce-sourcing-sdk",
       "stars": 0,
       "forks": 0,
       "extracted_nodes": 0,
@@ -89,7 +97,15 @@
       "quality_score": 0.0
     },
     {
-      "repository": "michalflowers245-alt/mobile-data-history-video",
+      "repository": "dioedh/DirectFirst",
+      "stars": 0,
+      "forks": 0,
+      "extracted_nodes": 0,
+      "valid_nodes": 0,
+      "quality_score": 0.0
+    },
+    {
+      "repository": "yunrongy424-oss/chatgpt-plus-china-guide",
       "stars": 0,
       "forks": 0,
       "extracted_nodes": 0,
@@ -97,5 +113,5 @@
       "quality_score": 0.0
     }
   ],
-  "updated_at": "2026-12-07 21:09:19"
+  "updated_at": "2026-12-08 08:57:22"
 }
