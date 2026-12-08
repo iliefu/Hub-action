@@ -12001,6 +12001,54 @@
       "last_nodes_update": "2026-11-04T03:47:37.579692Z"
     },
     {
+      "repository": "AriyanMLZM/github-v2ray-configs",
+      "stars": 0,
+      "forks": 0,
+      "extracted_nodes": 1631,
+      "valid_nodes": 0,
+      "quality_score": 0.0,
+      "node_files": [
+        {
+          "path": "Splitted-By_Protocol/Base64/trojan_base64.txt",
+          "node_count": 327,
+          "last_checked": "2026-12-08T22:45:43.064074Z",
+          "url": "https://raw.githubusercontent.com/AriyanMLZM/github-v2ray-configs/main/Splitted-By_Protocol/Base64/trojan_base64.txt"
+        },
+        {
+          "path": "Splitted-By_Protocol/Base64/vmess_base64.txt",
+          "node_count": 711,
+          "last_checked": "2026-12-08T22:45:43.310217Z",
+          "url": "https://raw.githubusercontent.com/AriyanMLZM/github-v2ray-configs/main/Splitted-By_Protocol/Base64/vmess_base64.txt"
+        },
+        {
+          "path": "Splitted-By_Protocol/ss.txt",
+          "node_count": 2194,
+          "last_checked": "2026-12-08T22:45:43.644980Z",
+          "url": "https://raw.githubusercontent.com/AriyanMLZM/github-v2ray-configs/main/Splitted-By_Protocol/ss.txt"
+        },
+        {
+          "path": "Splitted-By_Protocol/trojan.txt",
+          "node_count": 327,
+          "last_checked": "2026-12-08T22:45:43.963360Z",
+          "url": "https://raw.githubusercontent.com/AriyanMLZM/github-v2ray-configs/main/Splitted-By_Protocol/trojan.txt"
+        },
+        {
+          "path": "Splitted-By_Protocol/tuic.txt",
+          "node_count": 1,
+          "last_checked": "2026-12-08T22:45:44.141551Z",
+          "url": "https://raw.githubusercontent.com/AriyanMLZM/github-v2ray-configs/main/Splitted-By_Protocol/tuic.txt"
+        },
+        {
+          "path": "Splitted-By_Protocol/vmess.txt",
+          "node_count": 711,
+          "last_checked": "2026-12-08T22:45:44.331615Z",
+          "url": "https://raw.githubusercontent.com/AriyanMLZM/github-v2ray-configs/main/Splitted-By_Protocol/vmess.txt"
+        }
+      ],
+      "last_full_scan": "2026-12-08T22:45:59.755210Z",
+      "last_nodes_update": "2026-12-08T22:45:59.755233Z"
+    },
+    {
       "repository": "bily1258-design/beimi",
       "stars": 1,
       "forks": 0,
@@ -14923,7 +14971,7 @@
       "last_nodes_update": "2026-08-15T04:19:48.979177Z"
     }
   ],
-  "updated_at": "2026-12-08 08:56:57",
-  "total_whitelisted_repos": 67,
-  "total_cached_nodes": 71900
+  "updated_at": "2026-12-08 22:45:59",
+  "total_whitelisted_repos": 68,
+  "total_cached_nodes": 73531
 }
