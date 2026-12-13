@@ -13867,6 +13867,162 @@
       "last_nodes_update": "2026-10-14T16:09:36.342885Z"
     },
     {
+      "repository": "NJjojoj/clash-sub",
+      "stars": 0,
+      "forks": 0,
+      "extracted_nodes": 114,
+      "valid_nodes": 0,
+      "quality_score": 0.0,
+      "node_files": [
+        {
+          "path": "clash-AT.yaml",
+          "node_count": 2,
+          "last_checked": "2026-12-13T10:41:57.818722Z",
+          "url": "https://raw.githubusercontent.com/NJjojoj/clash-sub/main/clash-AT.yaml"
+        },
+        {
+          "path": "clash-BG.yaml",
+          "node_count": 2,
+          "last_checked": "2026-12-13T10:41:57.969484Z",
+          "url": "https://raw.githubusercontent.com/NJjojoj/clash-sub/main/clash-BG.yaml"
+        },
+        {
+          "path": "clash-CA.yaml",
+          "node_count": 25,
+          "last_checked": "2026-12-13T10:41:58.189810Z",
+          "url": "https://raw.githubusercontent.com/NJjojoj/clash-sub/main/clash-CA.yaml"
+        },
+        {
+          "path": "clash-CH.yaml",
+          "node_count": 4,
+          "last_checked": "2026-12-13T10:41:58.336863Z",
+          "url": "https://raw.githubusercontent.com/NJjojoj/clash-sub/main/clash-CH.yaml"
+        },
+        {
+          "path": "clash-DE.yaml",
+          "node_count": 3,
+          "last_checked": "2026-12-13T10:41:58.479866Z",
+          "url": "https://raw.githubusercontent.com/NJjojoj/clash-sub/main/clash-DE.yaml"
+        },
+        {
+          "path": "clash-ES.yaml",
+          "node_count": 4,
+          "last_checked": "2026-12-13T10:41:58.630975Z",
+          "url": "https://raw.githubusercontent.com/NJjojoj/clash-sub/main/clash-ES.yaml"
+        },
+        {
+          "path": "clash-FI.yaml",
+          "node_count": 4,
+          "last_checked": "2026-12-13T10:41:58.778509Z",
+          "url": "https://raw.githubusercontent.com/NJjojoj/clash-sub/main/clash-FI.yaml"
+        },
+        {
+          "path": "clash-FR.yaml",
+          "node_count": 1,
+          "last_checked": "2026-12-13T10:41:58.924979Z",
+          "url": "https://raw.githubusercontent.com/NJjojoj/clash-sub/main/clash-FR.yaml"
+        },
+        {
+          "path": "clash-GB.yaml",
+          "node_count": 15,
+          "last_checked": "2026-12-13T10:41:59.072478Z",
+          "url": "https://raw.githubusercontent.com/NJjojoj/clash-sub/main/clash-GB.yaml"
+        },
+        {
+          "path": "clash-IL.yaml",
+          "node_count": 1,
+          "last_checked": "2026-12-13T10:41:59.375808Z",
+          "url": "https://raw.githubusercontent.com/NJjojoj/clash-sub/main/clash-IL.yaml"
+        },
+        {
+          "path": "clash-IT.yaml",
+          "node_count": 6,
+          "last_checked": "2026-12-13T10:41:59.528920Z",
+          "url": "https://raw.githubusercontent.com/NJjojoj/clash-sub/main/clash-IT.yaml"
+        },
+        {
+          "path": "clash-JP.yaml",
+          "node_count": 3,
+          "last_checked": "2026-12-13T10:41:59.663232Z",
+          "url": "https://raw.githubusercontent.com/NJjojoj/clash-sub/main/clash-JP.yaml"
+        },
+        {
+          "path": "clash-LT.yaml",
+          "node_count": 3,
+          "last_checked": "2026-12-13T10:41:59.941009Z",
+          "url": "https://raw.githubusercontent.com/NJjojoj/clash-sub/main/clash-LT.yaml"
+        },
+        {
+          "path": "clash-LV.yaml",
+          "node_count": 3,
+          "last_checked": "2026-12-13T10:42:00.081612Z",
+          "url": "https://raw.githubusercontent.com/NJjojoj/clash-sub/main/clash-LV.yaml"
+        },
+        {
+          "path": "clash-MY.yaml",
+          "node_count": 2,
+          "last_checked": "2026-12-13T10:42:00.255652Z",
+          "url": "https://raw.githubusercontent.com/NJjojoj/clash-sub/main/clash-MY.yaml"
+        },
+        {
+          "path": "clash-NG.yaml",
+          "node_count": 2,
+          "last_checked": "2026-12-13T10:42:00.400082Z",
+          "url": "https://raw.githubusercontent.com/NJjojoj/clash-sub/main/clash-NG.yaml"
+        },
+        {
+          "path": "clash-NL.yaml",
+          "node_count": 4,
+          "last_checked": "2026-12-13T10:42:00.567704Z",
+          "url": "https://raw.githubusercontent.com/NJjojoj/clash-sub/main/clash-NL.yaml"
+        },
+        {
+          "path": "clash-PL.yaml",
+          "node_count": 1,
+          "last_checked": "2026-12-13T10:42:00.720578Z",
+          "url": "https://raw.githubusercontent.com/NJjojoj/clash-sub/main/clash-PL.yaml"
+        },
+        {
+          "path": "clash-RO.yaml",
+          "node_count": 2,
+          "last_checked": "2026-12-13T10:42:00.851308Z",
+          "url": "https://raw.githubusercontent.com/NJjojoj/clash-sub/main/clash-RO.yaml"
+        },
+        {
+          "path": "clash-SE.yaml",
+          "node_count": 3,
+          "last_checked": "2026-12-13T10:42:00.992615Z",
+          "url": "https://raw.githubusercontent.com/NJjojoj/clash-sub/main/clash-SE.yaml"
+        },
+        {
+          "path": "clash-SG.yaml",
+          "node_count": 11,
+          "last_checked": "2026-12-13T10:42:01.158261Z",
+          "url": "https://raw.githubusercontent.com/NJjojoj/clash-sub/main/clash-SG.yaml"
+        },
+        {
+          "path": "clash-US.yaml",
+          "node_count": 5,
+          "last_checked": "2026-12-13T10:42:01.457429Z",
+          "url": "https://raw.githubusercontent.com/NJjojoj/clash-sub/main/clash-US.yaml"
+        },
+        {
+          "path": "clash-ZA.yaml",
+          "node_count": 2,
+          "last_checked": "2026-12-13T10:42:01.611371Z",
+          "url": "https://raw.githubusercontent.com/NJjojoj/clash-sub/main/clash-ZA.yaml"
+        },
+        {
+          "path": "clash-verified.yaml",
+          "node_count": 27,
+          "last_checked": "2026-12-13T10:42:01.791370Z",
+          "url": "https://raw.githubusercontent.com/NJjojoj/clash-sub/main/clash-verified.yaml"
+        }
+      ],
+      "last_full_scan": "2026-12-13T10:42:10.971609Z",
+      "last_nodes_update": "2026-12-13T10:42:10.971634Z"
+    },
+    {
       "repository": "marshall888666/free_clash_subscribe",
       "stars": 25,
       "forks": 2,
@@ -13963,7 +14119,7 @@
       "last_nodes_update": "2026-08-15T04:19:48.979177Z"
     }
   ],
-  "updated_at": "2026-12-12 23:30:35",
-  "total_whitelisted_repos": 68,
-  "total_cached_nodes": 73456
+  "updated_at": "2026-12-13 10:42:10",
+  "total_whitelisted_repos": 69,
+  "total_cached_nodes": 73570
 }
