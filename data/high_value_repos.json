@@ -10708,157 +10708,157 @@
       "repository": "huiwin/NodeCollection",
       "stars": 3,
       "forks": 1,
-      "extracted_nodes": 2090,
+      "extracted_nodes": 2188,
       "valid_nodes": 0,
       "quality_score": 0.0,
       "node_files": [
         {
-          "path": "output/clash/11-28.yaml",
-          "node_count": 441,
-          "last_checked": "2026-12-02T13:21:49.381282Z",
-          "url": "https://raw.githubusercontent.com/huiwin/NodeCollection/main/output/clash/11-28.yaml"
+          "path": "output/clash/12-10.yaml",
+          "node_count": 246,
+          "last_checked": "2026-12-14T02:51:14.587350Z",
+          "url": "https://raw.githubusercontent.com/huiwin/NodeCollection/main/output/clash/12-10.yaml"
         },
         {
-          "path": "output/clash/11-29.yaml",
-          "node_count": 209,
-          "last_checked": "2026-12-02T13:21:49.742320Z",
-          "url": "https://raw.githubusercontent.com/huiwin/NodeCollection/main/output/clash/11-29.yaml"
+          "path": "output/clash/12-11.yaml",
+          "node_count": 297,
+          "last_checked": "2026-12-14T02:51:15.025001Z",
+          "url": "https://raw.githubusercontent.com/huiwin/NodeCollection/main/output/clash/12-11.yaml"
         },
         {
-          "path": "output/clash/11-30.yaml",
-          "node_count": 210,
-          "last_checked": "2026-12-02T13:21:50.108177Z",
-          "url": "https://raw.githubusercontent.com/huiwin/NodeCollection/main/output/clash/11-30.yaml"
+          "path": "output/clash/12-12.yaml",
+          "node_count": 256,
+          "last_checked": "2026-12-14T02:51:15.438690Z",
+          "url": "https://raw.githubusercontent.com/huiwin/NodeCollection/main/output/clash/12-12.yaml"
         },
         {
-          "path": "output/clash/12-1.yaml",
-          "node_count": 222,
-          "last_checked": "2026-12-02T13:21:50.459159Z",
-          "url": "https://raw.githubusercontent.com/huiwin/NodeCollection/main/output/clash/12-1.yaml"
+          "path": "output/clash/12-13.yaml",
+          "node_count": 284,
+          "last_checked": "2026-12-14T02:51:15.900033Z",
+          "url": "https://raw.githubusercontent.com/huiwin/NodeCollection/main/output/clash/12-13.yaml"
         },
         {
-          "path": "output/clash/12-2.yaml",
-          "node_count": 220,
-          "last_checked": "2026-12-02T13:21:50.816599Z",
-          "url": "https://raw.githubusercontent.com/huiwin/NodeCollection/main/output/clash/12-2.yaml"
+          "path": "output/clash/12-14.yaml",
+          "node_count": 283,
+          "last_checked": "2026-12-14T02:51:16.329388Z",
+          "url": "https://raw.githubusercontent.com/huiwin/NodeCollection/main/output/clash/12-14.yaml"
         },
         {
           "path": "output/clash/latest.yaml",
-          "node_count": 220,
-          "last_checked": "2026-12-02T13:21:51.125998Z",
+          "node_count": 283,
+          "last_checked": "2026-12-14T02:51:16.721296Z",
           "url": "https://raw.githubusercontent.com/huiwin/NodeCollection/main/output/clash/latest.yaml"
         },
         {
-          "path": "output/merged/11-28.clash.yaml",
-          "node_count": 138,
-          "last_checked": "2026-12-02T13:21:51.454115Z",
-          "url": "https://raw.githubusercontent.com/huiwin/NodeCollection/main/output/merged/11-28.clash.yaml"
-        },
-        {
-          "path": "output/merged/11-28.v2ray.txt",
-          "node_count": 12,
-          "last_checked": "2026-12-02T13:21:51.652625Z",
-          "url": "https://raw.githubusercontent.com/huiwin/NodeCollection/main/output/merged/11-28.v2ray.txt"
-        },
-        {
-          "path": "output/merged/11-29.clash.yaml",
+          "path": "output/merged/12-10.clash.yaml",
           "node_count": 139,
-          "last_checked": "2026-12-02T13:21:52.001855Z",
-          "url": "https://raw.githubusercontent.com/huiwin/NodeCollection/main/output/merged/11-29.clash.yaml"
+          "last_checked": "2026-12-14T02:51:17.076516Z",
+          "url": "https://raw.githubusercontent.com/huiwin/NodeCollection/main/output/merged/12-10.clash.yaml"
         },
         {
-          "path": "output/merged/11-29.v2ray.txt",
-          "node_count": 12,
-          "last_checked": "2026-12-02T13:21:52.180626Z",
-          "url": "https://raw.githubusercontent.com/huiwin/NodeCollection/main/output/merged/11-29.v2ray.txt"
+          "path": "output/merged/12-10.v2ray.txt",
+          "node_count": 35,
+          "last_checked": "2026-12-14T02:51:17.231778Z",
+          "url": "https://raw.githubusercontent.com/huiwin/NodeCollection/main/output/merged/12-10.v2ray.txt"
         },
         {
-          "path": "output/merged/11-30.clash.yaml",
-          "node_count": 135,
-          "last_checked": "2026-12-02T13:21:52.545822Z",
-          "url": "https://raw.githubusercontent.com/huiwin/NodeCollection/main/output/merged/11-30.clash.yaml"
+          "path": "output/merged/12-11.clash.yaml",
+          "node_count": 147,
+          "last_checked": "2026-12-14T02:51:17.583770Z",
+          "url": "https://raw.githubusercontent.com/huiwin/NodeCollection/main/output/merged/12-11.clash.yaml"
         },
         {
-          "path": "output/merged/11-30.v2ray.txt",
-          "node_count": 12,
-          "last_checked": "2026-12-02T13:21:52.699139Z",
-          "url": "https://raw.githubusercontent.com/huiwin/NodeCollection/main/output/merged/11-30.v2ray.txt"
+          "path": "output/merged/12-11.v2ray.txt",
+          "node_count": 31,
+          "last_checked": "2026-12-14T02:51:17.735099Z",
+          "url": "https://raw.githubusercontent.com/huiwin/NodeCollection/main/output/merged/12-11.v2ray.txt"
         },
         {
-          "path": "output/merged/12-1.clash.yaml",
-          "node_count": 141,
-          "last_checked": "2026-12-02T13:21:53.075787Z",
-          "url": "https://raw.githubusercontent.com/huiwin/NodeCollection/main/output/merged/12-1.clash.yaml"
+          "path": "output/merged/12-12.clash.yaml",
+          "node_count": 128,
+          "last_checked": "2026-12-14T02:51:18.093543Z",
+          "url": "https://raw.githubusercontent.com/huiwin/NodeCollection/main/output/merged/12-12.clash.yaml"
         },
         {
-          "path": "output/merged/12-1.v2ray.txt",
-          "node_count": 20,
-          "last_checked": "2026-12-02T13:21:53.267168Z",
-          "url": "https://raw.githubusercontent.com/huiwin/NodeCollection/main/output/merged/12-1.v2ray.txt"
+          "path": "output/merged/12-12.v2ray.txt",
+          "node_count": 10,
+          "last_checked": "2026-12-14T02:51:18.257379Z",
+          "url": "https://raw.githubusercontent.com/huiwin/NodeCollection/main/output/merged/12-12.v2ray.txt"
         },
         {
-          "path": "output/merged/12-2.clash.yaml",
-          "node_count": 140,
-          "last_checked": "2026-12-02T13:21:53.634772Z",
-          "url": "https://raw.githubusercontent.com/huiwin/NodeCollection/main/output/merged/12-2.clash.yaml"
+          "path": "output/merged/12-13.clash.yaml",
+          "node_count": 88,
+          "last_checked": "2026-12-14T02:51:18.610234Z",
+          "url": "https://raw.githubusercontent.com/huiwin/NodeCollection/main/output/merged/12-13.clash.yaml"
         },
         {
-          "path": "output/merged/12-2.v2ray.txt",
-          "node_count": 11,
-          "last_checked": "2026-12-02T13:21:53.795303Z",
-          "url": "https://raw.githubusercontent.com/huiwin/NodeCollection/main/output/merged/12-2.v2ray.txt"
+          "path": "output/merged/12-13.v2ray.txt",
+          "node_count": 8,
+          "last_checked": "2026-12-14T02:51:18.764684Z",
+          "url": "https://raw.githubusercontent.com/huiwin/NodeCollection/main/output/merged/12-13.v2ray.txt"
+        },
+        {
+          "path": "output/merged/12-14.clash.yaml",
+          "node_count": 127,
+          "last_checked": "2026-12-14T02:51:19.110203Z",
+          "url": "https://raw.githubusercontent.com/huiwin/NodeCollection/main/output/merged/12-14.clash.yaml"
+        },
+        {
+          "path": "output/merged/12-14.v2ray.txt",
+          "node_count": 10,
+          "last_checked": "2026-12-14T02:51:19.266931Z",
+          "url": "https://raw.githubusercontent.com/huiwin/NodeCollection/main/output/merged/12-14.v2ray.txt"
         },
         {
           "path": "output/merged/latest.clash.yaml",
-          "node_count": 140,
-          "last_checked": "2026-12-02T13:21:55.082854Z",
+          "node_count": 127,
+          "last_checked": "2026-12-14T02:51:19.604679Z",
           "url": "https://raw.githubusercontent.com/huiwin/NodeCollection/main/output/merged/latest.clash.yaml"
         },
         {
           "path": "output/merged/latest.v2ray.txt",
-          "node_count": 11,
-          "last_checked": "2026-12-02T13:21:55.479600Z",
+          "node_count": 10,
+          "last_checked": "2026-12-14T02:51:19.751361Z",
           "url": "https://raw.githubusercontent.com/huiwin/NodeCollection/main/output/merged/latest.v2ray.txt"
         },
         {
-          "path": "output/v2ray/11-28.txt",
-          "node_count": 49,
-          "last_checked": "2026-12-02T13:21:56.006563Z",
-          "url": "https://raw.githubusercontent.com/huiwin/NodeCollection/main/output/v2ray/11-28.txt"
+          "path": "output/v2ray/12-10.txt",
+          "node_count": 53,
+          "last_checked": "2026-12-14T02:51:19.915633Z",
+          "url": "https://raw.githubusercontent.com/huiwin/NodeCollection/main/output/v2ray/12-10.txt"
         },
         {
-          "path": "output/v2ray/11-29.txt",
+          "path": "output/v2ray/12-11.txt",
+          "node_count": 64,
+          "last_checked": "2026-12-14T02:51:20.098329Z",
+          "url": "https://raw.githubusercontent.com/huiwin/NodeCollection/main/output/v2ray/12-11.txt"
+        },
+        {
+          "path": "output/v2ray/12-12.txt",
+          "node_count": 33,
+          "last_checked": "2026-12-14T02:51:20.289539Z",
+          "url": "https://raw.githubusercontent.com/huiwin/NodeCollection/main/output/v2ray/12-12.txt"
+        },
+        {
+          "path": "output/v2ray/12-13.txt",
           "node_count": 27,
-          "last_checked": "2026-12-02T13:21:56.387705Z",
-          "url": "https://raw.githubusercontent.com/huiwin/NodeCollection/main/output/v2ray/11-29.txt"
+          "last_checked": "2026-12-14T02:51:20.453036Z",
+          "url": "https://raw.githubusercontent.com/huiwin/NodeCollection/main/output/v2ray/12-13.txt"
         },
         {
-          "path": "output/v2ray/11-30.txt",
-          "node_count": 22,
-          "last_checked": "2026-12-02T13:21:56.800978Z",
-          "url": "https://raw.githubusercontent.com/huiwin/NodeCollection/main/output/v2ray/11-30.txt"
-        },
-        {
-          "path": "output/v2ray/12-1.txt",
-          "node_count": 32,
-          "last_checked": "2026-12-02T13:21:57.195136Z",
-          "url": "https://raw.githubusercontent.com/huiwin/NodeCollection/main/output/v2ray/12-1.txt"
-        },
-        {
-          "path": "output/v2ray/12-2.txt",
-          "node_count": 24,
-          "last_checked": "2026-12-02T13:21:58.361864Z",
-          "url": "https://raw.githubusercontent.com/huiwin/NodeCollection/main/output/v2ray/12-2.txt"
+          "path": "output/v2ray/12-14.txt",
+          "node_count": 31,
+          "last_checked": "2026-12-14T02:51:20.609539Z",
+          "url": "https://raw.githubusercontent.com/huiwin/NodeCollection/main/output/v2ray/12-14.txt"
         },
         {
           "path": "output/v2ray/latest.txt",
-          "node_count": 24,
-          "last_checked": "2026-12-02T13:21:58.730900Z",
+          "node_count": 31,
+          "last_checked": "2026-12-14T02:51:20.773030Z",
           "url": "https://raw.githubusercontent.com/huiwin/NodeCollection/main/output/v2ray/latest.txt"
         }
       ],
-      "last_full_scan": "2026-12-02T13:22:16.336453Z",
-      "last_nodes_update": "2026-12-02T13:22:16.336456Z"
+      "last_full_scan": "2026-12-14T02:51:28.723517Z",
+      "last_nodes_update": "2026-12-14T02:51:28.723544Z"
     },
     {
       "repository": "fanqiang123com/free-nodes",
@@ -14119,7 +14119,7 @@
       "last_nodes_update": "2026-08-15T04:19:48.979177Z"
     }
   ],
-  "updated_at": "2026-12-13 10:42:10",
+  "updated_at": "2026-12-14 02:51:28",
   "total_whitelisted_repos": 69,
-  "total_cached_nodes": 73570
+  "total_cached_nodes": 73668
 }
