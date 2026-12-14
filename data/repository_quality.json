@@ -2,42 +2,50 @@
   "repositories": [
     {
       "repository": "ermaozi/get_subscribe",
-      "stars": 9691,
-      "forks": 685,
-      "extracted_nodes": 647,
-      "valid_nodes": 230,
+      "stars": 9698,
+      "forks": 686,
+      "extracted_nodes": 615,
+      "valid_nodes": 210,
       "quality_score": 100
     },
     {
       "repository": "hello-world-1989/cn-news",
-      "stars": 702,
+      "stars": 705,
       "forks": 32,
       "extracted_nodes": 14,
       "valid_nodes": 6,
       "quality_score": 100
     },
     {
-      "repository": "huiwin/NodeCollection",
-      "stars": 3,
-      "forks": 1,
-      "extracted_nodes": 2188,
-      "valid_nodes": 1834,
-      "quality_score": 43.4
+      "repository": "kooker/FreeSubsCheck",
+      "stars": 540,
+      "forks": 66,
+      "extracted_nodes": 543,
+      "valid_nodes": 89,
+      "quality_score": 100
     },
     {
       "repository": "mirrorrepomagic/free-v2ray-public-list",
       "stars": 2,
-      "forks": 1,
+      "forks": 2,
       "extracted_nodes": 3000,
-      "valid_nodes": 1025,
-      "quality_score": 42.6
+      "valid_nodes": 998,
+      "quality_score": 43.6
+    },
+    {
+      "repository": "huiwin/NodeCollection",
+      "stars": 3,
+      "forks": 1,
+      "extracted_nodes": 2253,
+      "valid_nodes": 1919,
+      "quality_score": 43.4
     },
     {
       "repository": "g-star1024/my-clash-subscribe",
       "stars": 1,
       "forks": 0,
-      "extracted_nodes": 137,
-      "valid_nodes": 133,
+      "extracted_nodes": 140,
+      "valid_nodes": 136,
       "quality_score": 40.8
     },
     {
@@ -60,28 +68,44 @@
       "repository": "AriyanMLZM/github-v2ray-configs",
       "stars": 0,
       "forks": 0,
-      "extracted_nodes": 1755,
-      "valid_nodes": 708,
+      "extracted_nodes": 1709,
+      "valid_nodes": 632,
       "quality_score": 40.0
     },
     {
       "repository": "xzm1219311/node-pipeline",
       "stars": 0,
       "forks": 0,
-      "extracted_nodes": 851,
-      "valid_nodes": 467,
+      "extracted_nodes": 493,
+      "valid_nodes": 304,
       "quality_score": 40.0
     },
     {
       "repository": "nichecer/v2ray-node-share",
       "stars": 4,
       "forks": 0,
-      "extracted_nodes": 32,
+      "extracted_nodes": 29,
       "valid_nodes": 0,
       "quality_score": 3.2
     },
     {
-      "repository": "hittyww/antigravity-zh-localization",
+      "repository": "suntangshi/chinese-zhajinhua",
+      "stars": 1,
+      "forks": 0,
+      "extracted_nodes": 0,
+      "valid_nodes": 0,
+      "quality_score": 0.8
+    },
+    {
+      "repository": "Tony-Sean/vpngate-jp",
+      "stars": 1,
+      "forks": 0,
+      "extracted_nodes": 0,
+      "valid_nodes": 0,
+      "quality_score": 0.8
+    },
+    {
+      "repository": "chrismatix/warpstream-pipeline-configuration-id-repro",
       "stars": 0,
       "forks": 0,
       "extracted_nodes": 0,
@@ -89,7 +113,7 @@
       "quality_score": 0.0
     },
     {
-      "repository": "Human1-12/kexue-shangwang-rumen",
+      "repository": "caytien3320-maker/oss-maintainer-kit",
       "stars": 0,
       "forks": 0,
       "extracted_nodes": 0,
@@ -97,23 +121,7 @@
       "quality_score": 0.0
     },
     {
-      "repository": "JGRFW/comfyui-AICG3D-Music",
-      "stars": 0,
-      "forks": 0,
-      "extracted_nodes": 0,
-      "valid_nodes": 0,
-      "quality_score": 0.0
-    },
-    {
-      "repository": "GAMPA228/FarDock",
-      "stars": 0,
-      "forks": 0,
-      "extracted_nodes": 0,
-      "valid_nodes": 0,
-      "quality_score": 0.0
-    },
-    {
-      "repository": "Xhwe-x/LibreTV-Desktop",
+      "repository": "luka-n8n-nodes/.github",
       "stars": 0,
       "forks": 0,
       "extracted_nodes": 0,
@@ -121,5 +129,5 @@
       "quality_score": 0.0
     }
   ],
-  "updated_at": "2026-12-14 02:51:46"
+  "updated_at": "2026-12-14 20:11:57"
 }
