@@ -2,7 +2,7 @@
   "repositories": [
     {
       "repository": "ermaozi/get_subscribe",
-      "stars": 9728,
+      "stars": 9729,
       "forks": 686,
       "extracted_nodes": 818,
       "valid_nodes": 421,
@@ -12,8 +12,8 @@
       "repository": "MohammadBahemmat/V2ray-Collector",
       "stars": 100,
       "forks": 85,
-      "extracted_nodes": 1045,
-      "valid_nodes": 208,
+      "extracted_nodes": 738,
+      "valid_nodes": 199,
       "quality_score": 100
     },
     {
@@ -25,27 +25,43 @@
       "quality_score": 100
     },
     {
-      "repository": "Leechuihui/FreeHarbor",
-      "stars": 14,
-      "forks": 0,
-      "extracted_nodes": 1620,
-      "valid_nodes": 150,
-      "quality_score": 51.2
+      "repository": "chengaopan/AutoMergePublicNodes",
+      "stars": 8567,
+      "forks": 1272,
+      "extracted_nodes": 719,
+      "valid_nodes": 259,
+      "quality_score": 100
     },
     {
-      "repository": "myominn062-svg/mk-studio-vpn-service",
-      "stars": 6,
-      "forks": 0,
+      "repository": "mohamadfg-dev/telegram-v2ray-configs-collector",
+      "stars": 99,
+      "forks": 8,
+      "extracted_nodes": 359,
+      "valid_nodes": 35,
+      "quality_score": 88.0
+    },
+    {
+      "repository": "danmaifu/mianfeijiedian",
+      "stars": 174,
+      "forks": 8,
       "extracted_nodes": 3000,
-      "valid_nodes": 1164,
-      "quality_score": 44.8
+      "valid_nodes": 724,
+      "quality_score": 88.0
+    },
+    {
+      "repository": "LalatinaHub/LatinaSub",
+      "stars": 12,
+      "forks": 3,
+      "extracted_nodes": 500,
+      "valid_nodes": 500,
+      "quality_score": 52.6
     },
     {
       "repository": "mirrorrepomagic/free-v2ray-public-list",
       "stars": 2,
       "forks": 2,
       "extracted_nodes": 3000,
-      "valid_nodes": 1076,
+      "valid_nodes": 1159,
       "quality_score": 43.6
     },
     {
@@ -76,60 +92,20 @@
       "repository": "AriyanMLZM/github-v2ray-configs",
       "stars": 0,
       "forks": 0,
-      "extracted_nodes": 2198,
-      "valid_nodes": 812,
+      "extracted_nodes": 2162,
+      "valid_nodes": 890,
       "quality_score": 40.0
     },
     {
       "repository": "xzm1219311/node-pipeline",
       "stars": 0,
       "forks": 0,
-      "extracted_nodes": 612,
-      "valid_nodes": 375,
+      "extracted_nodes": 785,
+      "valid_nodes": 473,
       "quality_score": 40.0
     },
     {
-      "repository": "jinzhe333/huashijie-share",
-      "stars": 8,
-      "forks": 7,
-      "extracted_nodes": 0,
-      "valid_nodes": 0,
-      "quality_score": 13.4
-    },
-    {
-      "repository": "nichecer/v2ray-node-share",
-      "stars": 6,
-      "forks": 0,
-      "extracted_nodes": 20,
-      "valid_nodes": 0,
-      "quality_score": 4.8
-    },
-    {
-      "repository": "jsnjcm/grok-x-cursor-china",
-      "stars": 1,
-      "forks": 0,
-      "extracted_nodes": 0,
-      "valid_nodes": 0,
-      "quality_score": 0.8
-    },
-    {
-      "repository": "jsnjcm/claude-pro-china",
-      "stars": 1,
-      "forks": 0,
-      "extracted_nodes": 0,
-      "valid_nodes": 0,
-      "quality_score": 0.8
-    },
-    {
-      "repository": "loopgap/TetherBench",
-      "stars": 1,
-      "forks": 0,
-      "extracted_nodes": 0,
-      "valid_nodes": 0,
-      "quality_score": 0.8
-    },
-    {
-      "repository": "proflee/tinc-dashboard",
+      "repository": "oleggbelofd-blip/warp-config-generator-vercel",
       "stars": 0,
       "forks": 0,
       "extracted_nodes": 0,
@@ -137,7 +113,7 @@
       "quality_score": 0.0
     },
     {
-      "repository": "Revolution1/palsproxy",
+      "repository": "revverwang/bilingual-digest",
       "stars": 0,
       "forks": 0,
       "extracted_nodes": 0,
@@ -145,5 +121,5 @@
       "quality_score": 0.0
     }
   ],
-  "updated_at": "2026-12-17 17:27:04"
+  "updated_at": "2026-12-17 23:18:11"
 }
