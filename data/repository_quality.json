@@ -4,48 +4,32 @@
       "repository": "ermaozi/get_subscribe",
       "stars": 9722,
       "forks": 686,
-      "extracted_nodes": 774,
-      "valid_nodes": 358,
+      "extracted_nodes": 827,
+      "valid_nodes": 415,
       "quality_score": 100
     },
     {
       "repository": "MohammadBahemmat/V2ray-Collector",
       "stars": 100,
       "forks": 84,
-      "extracted_nodes": 657,
-      "valid_nodes": 111,
+      "extracted_nodes": 454,
+      "valid_nodes": 69,
       "quality_score": 100
     },
     {
-      "repository": "hello-world-1989/cn-news",
-      "stars": 710,
-      "forks": 32,
-      "extracted_nodes": 14,
-      "valid_nodes": 6,
-      "quality_score": 100
-    },
-    {
-      "repository": "chengaopan/AutoMergePublicNodes",
-      "stars": 8559,
-      "forks": 1271,
-      "extracted_nodes": 721,
-      "valid_nodes": 234,
-      "quality_score": 100
-    },
-    {
-      "repository": "VPN-Subcription-Links/ClashX-V2Ray-TopFreeProxy",
-      "stars": 5889,
-      "forks": 435,
-      "extracted_nodes": 838,
-      "valid_nodes": 143,
+      "repository": "WLget/V2Ray_configs_64",
+      "stars": 319,
+      "forks": 25,
+      "extracted_nodes": 53,
+      "valid_nodes": 28,
       "quality_score": 100
     },
     {
       "repository": "mohamadfg-dev/telegram-v2ray-configs-collector",
       "stars": 99,
       "forks": 8,
-      "extracted_nodes": 355,
-      "valid_nodes": 31,
+      "extracted_nodes": 359,
+      "valid_nodes": 37,
       "quality_score": 88.0
     },
     {
@@ -53,23 +37,15 @@
       "stars": 2,
       "forks": 2,
       "extracted_nodes": 3000,
-      "valid_nodes": 1028,
+      "valid_nodes": 1068,
       "quality_score": 43.6
-    },
-    {
-      "repository": "huiwin/NodeCollection",
-      "stars": 3,
-      "forks": 1,
-      "extracted_nodes": 1531,
-      "valid_nodes": 1341,
-      "quality_score": 43.4
     },
     {
       "repository": "g-star1024/my-clash-subscribe",
       "stars": 1,
       "forks": 0,
       "extracted_nodes": 122,
-      "valid_nodes": 122,
+      "valid_nodes": 119,
       "quality_score": 40.8
     },
     {
@@ -92,44 +68,28 @@
       "repository": "AriyanMLZM/github-v2ray-configs",
       "stars": 0,
       "forks": 0,
-      "extracted_nodes": 2001,
-      "valid_nodes": 857,
+      "extracted_nodes": 2083,
+      "valid_nodes": 993,
       "quality_score": 40.0
     },
     {
       "repository": "xzm1219311/node-pipeline",
       "stars": 0,
       "forks": 0,
-      "extracted_nodes": 560,
-      "valid_nodes": 364,
+      "extracted_nodes": 834,
+      "valid_nodes": 464,
       "quality_score": 40.0
     },
     {
-      "repository": "xiaozeng2515/vpngate-jp-sub",
-      "stars": 0,
+      "repository": "nichecer/v2ray-node-share",
+      "stars": 6,
       "forks": 0,
-      "extracted_nodes": 20,
-      "valid_nodes": 20,
-      "quality_score": 40.0
-    },
-    {
-      "repository": "kilobyt1/warpforge",
-      "stars": 5,
-      "forks": 1,
-      "extracted_nodes": 0,
+      "extracted_nodes": 19,
       "valid_nodes": 0,
-      "quality_score": 5.0
+      "quality_score": 4.8
     },
     {
-      "repository": "aitns/free-nodes",
-      "stars": 2,
-      "forks": 1,
-      "extracted_nodes": 0,
-      "valid_nodes": 0,
-      "quality_score": 2.6
-    },
-    {
-      "repository": "Hexagone-apify/china-company-data",
+      "repository": "AyzRuoshui/dsh-plugin-winetoken",
       "stars": 0,
       "forks": 0,
       "extracted_nodes": 0,
@@ -137,7 +97,7 @@
       "quality_score": 0.0
     },
     {
-      "repository": "hfengengfyccb-collab/Pixai-Tagger-ONNX-comfyui-node",
+      "repository": "mengmengjiang1999/ai-cost-compass",
       "stars": 0,
       "forks": 0,
       "extracted_nodes": 0,
@@ -145,7 +105,7 @@
       "quality_score": 0.0
     },
     {
-      "repository": "294743105/proxy-node-hub",
+      "repository": "MIGAO22/CF-vps-sub",
       "stars": 0,
       "forks": 0,
       "extracted_nodes": 0,
@@ -153,7 +113,7 @@
       "quality_score": 0.0
     },
     {
-      "repository": "Lumos-exe/graph-node-classification-experiments",
+      "repository": "GuangyuZhu04/supernode_simulation",
       "stars": 0,
       "forks": 0,
       "extracted_nodes": 0,
@@ -161,5 +121,5 @@
       "quality_score": 0.0
     }
   ],
-  "updated_at": "2026-12-16 20:33:22"
+  "updated_at": "2026-12-17 03:50:01"
 }
