@@ -11065,6 +11065,78 @@
       "last_nodes_update": "2026-11-04T03:47:37.579692Z"
     },
     {
+      "repository": "Leechuihui/FreeHarbor",
+      "stars": 14,
+      "forks": 0,
+      "extracted_nodes": 1620,
+      "valid_nodes": 0,
+      "quality_score": 0.0,
+      "node_files": [
+        {
+          "path": "clients/clash.yaml",
+          "node_count": 27,
+          "last_checked": "2026-12-17T17:26:26.227149Z",
+          "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/clients/clash.yaml"
+        },
+        {
+          "path": "data/region-cand.json",
+          "node_count": 1769,
+          "last_checked": "2026-12-17T17:26:27.527416Z",
+          "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/data/region-cand.json"
+        },
+        {
+          "path": "data/verified.json",
+          "node_count": 27,
+          "last_checked": "2026-12-17T17:26:27.703114Z",
+          "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/data/verified.json"
+        },
+        {
+          "path": "sub/all.base64.txt",
+          "node_count": 27,
+          "last_checked": "2026-12-17T17:26:28.158089Z",
+          "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/all.base64.txt"
+        },
+        {
+          "path": "sub/all.txt",
+          "node_count": 27,
+          "last_checked": "2026-12-17T17:26:28.290738Z",
+          "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/all.txt"
+        },
+        {
+          "path": "sub/best.txt",
+          "node_count": 27,
+          "last_checked": "2026-12-17T17:26:28.453417Z",
+          "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/best.txt"
+        },
+        {
+          "path": "sub/trojan.txt",
+          "node_count": 2,
+          "last_checked": "2026-12-17T17:26:28.601825Z",
+          "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/trojan.txt"
+        },
+        {
+          "path": "sub/verified.txt",
+          "node_count": 27,
+          "last_checked": "2026-12-17T17:26:28.740324Z",
+          "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/verified.txt"
+        },
+        {
+          "path": "sub/vless.txt",
+          "node_count": 12,
+          "last_checked": "2026-12-17T17:26:28.878714Z",
+          "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/vless.txt"
+        },
+        {
+          "path": "sub/vmess.txt",
+          "node_count": 13,
+          "last_checked": "2026-12-17T17:26:29.012259Z",
+          "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/vmess.txt"
+        }
+      ],
+      "last_full_scan": "2026-12-17T17:26:33.833928Z",
+      "last_nodes_update": "2026-12-17T17:26:33.833950Z"
+    },
+    {
       "repository": "bily1258-design/beimi",
       "stars": 1,
       "forks": 0,
@@ -12607,66 +12679,6 @@
       "last_nodes_update": "2026-12-11T09:54:32.873689Z"
     },
     {
-      "repository": "Leechuihui/FreeHarbor",
-      "stars": 7,
-      "forks": 0,
-      "extracted_nodes": 498,
-      "valid_nodes": 0,
-      "quality_score": 0.0,
-      "node_files": [
-        {
-          "path": "clients/clash.yaml",
-          "node_count": 252,
-          "last_checked": "2026-12-07T21:09:01.822090Z",
-          "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/clients/clash.yaml"
-        },
-        {
-          "path": "sub/all.base64.txt",
-          "node_count": 252,
-          "last_checked": "2026-12-07T21:09:02.326710Z",
-          "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/all.base64.txt"
-        },
-        {
-          "path": "sub/all.txt",
-          "node_count": 252,
-          "last_checked": "2026-12-07T21:09:02.419085Z",
-          "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/all.txt"
-        },
-        {
-          "path": "sub/best.txt",
-          "node_count": 20,
-          "last_checked": "2026-12-07T21:09:02.496338Z",
-          "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/best.txt"
-        },
-        {
-          "path": "sub/trojan.txt",
-          "node_count": 4,
-          "last_checked": "2026-12-07T21:09:02.569517Z",
-          "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/trojan.txt"
-        },
-        {
-          "path": "sub/verified.txt",
-          "node_count": 252,
-          "last_checked": "2026-12-07T21:09:02.635614Z",
-          "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/verified.txt"
-        },
-        {
-          "path": "sub/vless.txt",
-          "node_count": 191,
-          "last_checked": "2026-12-07T21:09:02.711337Z",
-          "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/vless.txt"
-        },
-        {
-          "path": "sub/vmess.txt",
-          "node_count": 57,
-          "last_checked": "2026-12-07T21:09:02.778021Z",
-          "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/vmess.txt"
-        }
-      ],
-      "last_full_scan": "2026-12-07T21:09:04.981393Z",
-      "last_nodes_update": "2026-12-07T21:09:04.981397Z"
-    },
-    {
       "repository": "xiaxiamu876-prog/FreeProxyHub",
       "stars": 1,
       "forks": 1,
@@ -14161,7 +14173,7 @@
       "last_nodes_update": "2026-08-15T04:19:48.979177Z"
     }
   ],
-  "updated_at": "2026-12-17 10:41:31",
+  "updated_at": "2026-12-17 17:26:33",
   "total_whitelisted_repos": 69,
-  "total_cached_nodes": 73934
+  "total_cached_nodes": 75056
 }
