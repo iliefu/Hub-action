@@ -2,18 +2,18 @@
   "repositories": [
     {
       "repository": "ermaozi/get_subscribe",
-      "stars": 9729,
-      "forks": 686,
+      "stars": 9730,
+      "forks": 687,
       "extracted_nodes": 821,
-      "valid_nodes": 430,
+      "valid_nodes": 429,
       "quality_score": 100
     },
     {
       "repository": "MohammadBahemmat/V2ray-Collector",
       "stars": 100,
       "forks": 85,
-      "extracted_nodes": 604,
-      "valid_nodes": 134,
+      "extracted_nodes": 867,
+      "valid_nodes": 156,
       "quality_score": 100
     },
     {
@@ -25,35 +25,27 @@
       "quality_score": 100
     },
     {
-      "repository": "lanzm/MetaFetch",
-      "stars": 75,
-      "forks": 14,
-      "extracted_nodes": 701,
-      "valid_nodes": 451,
-      "quality_score": 94.0
-    },
-    {
       "repository": "mirrorrepomagic/free-v2ray-public-list",
       "stars": 2,
       "forks": 2,
       "extracted_nodes": 3000,
-      "valid_nodes": 1083,
+      "valid_nodes": 1173,
       "quality_score": 43.6
     },
     {
-      "repository": "Komeiji6/Clash-config",
+      "repository": "huiwin/NodeCollection",
       "stars": 3,
-      "forks": 0,
-      "extracted_nodes": 48,
-      "valid_nodes": 46,
-      "quality_score": 42.4
+      "forks": 1,
+      "extracted_nodes": 1333,
+      "valid_nodes": 1189,
+      "quality_score": 43.4
     },
     {
       "repository": "g-star1024/my-clash-subscribe",
       "stars": 1,
       "forks": 0,
-      "extracted_nodes": 150,
-      "valid_nodes": 150,
+      "extracted_nodes": 148,
+      "valid_nodes": 146,
       "quality_score": 40.8
     },
     {
@@ -76,36 +68,20 @@
       "repository": "AriyanMLZM/github-v2ray-configs",
       "stars": 0,
       "forks": 0,
-      "extracted_nodes": 2191,
-      "valid_nodes": 987,
+      "extracted_nodes": 2197,
+      "valid_nodes": 898,
       "quality_score": 40.0
     },
     {
       "repository": "xzm1219311/node-pipeline",
       "stars": 0,
       "forks": 0,
-      "extracted_nodes": 901,
-      "valid_nodes": 502,
+      "extracted_nodes": 960,
+      "valid_nodes": 582,
       "quality_score": 40.0
     },
     {
-      "repository": "nichecer/v2ray-node-share",
-      "stars": 6,
-      "forks": 0,
-      "extracted_nodes": 19,
-      "valid_nodes": 0,
-      "quality_score": 4.8
-    },
-    {
-      "repository": "LANMIN-X/Codex-PixFlow",
-      "stars": 0,
-      "forks": 1,
-      "extracted_nodes": 0,
-      "valid_nodes": 0,
-      "quality_score": 1.0
-    },
-    {
-      "repository": "Juwan-Hwang/submorph",
+      "repository": "miravyndev/lobby-warp",
       "stars": 0,
       "forks": 0,
       "extracted_nodes": 0,
@@ -113,7 +89,7 @@
       "quality_score": 0.0
     },
     {
-      "repository": "skywhyzer/GLWARP",
+      "repository": "unmeaning717/route-doctor",
       "stars": 0,
       "forks": 0,
       "extracted_nodes": 0,
@@ -121,7 +97,7 @@
       "quality_score": 0.0
     },
     {
-      "repository": "4fuu/gkd-subscription",
+      "repository": "Clemensmas/BBPlayer-custom",
       "stars": 0,
       "forks": 0,
       "extracted_nodes": 0,
@@ -129,7 +105,7 @@
       "quality_score": 0.0
     },
     {
-      "repository": "yuanyeichen/space-elevator",
+      "repository": "hamugua/kpw3-legado-sources",
       "stars": 0,
       "forks": 0,
       "extracted_nodes": 0,
@@ -137,5 +113,5 @@
       "quality_score": 0.0
     }
   ],
-  "updated_at": "2026-12-18 03:03:53"
+  "updated_at": "2026-12-18 10:11:21"
 }

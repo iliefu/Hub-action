@@ -13841,12 +13841,12 @@
         {
           "path": "clash.yaml",
           "node_count": 148,
-          "last_checked": "2026-12-11T09:54:02.884603Z",
+          "last_checked": "2026-12-18T10:10:22.074342Z",
           "url": "https://raw.githubusercontent.com/g-star1024/my-clash-subscribe/main/clash.yaml"
         }
       ],
-      "last_full_scan": "2026-12-11T09:54:32.873613Z",
-      "last_nodes_update": "2026-12-11T09:54:32.873638Z"
+      "last_full_scan": "2026-12-18T10:11:12.252573Z",
+      "last_nodes_update": "2026-12-18T10:11:12.252588Z"
     },
     {
       "repository": "WLget/V2Ray_configs_64",
@@ -14245,7 +14245,7 @@
       "last_nodes_update": "2026-08-15T04:19:48.979177Z"
     }
   ],
-  "updated_at": "2026-12-18 03:03:37",
+  "updated_at": "2026-12-18 10:11:12",
   "total_whitelisted_repos": 69,
   "total_cached_nodes": 75056
 }
