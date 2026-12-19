@@ -4,16 +4,24 @@
       "repository": "ermaozi/get_subscribe",
       "stars": 9734,
       "forks": 687,
-      "extracted_nodes": 775,
-      "valid_nodes": 405,
+      "extracted_nodes": 780,
+      "valid_nodes": 389,
       "quality_score": 100
     },
     {
       "repository": "MohammadBahemmat/V2ray-Collector",
       "stars": 100,
       "forks": 85,
-      "extracted_nodes": 408,
-      "valid_nodes": 75,
+      "extracted_nodes": 779,
+      "valid_nodes": 226,
+      "quality_score": 100
+    },
+    {
+      "repository": "WLget/V2Ray_configs_64",
+      "stars": 319,
+      "forks": 25,
+      "extracted_nodes": 255,
+      "valid_nodes": 130,
       "quality_score": 100
     },
     {
@@ -21,40 +29,24 @@
       "stars": 712,
       "forks": 32,
       "extracted_nodes": 14,
-      "valid_nodes": 6,
+      "valid_nodes": 3,
       "quality_score": 100
-    },
-    {
-      "repository": "WLget/V2Ray_configs_64",
-      "stars": 319,
-      "forks": 25,
-      "extracted_nodes": 4,
-      "valid_nodes": 1,
-      "quality_score": 100
-    },
-    {
-      "repository": "lanzm/MetaFetch",
-      "stars": 76,
-      "forks": 14,
-      "extracted_nodes": 1081,
-      "valid_nodes": 686,
-      "quality_score": 94.0
-    },
-    {
-      "repository": "mohamadfg-dev/telegram-v2ray-configs-collector",
-      "stars": 99,
-      "forks": 8,
-      "extracted_nodes": 366,
-      "valid_nodes": 42,
-      "quality_score": 88.0
     },
     {
       "repository": "mirrorrepomagic/free-v2ray-public-list",
       "stars": 2,
       "forks": 2,
       "extracted_nodes": 3000,
-      "valid_nodes": 1129,
+      "valid_nodes": 1139,
       "quality_score": 43.6
+    },
+    {
+      "repository": "huiwin/NodeCollection",
+      "stars": 3,
+      "forks": 1,
+      "extracted_nodes": 955,
+      "valid_nodes": 886,
+      "quality_score": 43.4
     },
     {
       "repository": "g-star1024/my-clash-subscribe",
@@ -84,20 +76,44 @@
       "repository": "AriyanMLZM/github-v2ray-configs",
       "stars": 0,
       "forks": 0,
-      "extracted_nodes": 2281,
-      "valid_nodes": 995,
+      "extracted_nodes": 2283,
+      "valid_nodes": 897,
       "quality_score": 40.0
     },
     {
       "repository": "xzm1219311/node-pipeline",
       "stars": 0,
       "forks": 0,
-      "extracted_nodes": 988,
-      "valid_nodes": 628,
+      "extracted_nodes": 1083,
+      "valid_nodes": 636,
       "quality_score": 40.0
     },
     {
-      "repository": "user-mf/warp-configuration-generator",
+      "repository": "fanqiang123com/free-nodes",
+      "stars": 0,
+      "forks": 0,
+      "extracted_nodes": 421,
+      "valid_nodes": 420,
+      "quality_score": 40.0
+    },
+    {
+      "repository": "nichecer/v2ray-node-share",
+      "stars": 6,
+      "forks": 0,
+      "extracted_nodes": 48,
+      "valid_nodes": 0,
+      "quality_score": 4.8
+    },
+    {
+      "repository": "StephenJose-Dai/WavePilot",
+      "stars": 1,
+      "forks": 0,
+      "extracted_nodes": 0,
+      "valid_nodes": 0,
+      "quality_score": 0.8
+    },
+    {
+      "repository": "HUA179/panorama-calendar",
       "stars": 0,
       "forks": 0,
       "extracted_nodes": 0,
@@ -105,5 +121,5 @@
       "quality_score": 0.0
     }
   ],
-  "updated_at": "2026-12-18 23:14:33"
+  "updated_at": "2026-12-19 02:59:24"
 }

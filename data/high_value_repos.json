@@ -10957,30 +10957,6 @@
       "last_nodes_update": "2026-12-14T02:51:28.723544Z"
     },
     {
-      "repository": "fanqiang123com/free-nodes",
-      "stars": 0,
-      "forks": 0,
-      "extracted_nodes": 2029,
-      "valid_nodes": 0,
-      "quality_score": 0.0,
-      "node_files": [
-        {
-          "path": "clash.yaml",
-          "node_count": 281,
-          "last_checked": "2026-12-06T22:31:12.692470Z",
-          "url": "https://raw.githubusercontent.com/fanqiang123com/free-nodes/main/clash.yaml"
-        },
-        {
-          "path": "v2ray.txt",
-          "node_count": 2178,
-          "last_checked": "2026-12-06T22:31:13.298711Z",
-          "url": "https://raw.githubusercontent.com/fanqiang123com/free-nodes/main/v2ray.txt"
-        }
-      ],
-      "last_full_scan": "2026-12-06T22:31:14.716472Z",
-      "last_nodes_update": "2026-12-06T22:31:14.716477Z"
-    },
-    {
       "repository": "AriyanMLZM/github-v2ray-configs",
       "stars": 0,
       "forks": 0,
@@ -12805,6 +12781,30 @@
       "last_nodes_update": "2026-12-16T09:02:13.114050Z"
     },
     {
+      "repository": "fanqiang123com/free-nodes",
+      "stars": 0,
+      "forks": 0,
+      "extracted_nodes": 421,
+      "valid_nodes": 0,
+      "quality_score": 0.0,
+      "node_files": [
+        {
+          "path": "clash.yaml",
+          "node_count": 420,
+          "last_checked": "2026-12-19T02:59:04.837345Z",
+          "url": "https://raw.githubusercontent.com/fanqiang123com/free-nodes/main/clash.yaml"
+        },
+        {
+          "path": "sing-box.json",
+          "node_count": 1,
+          "last_checked": "2026-12-19T02:59:05.148731Z",
+          "url": "https://raw.githubusercontent.com/fanqiang123com/free-nodes/main/sing-box.json"
+        }
+      ],
+      "last_full_scan": "2026-12-19T02:59:11.089247Z",
+      "last_nodes_update": "2026-12-19T02:59:11.089275Z"
+    },
+    {
       "repository": "xzm1219311/node-pipeline",
       "stars": 0,
       "forks": 0,
@@ -13615,6 +13615,24 @@
       "last_nodes_update": "2026-10-11T23:18:08.515002Z"
     },
     {
+      "repository": "WLget/V2Ray_configs_64",
+      "stars": 319,
+      "forks": 25,
+      "extracted_nodes": 255,
+      "valid_nodes": 0,
+      "quality_score": 0.0,
+      "node_files": [
+        {
+          "path": "ConfigSub_list.txt",
+          "node_count": 271,
+          "last_checked": "2026-12-19T02:59:06.216462Z",
+          "url": "https://raw.githubusercontent.com/WLget/V2Ray_configs_64/master/ConfigSub_list.txt"
+        }
+      ],
+      "last_full_scan": "2026-12-19T02:59:11.089330Z",
+      "last_nodes_update": "2026-12-19T02:59:11.089335Z"
+    },
+    {
       "repository": "peasoft/NoMoreWalls",
       "stars": 3353,
       "forks": 534,
@@ -13847,24 +13865,6 @@
       ],
       "last_full_scan": "2026-12-18T10:11:12.252573Z",
       "last_nodes_update": "2026-12-18T10:11:12.252588Z"
-    },
-    {
-      "repository": "WLget/V2Ray_configs_64",
-      "stars": 284,
-      "forks": 25,
-      "extracted_nodes": 142,
-      "valid_nodes": 0,
-      "quality_score": 0.0,
-      "node_files": [
-        {
-          "path": "ConfigSub_list.txt",
-          "node_count": 147,
-          "last_checked": "2026-07-17T01:33:54.295160Z",
-          "url": "https://raw.githubusercontent.com/WLget/V2Ray_configs_64/master/ConfigSub_list.txt"
-        }
-      ],
-      "last_full_scan": "2026-07-17T01:33:55.095664Z",
-      "last_nodes_update": "2026-07-17T01:33:55.095689Z"
     },
     {
       "repository": "saishun/TyporaTheme",
@@ -14245,7 +14245,7 @@
       "last_nodes_update": "2026-08-15T04:19:48.979177Z"
     }
   ],
-  "updated_at": "2026-12-18 23:14:21",
+  "updated_at": "2026-12-19 02:59:11",
   "total_whitelisted_repos": 69,
-  "total_cached_nodes": 75056
+  "total_cached_nodes": 73561
 }
