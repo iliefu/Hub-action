@@ -2,18 +2,10 @@
   "repositories": [
     {
       "repository": "ermaozi/get_subscribe",
-      "stars": 9736,
+      "stars": 9738,
       "forks": 687,
-      "extracted_nodes": 780,
-      "valid_nodes": 389,
-      "quality_score": 100
-    },
-    {
-      "repository": "MohammadBahemmat/V2ray-Collector",
-      "stars": 100,
-      "forks": 85,
-      "extracted_nodes": 904,
-      "valid_nodes": 115,
+      "extracted_nodes": 788,
+      "valid_nodes": 405,
       "quality_score": 100
     },
     {
@@ -25,20 +17,20 @@
       "quality_score": 100
     },
     {
-      "repository": "marshall888666/free_clash_subscribe",
-      "stars": 25,
-      "forks": 2,
-      "extracted_nodes": 68,
-      "valid_nodes": 13,
-      "quality_score": 62.0
-    },
-    {
       "repository": "mirrorrepomagic/free-v2ray-public-list",
       "stars": 2,
       "forks": 2,
       "extracted_nodes": 3000,
-      "valid_nodes": 1181,
+      "valid_nodes": 1127,
       "quality_score": 43.6
+    },
+    {
+      "repository": "huiwin/NodeCollection",
+      "stars": 3,
+      "forks": 1,
+      "extracted_nodes": 999,
+      "valid_nodes": 931,
+      "quality_score": 43.4
     },
     {
       "repository": "g-star1024/my-clash-subscribe",
@@ -46,6 +38,14 @@
       "forks": 0,
       "extracted_nodes": 150,
       "valid_nodes": 150,
+      "quality_score": 40.8
+    },
+    {
+      "repository": "awwy1222/node-checker-sub",
+      "stars": 1,
+      "forks": 0,
+      "extracted_nodes": 39,
+      "valid_nodes": 32,
       "quality_score": 40.8
     },
     {
@@ -68,20 +68,28 @@
       "repository": "AriyanMLZM/github-v2ray-configs",
       "stars": 0,
       "forks": 0,
-      "extracted_nodes": 2156,
-      "valid_nodes": 893,
+      "extracted_nodes": 2309,
+      "valid_nodes": 1076,
       "quality_score": 40.0
     },
     {
       "repository": "xzm1219311/node-pipeline",
       "stars": 0,
       "forks": 0,
-      "extracted_nodes": 1084,
-      "valid_nodes": 704,
+      "extracted_nodes": 1126,
+      "valid_nodes": 735,
       "quality_score": 40.0
     },
     {
-      "repository": "tulkun001/Sing-Box-Pro",
+      "repository": "nichecer/v2ray-node-share",
+      "stars": 6,
+      "forks": 0,
+      "extracted_nodes": 47,
+      "valid_nodes": 0,
+      "quality_score": 4.8
+    },
+    {
+      "repository": "ThzxxArt/Ostium",
       "stars": 1,
       "forks": 0,
       "extracted_nodes": 0,
@@ -89,15 +97,7 @@
       "quality_score": 0.8
     },
     {
-      "repository": "qjw951215-collab/LibreTV-iOS-Android",
-      "stars": 0,
-      "forks": 0,
-      "extracted_nodes": 0,
-      "valid_nodes": 0,
-      "quality_score": 0.0
-    },
-    {
-      "repository": "BlueGrassN/Relvo",
+      "repository": "lianlianlian39/-opencv-",
       "stars": 0,
       "forks": 0,
       "extracted_nodes": 0,
@@ -105,5 +105,5 @@
       "quality_score": 0.0
     }
   ],
-  "updated_at": "2026-12-19 09:44:40"
+  "updated_at": "2026-12-19 16:13:41"
 }
