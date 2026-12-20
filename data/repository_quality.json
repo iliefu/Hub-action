@@ -1,19 +1,19 @@
 {
   "repositories": [
     {
-      "repository": "MohammadBahemmat/V2ray-Collector",
-      "stars": 100,
-      "forks": 85,
-      "extracted_nodes": 933,
-      "valid_nodes": 160,
+      "repository": "ermaozi/get_subscribe",
+      "stars": 9747,
+      "forks": 687,
+      "extracted_nodes": 767,
+      "valid_nodes": 376,
       "quality_score": 100
     },
     {
-      "repository": "ermaozi/get_subscribe",
-      "stars": 9742,
-      "forks": 687,
-      "extracted_nodes": 877,
-      "valid_nodes": 476,
+      "repository": "MohammadBahemmat/V2ray-Collector",
+      "stars": 100,
+      "forks": 85,
+      "extracted_nodes": 1069,
+      "valid_nodes": 175,
       "quality_score": 100
     },
     {
@@ -29,63 +29,47 @@
       "stars": 25,
       "forks": 2,
       "extracted_nodes": 75,
-      "valid_nodes": 20,
+      "valid_nodes": 16,
       "quality_score": 62.0
     },
     {
-      "repository": "DarknessShade/Amnezia-VPN-Config",
-      "stars": 75,
-      "forks": 21,
+      "repository": "xingbofeng/HearthStoneHelm",
+      "stars": 46,
+      "forks": 14,
       "extracted_nodes": 0,
       "valid_nodes": 0,
-      "quality_score": 60
-    },
-    {
-      "repository": "byJoey/cfnew-panel",
-      "stars": 342,
-      "forks": 516,
-      "extracted_nodes": 0,
-      "valid_nodes": 0,
-      "quality_score": 60
-    },
-    {
-      "repository": "byJoey/dun",
-      "stars": 265,
-      "forks": 124,
-      "extracted_nodes": 0,
-      "valid_nodes": 0,
-      "quality_score": 60
-    },
-    {
-      "repository": "byJoey/cfnew-node",
-      "stars": 465,
-      "forks": 384,
-      "extracted_nodes": 0,
-      "valid_nodes": 0,
-      "quality_score": 60
-    },
-    {
-      "repository": "byJoey/fanout",
-      "stars": 410,
-      "forks": 196,
-      "extracted_nodes": 0,
-      "valid_nodes": 0,
-      "quality_score": 60
+      "quality_score": 50.8
     },
     {
       "repository": "mirrorrepomagic/free-v2ray-public-list",
       "stars": 2,
       "forks": 2,
       "extracted_nodes": 3000,
-      "valid_nodes": 1211,
+      "valid_nodes": 1178,
       "quality_score": 43.6
+    },
+    {
+      "repository": "huiwin/NodeCollection",
+      "stars": 3,
+      "forks": 1,
+      "extracted_nodes": 1110,
+      "valid_nodes": 1090,
+      "quality_score": 43.4
+    },
+    {
+      "repository": "DinonowDev/v2open",
+      "stars": 51,
+      "forks": 2,
+      "extracted_nodes": 0,
+      "valid_nodes": 0,
+      "quality_score": 42.0
     },
     {
       "repository": "g-star1024/my-clash-subscribe",
       "stars": 1,
       "forks": 0,
       "extracted_nodes": 150,
-      "valid_nodes": 150,
+      "valid_nodes": 149,
       "quality_score": 40.8
     },
     {
@@ -108,60 +92,52 @@
       "repository": "AriyanMLZM/github-v2ray-configs",
       "stars": 0,
       "forks": 0,
-      "extracted_nodes": 2474,
-      "valid_nodes": 1118,
+      "extracted_nodes": 2473,
+      "valid_nodes": 1125,
       "quality_score": 40.0
     },
     {
       "repository": "xzm1219311/node-pipeline",
       "stars": 0,
       "forks": 0,
-      "extracted_nodes": 1099,
-      "valid_nodes": 705,
+      "extracted_nodes": 1174,
+      "valid_nodes": 715,
       "quality_score": 40.0
     },
     {
-      "repository": "byJoey/netshare",
-      "stars": 8,
-      "forks": 5,
+      "repository": "xiaozeng2515/vpngate-jp-sub",
+      "stars": 0,
+      "forks": 0,
+      "extracted_nodes": 20,
+      "valid_nodes": 20,
+      "quality_score": 40.0
+    },
+    {
+      "repository": "tbnei/JiChangTuiJian",
+      "stars": 30,
+      "forks": 1,
       "extracted_nodes": 0,
       "valid_nodes": 0,
-      "quality_score": 11.4
+      "quality_score": 25.0
+    },
+    {
+      "repository": "NoviceD-nhk/BlenderAE",
+      "stars": 6,
+      "forks": 2,
+      "extracted_nodes": 0,
+      "valid_nodes": 0,
+      "quality_score": 6.8
     },
     {
       "repository": "nichecer/v2ray-node-share",
       "stars": 6,
       "forks": 0,
-      "extracted_nodes": 53,
+      "extracted_nodes": 119,
       "valid_nodes": 0,
       "quality_score": 4.8
     },
     {
-      "repository": "Freecode100Year/UltraLightBrowser",
-      "stars": 6,
-      "forks": 0,
-      "extracted_nodes": 0,
-      "valid_nodes": 0,
-      "quality_score": 4.8
-    },
-    {
-      "repository": "caseyjie-create/anchor-ip-clash-verge",
-      "stars": 2,
-      "forks": 1,
-      "extracted_nodes": 0,
-      "valid_nodes": 0,
-      "quality_score": 2.6
-    },
-    {
-      "repository": "0xkaka/cf-node-launcher",
-      "stars": 2,
-      "forks": 0,
-      "extracted_nodes": 0,
-      "valid_nodes": 0,
-      "quality_score": 1.6
-    },
-    {
-      "repository": "East-ES/shanyin-skills",
+      "repository": "Dylantong0912/srt-shotcheck",
       "stars": 0,
       "forks": 0,
       "extracted_nodes": 0,
@@ -169,7 +145,15 @@
       "quality_score": 0.0
     },
     {
-      "repository": "ricogli/tailnetsplit",
+      "repository": "wjc2222/ai-network-manager",
+      "stars": 0,
+      "forks": 0,
+      "extracted_nodes": 0,
+      "valid_nodes": 0,
+      "quality_score": 0.0
+    },
+    {
+      "repository": "4929931/mengka-pet",
       "stars": 0,
       "forks": 0,
       "extracted_nodes": 0,
@@ -177,5 +161,5 @@
       "quality_score": 0.0
     }
   ],
-  "updated_at": "2026-12-20 09:49:13"
+  "updated_at": "2026-12-20 16:30:12"
 }
