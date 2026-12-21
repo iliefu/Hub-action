@@ -11927,108 +11927,108 @@
         {
           "path": "clash.yaml",
           "node_count": 1,
-          "last_checked": "2026-11-22T03:55:26.694276Z",
+          "last_checked": "2026-12-21T03:00:21.412188Z",
           "url": "https://raw.githubusercontent.com/v2raynnodes/clashfree/main/clash.yaml"
         },
         {
           "path": "nodes/blues.txt",
           "node_count": 420,
-          "last_checked": "2026-11-22T03:55:26.875965Z",
+          "last_checked": "2026-12-21T03:00:21.831165Z",
           "url": "https://raw.githubusercontent.com/v2raynnodes/clashfree/main/nodes/blues.txt"
         },
         {
           "path": "nodes/blues.yaml",
           "node_count": 359,
-          "last_checked": "2026-11-22T03:55:27.316404Z",
+          "last_checked": "2026-12-21T03:00:22.388617Z",
           "url": "https://raw.githubusercontent.com/v2raynnodes/clashfree/main/nodes/blues.yaml"
         },
         {
           "path": "nodes/clashmeta.txt",
           "node_count": 16,
-          "last_checked": "2026-11-22T03:55:27.411840Z",
+          "last_checked": "2026-12-21T03:00:22.568067Z",
           "url": "https://raw.githubusercontent.com/v2raynnodes/clashfree/main/nodes/clashmeta.txt"
         },
         {
           "path": "nodes/clashmeta.yaml",
           "node_count": 89,
-          "last_checked": "2026-11-22T03:55:27.718586Z",
+          "last_checked": "2026-12-21T03:00:22.927970Z",
           "url": "https://raw.githubusercontent.com/v2raynnodes/clashfree/main/nodes/clashmeta.yaml"
         },
         {
           "path": "nodes/ndnode.txt",
           "node_count": 17,
-          "last_checked": "2026-11-22T03:55:27.805746Z",
+          "last_checked": "2026-12-21T03:00:23.063949Z",
           "url": "https://raw.githubusercontent.com/v2raynnodes/clashfree/main/nodes/ndnode.txt"
         },
         {
           "path": "nodes/ndnode.yaml",
           "node_count": 17,
-          "last_checked": "2026-11-22T03:55:28.048333Z",
+          "last_checked": "2026-12-21T03:00:23.392966Z",
           "url": "https://raw.githubusercontent.com/v2raynnodes/clashfree/main/nodes/ndnode.yaml"
         },
         {
           "path": "nodes/nodefree.txt",
           "node_count": 30,
-          "last_checked": "2026-11-22T03:55:28.137851Z",
+          "last_checked": "2026-12-21T03:00:23.564488Z",
           "url": "https://raw.githubusercontent.com/v2raynnodes/clashfree/main/nodes/nodefree.txt"
         },
         {
           "path": "nodes/nodefree.yaml",
           "node_count": 13,
-          "last_checked": "2026-11-22T03:55:28.224655Z",
+          "last_checked": "2026-12-21T03:00:23.750229Z",
           "url": "https://raw.githubusercontent.com/v2raynnodes/clashfree/main/nodes/nodefree.yaml"
         },
         {
           "path": "nodes/nodev2ray.txt",
           "node_count": 17,
-          "last_checked": "2026-11-22T03:55:28.317225Z",
+          "last_checked": "2026-12-21T03:00:23.895614Z",
           "url": "https://raw.githubusercontent.com/v2raynnodes/clashfree/main/nodes/nodev2ray.txt"
         },
         {
           "path": "nodes/nodev2ray.yaml",
           "node_count": 67,
-          "last_checked": "2026-11-22T03:55:28.845456Z",
+          "last_checked": "2026-12-21T03:00:24.539407Z",
           "url": "https://raw.githubusercontent.com/v2raynnodes/clashfree/main/nodes/nodev2ray.yaml"
         },
         {
           "path": "nodes/v2rayshare.txt",
           "node_count": 30,
-          "last_checked": "2026-11-22T03:55:28.934722Z",
+          "last_checked": "2026-12-21T03:00:24.691336Z",
           "url": "https://raw.githubusercontent.com/v2raynnodes/clashfree/main/nodes/v2rayshare.txt"
         },
         {
           "path": "nodes/v2rayshare.yaml",
           "node_count": 30,
-          "last_checked": "2026-11-22T03:55:29.031470Z",
+          "last_checked": "2026-12-21T03:00:24.866958Z",
           "url": "https://raw.githubusercontent.com/v2raynnodes/clashfree/main/nodes/v2rayshare.yaml"
         },
         {
           "path": "nodes/wenode.txt",
           "node_count": 30,
-          "last_checked": "2026-11-22T03:55:29.121034Z",
+          "last_checked": "2026-12-21T03:00:25.041426Z",
           "url": "https://raw.githubusercontent.com/v2raynnodes/clashfree/main/nodes/wenode.txt"
         },
         {
           "path": "nodes/wenode.yaml",
           "node_count": 30,
-          "last_checked": "2026-11-22T03:55:29.216605Z",
+          "last_checked": "2026-12-21T03:00:25.244082Z",
           "url": "https://raw.githubusercontent.com/v2raynnodes/clashfree/main/nodes/wenode.yaml"
         },
         {
           "path": "nodes/yudou66.txt",
           "node_count": 80,
-          "last_checked": "2026-11-22T03:55:29.304881Z",
+          "last_checked": "2026-12-21T03:00:25.386517Z",
           "url": "https://raw.githubusercontent.com/v2raynnodes/clashfree/main/nodes/yudou66.txt"
         },
         {
           "path": "nodes/yudou66.yaml",
           "node_count": 52,
-          "last_checked": "2026-11-22T03:55:29.794587Z",
+          "last_checked": "2026-12-21T03:00:25.959043Z",
           "url": "https://raw.githubusercontent.com/v2raynnodes/clashfree/main/nodes/yudou66.yaml"
         }
       ],
-      "last_full_scan": "2026-11-22T03:55:30.173678Z",
-      "last_nodes_update": "2026-11-22T03:55:30.173681Z"
+      "last_full_scan": "2026-12-21T03:00:26.505684Z",
+      "last_nodes_update": "2026-12-21T03:00:26.505706Z"
     },
     {
       "repository": "killertop/Vialen",
@@ -14413,7 +14413,7 @@
       "last_nodes_update": "2026-08-15T04:19:48.979177Z"
     }
   ],
-  "updated_at": "2026-12-20 22:58:08",
+  "updated_at": "2026-12-21 03:00:26",
   "total_whitelisted_repos": 70,
   "total_cached_nodes": 73984
 }
