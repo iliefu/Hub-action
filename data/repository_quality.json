@@ -1,26 +1,26 @@
 {
   "repositories": [
     {
-      "repository": "MohammadBahemmat/V2ray-Collector",
-      "stars": 99,
-      "forks": 85,
-      "extracted_nodes": 1099,
-      "valid_nodes": 310,
+      "repository": "ermaozi/get_subscribe",
+      "stars": 9758,
+      "forks": 687,
+      "extracted_nodes": 931,
+      "valid_nodes": 518,
       "quality_score": 100
     },
     {
-      "repository": "ermaozi/get_subscribe",
-      "stars": 9755,
-      "forks": 687,
-      "extracted_nodes": 857,
-      "valid_nodes": 470,
+      "repository": "MohammadBahemmat/V2ray-Collector",
+      "stars": 99,
+      "forks": 85,
+      "extracted_nodes": 927,
+      "valid_nodes": 241,
       "quality_score": 100
     },
     {
       "repository": "hello-world-1989/cn-news",
       "stars": 713,
       "forks": 32,
-      "extracted_nodes": 11,
+      "extracted_nodes": 14,
       "valid_nodes": 3,
       "quality_score": 100
     },
@@ -28,16 +28,24 @@
       "repository": "marshall888666/free_clash_subscribe",
       "stars": 25,
       "forks": 2,
-      "extracted_nodes": 84,
-      "valid_nodes": 14,
+      "extracted_nodes": 90,
+      "valid_nodes": 15,
       "quality_score": 62.0
+    },
+    {
+      "repository": "lemonnova/free-clash-nodes",
+      "stars": 11,
+      "forks": 1,
+      "extracted_nodes": 13,
+      "valid_nodes": 9,
+      "quality_score": 49.8
     },
     {
       "repository": "mirrorrepomagic/free-v2ray-public-list",
       "stars": 3,
       "forks": 2,
       "extracted_nodes": 3000,
-      "valid_nodes": 1195,
+      "valid_nodes": 1211,
       "quality_score": 44.4
     },
     {
@@ -45,7 +53,7 @@
       "stars": 3,
       "forks": 1,
       "extracted_nodes": 3000,
-      "valid_nodes": 2824,
+      "valid_nodes": 2895,
       "quality_score": 43.4
     },
     {
@@ -76,36 +84,28 @@
       "repository": "AriyanMLZM/github-v2ray-configs",
       "stars": 0,
       "forks": 0,
-      "extracted_nodes": 2563,
-      "valid_nodes": 1067,
+      "extracted_nodes": 2556,
+      "valid_nodes": 1102,
       "quality_score": 40.0
     },
     {
       "repository": "xzm1219311/node-pipeline",
       "stars": 0,
       "forks": 0,
-      "extracted_nodes": 1274,
-      "valid_nodes": 777,
+      "extracted_nodes": 1084,
+      "valid_nodes": 690,
       "quality_score": 40.0
     },
     {
-      "repository": "wangzihaonick/free-europe-nodes",
-      "stars": 0,
-      "forks": 0,
-      "extracted_nodes": 21,
-      "valid_nodes": 20,
-      "quality_score": 40.0
-    },
-    {
-      "repository": "AaryanSinghChauhan09/SigmaOS-warp",
-      "stars": 1,
+      "repository": "gymaira1990-jpg/catnest",
+      "stars": 13,
       "forks": 0,
       "extracted_nodes": 0,
       "valid_nodes": 0,
-      "quality_score": 0.8
+      "quality_score": 10.4
     },
     {
-      "repository": "seszele64/imdb-scraper",
+      "repository": "sanugasandeshnew/VpnBridge",
       "stars": 0,
       "forks": 0,
       "extracted_nodes": 0,
@@ -113,39 +113,7 @@
       "quality_score": 0.0
     },
     {
-      "repository": "SingcaiGorlan/protect-cleaner",
-      "stars": 0,
-      "forks": 0,
-      "extracted_nodes": 0,
-      "valid_nodes": 0,
-      "quality_score": 0.0
-    },
-    {
-      "repository": "jtyjty99999/daybook",
-      "stars": 0,
-      "forks": 0,
-      "extracted_nodes": 0,
-      "valid_nodes": 0,
-      "quality_score": 0.0
-    },
-    {
-      "repository": "Xstars3279/iqoo13-torch-stepless",
-      "stars": 0,
-      "forks": 0,
-      "extracted_nodes": 0,
-      "valid_nodes": 0,
-      "quality_score": 0.0
-    },
-    {
-      "repository": "daijunhaoMinecraft/frpc-go",
-      "stars": 0,
-      "forks": 0,
-      "extracted_nodes": 0,
-      "valid_nodes": 0,
-      "quality_score": 0.0
-    },
-    {
-      "repository": "PigHoush/PigHoush-Farm",
+      "repository": "Animal153/warp-config-generator-vercel",
       "stars": 0,
       "forks": 0,
       "extracted_nodes": 0,
@@ -153,5 +121,5 @@
       "quality_score": 0.0
     }
   ],
-  "updated_at": "2026-12-21 11:20:47"
+  "updated_at": "2026-12-21 20:33:47"
 }
