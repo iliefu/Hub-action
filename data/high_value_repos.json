@@ -10723,6 +10723,180 @@
       "last_nodes_update": "2026-12-21T11:20:29.332773Z"
     },
     {
+      "repository": "looomix/Node-Configs",
+      "stars": 36,
+      "forks": 5,
+      "extracted_nodes": 3000,
+      "valid_nodes": 0,
+      "quality_score": 0.0,
+      "node_files": [
+        {
+          "path": "configs/clash/fast.yaml",
+          "node_count": 200,
+          "last_checked": "2026-12-22T04:45:19.496182Z",
+          "url": "https://raw.githubusercontent.com/looomix/Node-Configs/main/configs/clash/fast.yaml"
+        },
+        {
+          "path": "configs/clash/light.yaml",
+          "node_count": 500,
+          "last_checked": "2026-12-22T04:45:20.925850Z",
+          "url": "https://raw.githubusercontent.com/looomix/Node-Configs/main/configs/clash/light.yaml"
+        },
+        {
+          "path": "configs/clash/split/hysteria2-1.yaml",
+          "node_count": 17,
+          "last_checked": "2026-12-22T04:45:21.080247Z",
+          "url": "https://raw.githubusercontent.com/looomix/Node-Configs/main/configs/clash/split/hysteria2-1.yaml"
+        },
+        {
+          "path": "configs/clash/split/ss-1.yaml",
+          "node_count": 300,
+          "last_checked": "2026-12-22T04:45:21.312647Z",
+          "url": "https://raw.githubusercontent.com/looomix/Node-Configs/main/configs/clash/split/ss-1.yaml"
+        },
+        {
+          "path": "configs/clash/split/ss-2.yaml",
+          "node_count": 300,
+          "last_checked": "2026-12-22T04:45:21.557931Z",
+          "url": "https://raw.githubusercontent.com/looomix/Node-Configs/main/configs/clash/split/ss-2.yaml"
+        },
+        {
+          "path": "configs/clash/split/ss-3.yaml",
+          "node_count": 300,
+          "last_checked": "2026-12-22T04:45:21.788176Z",
+          "url": "https://raw.githubusercontent.com/looomix/Node-Configs/main/configs/clash/split/ss-3.yaml"
+        },
+        {
+          "path": "configs/clash/split/ss-4.yaml",
+          "node_count": 257,
+          "last_checked": "2026-12-22T04:45:22.003362Z",
+          "url": "https://raw.githubusercontent.com/looomix/Node-Configs/main/configs/clash/split/ss-4.yaml"
+        },
+        {
+          "path": "configs/clash/split/trojan-1.yaml",
+          "node_count": 38,
+          "last_checked": "2026-12-22T04:45:22.182871Z",
+          "url": "https://raw.githubusercontent.com/looomix/Node-Configs/main/configs/clash/split/trojan-1.yaml"
+        },
+        {
+          "path": "configs/clash/split/vless-1.yaml",
+          "node_count": 300,
+          "last_checked": "2026-12-22T04:45:22.504429Z",
+          "url": "https://raw.githubusercontent.com/looomix/Node-Configs/main/configs/clash/split/vless-1.yaml"
+        },
+        {
+          "path": "configs/clash/split/vless-10.yaml",
+          "node_count": 300,
+          "last_checked": "2026-12-22T04:45:22.820253Z",
+          "url": "https://raw.githubusercontent.com/looomix/Node-Configs/main/configs/clash/split/vless-10.yaml"
+        },
+        {
+          "path": "configs/clash/split/vless-11.yaml",
+          "node_count": 204,
+          "last_checked": "2026-12-22T04:45:23.120574Z",
+          "url": "https://raw.githubusercontent.com/looomix/Node-Configs/main/configs/clash/split/vless-11.yaml"
+        },
+        {
+          "path": "configs/clash/split/vless-2.yaml",
+          "node_count": 300,
+          "last_checked": "2026-12-22T04:45:23.446941Z",
+          "url": "https://raw.githubusercontent.com/looomix/Node-Configs/main/configs/clash/split/vless-2.yaml"
+        },
+        {
+          "path": "configs/clash/split/vless-3.yaml",
+          "node_count": 300,
+          "last_checked": "2026-12-22T04:45:23.767473Z",
+          "url": "https://raw.githubusercontent.com/looomix/Node-Configs/main/configs/clash/split/vless-3.yaml"
+        },
+        {
+          "path": "configs/clash/split/vless-4.yaml",
+          "node_count": 300,
+          "last_checked": "2026-12-22T04:45:24.113511Z",
+          "url": "https://raw.githubusercontent.com/looomix/Node-Configs/main/configs/clash/split/vless-4.yaml"
+        },
+        {
+          "path": "configs/clash/split/vless-5.yaml",
+          "node_count": 300,
+          "last_checked": "2026-12-22T04:45:24.430851Z",
+          "url": "https://raw.githubusercontent.com/looomix/Node-Configs/main/configs/clash/split/vless-5.yaml"
+        },
+        {
+          "path": "configs/clash/split/vless-6.yaml",
+          "node_count": 300,
+          "last_checked": "2026-12-22T04:45:24.763227Z",
+          "url": "https://raw.githubusercontent.com/looomix/Node-Configs/main/configs/clash/split/vless-6.yaml"
+        },
+        {
+          "path": "configs/clash/split/vless-7.yaml",
+          "node_count": 300,
+          "last_checked": "2026-12-22T04:45:25.090140Z",
+          "url": "https://raw.githubusercontent.com/looomix/Node-Configs/main/configs/clash/split/vless-7.yaml"
+        },
+        {
+          "path": "configs/clash/split/vless-8.yaml",
+          "node_count": 300,
+          "last_checked": "2026-12-22T04:45:25.399779Z",
+          "url": "https://raw.githubusercontent.com/looomix/Node-Configs/main/configs/clash/split/vless-8.yaml"
+        },
+        {
+          "path": "configs/clash/split/vless-9.yaml",
+          "node_count": 300,
+          "last_checked": "2026-12-22T04:45:25.724644Z",
+          "url": "https://raw.githubusercontent.com/looomix/Node-Configs/main/configs/clash/split/vless-9.yaml"
+        },
+        {
+          "path": "configs/clash/split/vmess-1.yaml",
+          "node_count": 300,
+          "last_checked": "2026-12-22T04:45:26.013608Z",
+          "url": "https://raw.githubusercontent.com/looomix/Node-Configs/main/configs/clash/split/vmess-1.yaml"
+        },
+        {
+          "path": "configs/clash/split/vmess-2.yaml",
+          "node_count": 300,
+          "last_checked": "2026-12-22T04:45:26.270983Z",
+          "url": "https://raw.githubusercontent.com/looomix/Node-Configs/main/configs/clash/split/vmess-2.yaml"
+        },
+        {
+          "path": "configs/clash/split/vmess-3.yaml",
+          "node_count": 300,
+          "last_checked": "2026-12-22T04:45:26.529655Z",
+          "url": "https://raw.githubusercontent.com/looomix/Node-Configs/main/configs/clash/split/vmess-3.yaml"
+        },
+        {
+          "path": "configs/clash/split/vmess-4.yaml",
+          "node_count": 267,
+          "last_checked": "2026-12-22T04:45:26.791218Z",
+          "url": "https://raw.githubusercontent.com/looomix/Node-Configs/main/configs/clash/split/vmess-4.yaml"
+        },
+        {
+          "path": "configs/protocols/Hysteria2.txt",
+          "node_count": 52,
+          "last_checked": "2026-12-22T04:45:27.112435Z",
+          "url": "https://raw.githubusercontent.com/looomix/Node-Configs/main/configs/protocols/Hysteria2.txt"
+        },
+        {
+          "path": "configs/protocols/ShadowSocks.txt",
+          "node_count": 1965,
+          "last_checked": "2026-12-22T04:45:27.287855Z",
+          "url": "https://raw.githubusercontent.com/looomix/Node-Configs/main/configs/protocols/ShadowSocks.txt"
+        },
+        {
+          "path": "configs/protocols/Trojan.txt",
+          "node_count": 42,
+          "last_checked": "2026-12-22T04:45:27.428344Z",
+          "url": "https://raw.githubusercontent.com/looomix/Node-Configs/main/configs/protocols/Trojan.txt"
+        },
+        {
+          "path": "configs/protocols/Vmess.txt",
+          "node_count": 1568,
+          "last_checked": "2026-12-22T04:45:27.601283Z",
+          "url": "https://raw.githubusercontent.com/looomix/Node-Configs/main/configs/protocols/Vmess.txt"
+        }
+      ],
+      "last_full_scan": "2026-12-22T04:46:23.615148Z",
+      "last_nodes_update": "2026-12-22T04:46:23.615171Z"
+    },
+    {
       "repository": "wa3duck/freenodes",
       "stars": 0,
       "forks": 0,
@@ -14413,7 +14587,7 @@
       "last_nodes_update": "2026-08-15T04:19:48.979177Z"
     }
   ],
-  "updated_at": "2026-12-21 20:33:29",
-  "total_whitelisted_repos": 70,
-  "total_cached_nodes": 74796
+  "updated_at": "2026-12-22 04:46:23",
+  "total_whitelisted_repos": 71,
+  "total_cached_nodes": 77796
 }

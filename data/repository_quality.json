@@ -2,18 +2,18 @@
   "repositories": [
     {
       "repository": "ermaozi/get_subscribe",
-      "stars": 9758,
+      "stars": 9761,
       "forks": 687,
-      "extracted_nodes": 931,
-      "valid_nodes": 518,
+      "extracted_nodes": 846,
+      "valid_nodes": 453,
       "quality_score": 100
     },
     {
       "repository": "MohammadBahemmat/V2ray-Collector",
       "stars": 99,
       "forks": 85,
-      "extracted_nodes": 927,
-      "valid_nodes": 241,
+      "extracted_nodes": 766,
+      "valid_nodes": 184,
       "quality_score": 100
     },
     {
@@ -21,48 +21,64 @@
       "stars": 713,
       "forks": 32,
       "extracted_nodes": 14,
-      "valid_nodes": 3,
+      "valid_nodes": 6,
       "quality_score": 100
+    },
+    {
+      "repository": "WLget/V2Ray_configs_64",
+      "stars": 319,
+      "forks": 25,
+      "extracted_nodes": 49,
+      "valid_nodes": 18,
+      "quality_score": 100
+    },
+    {
+      "repository": "mohamadfg-dev/telegram-v2ray-configs-collector",
+      "stars": 100,
+      "forks": 8,
+      "extracted_nodes": 363,
+      "valid_nodes": 50,
+      "quality_score": 88.0
+    },
+    {
+      "repository": "looomix/Node-Configs",
+      "stars": 36,
+      "forks": 5,
+      "extracted_nodes": 3000,
+      "valid_nodes": 2455,
+      "quality_score": 73.8
     },
     {
       "repository": "marshall888666/free_clash_subscribe",
       "stars": 25,
       "forks": 2,
-      "extracted_nodes": 90,
-      "valid_nodes": 15,
+      "extracted_nodes": 61,
+      "valid_nodes": 11,
       "quality_score": 62.0
     },
     {
-      "repository": "lemonnova/free-clash-nodes",
-      "stars": 11,
-      "forks": 1,
-      "extracted_nodes": 13,
-      "valid_nodes": 9,
-      "quality_score": 49.8
+      "repository": "wenxig/alvin9999-sub",
+      "stars": 363,
+      "forks": 43,
+      "extracted_nodes": 3,
+      "valid_nodes": 0,
+      "quality_score": 60
+    },
+    {
+      "repository": "Leadaxe/singbox-launcher",
+      "stars": 757,
+      "forks": 57,
+      "extracted_nodes": 5,
+      "valid_nodes": 0,
+      "quality_score": 60
     },
     {
       "repository": "mirrorrepomagic/free-v2ray-public-list",
       "stars": 3,
       "forks": 2,
       "extracted_nodes": 3000,
-      "valid_nodes": 1211,
+      "valid_nodes": 1159,
       "quality_score": 44.4
-    },
-    {
-      "repository": "huiwin/NodeCollection",
-      "stars": 3,
-      "forks": 1,
-      "extracted_nodes": 3000,
-      "valid_nodes": 2895,
-      "quality_score": 43.4
-    },
-    {
-      "repository": "g-star1024/my-clash-subscribe",
-      "stars": 1,
-      "forks": 0,
-      "extracted_nodes": 150,
-      "valid_nodes": 150,
-      "quality_score": 40.8
     },
     {
       "repository": "rrzt/get_subscribe",
@@ -84,36 +100,36 @@
       "repository": "AriyanMLZM/github-v2ray-configs",
       "stars": 0,
       "forks": 0,
-      "extracted_nodes": 2556,
-      "valid_nodes": 1102,
+      "extracted_nodes": 2643,
+      "valid_nodes": 1137,
       "quality_score": 40.0
     },
     {
       "repository": "xzm1219311/node-pipeline",
       "stars": 0,
       "forks": 0,
-      "extracted_nodes": 1084,
-      "valid_nodes": 690,
+      "extracted_nodes": 1304,
+      "valid_nodes": 752,
       "quality_score": 40.0
     },
     {
-      "repository": "gymaira1990-jpg/catnest",
-      "stars": 13,
-      "forks": 0,
-      "extracted_nodes": 0,
-      "valid_nodes": 0,
-      "quality_score": 10.4
-    },
-    {
-      "repository": "sanugasandeshnew/VpnBridge",
+      "repository": "Cwentor/VideoGetTool",
       "stars": 0,
+      "forks": 2,
+      "extracted_nodes": 0,
+      "valid_nodes": 0,
+      "quality_score": 2.0
+    },
+    {
+      "repository": "looomix/Warp-Masque",
+      "stars": 2,
       "forks": 0,
       "extracted_nodes": 0,
       "valid_nodes": 0,
-      "quality_score": 0.0
+      "quality_score": 1.6
     },
     {
-      "repository": "Animal153/warp-config-generator-vercel",
+      "repository": "fangxb-13-x/hdhaven-db",
       "stars": 0,
       "forks": 0,
       "extracted_nodes": 0,
@@ -121,5 +137,5 @@
       "quality_score": 0.0
     }
   ],
-  "updated_at": "2026-12-21 20:33:47"
+  "updated_at": "2026-12-22 04:46:38"
 }
