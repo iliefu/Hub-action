@@ -1,27 +1,19 @@
 {
   "repositories": [
     {
+      "repository": "MohammadBahemmat/V2ray-Collector",
+      "stars": 99,
+      "forks": 85,
+      "extracted_nodes": 587,
+      "valid_nodes": 64,
+      "quality_score": 100
+    },
+    {
       "repository": "ermaozi/get_subscribe",
       "stars": 9778,
       "forks": 687,
       "extracted_nodes": 800,
-      "valid_nodes": 356,
-      "quality_score": 100
-    },
-    {
-      "repository": "MohammadBahemmat/V2ray-Collector",
-      "stars": 99,
-      "forks": 85,
-      "extracted_nodes": 1249,
-      "valid_nodes": 258,
-      "quality_score": 100
-    },
-    {
-      "repository": "WLget/V2Ray_configs_64",
-      "stars": 319,
-      "forks": 25,
-      "extracted_nodes": 8,
-      "valid_nodes": 2,
+      "valid_nodes": 361,
       "quality_score": 100
     },
     {
@@ -29,55 +21,55 @@
       "stars": 717,
       "forks": 33,
       "extracted_nodes": 14,
-      "valid_nodes": 4,
+      "valid_nodes": 6,
       "quality_score": 100
+    },
+    {
+      "repository": "mohamadfg-dev/telegram-v2ray-configs-collector",
+      "stars": 101,
+      "forks": 8,
+      "extracted_nodes": 362,
+      "valid_nodes": 35,
+      "quality_score": 88.0
     },
     {
       "repository": "looomix/Node-Configs",
       "stars": 38,
       "forks": 5,
       "extracted_nodes": 3000,
-      "valid_nodes": 2322,
+      "valid_nodes": 2338,
       "quality_score": 75.4
     },
     {
       "repository": "marshall888666/free_clash_subscribe",
       "stars": 25,
       "forks": 2,
-      "extracted_nodes": 60,
+      "extracted_nodes": 59,
       "valid_nodes": 11,
       "quality_score": 62.0
-    },
-    {
-      "repository": "Leechuihui/FreeHarbor",
-      "stars": 18,
-      "forks": 0,
-      "extracted_nodes": 1648,
-      "valid_nodes": 189,
-      "quality_score": 54.4
     },
     {
       "repository": "mirrorrepomagic/free-v2ray-public-list",
       "stars": 5,
       "forks": 2,
       "extracted_nodes": 3000,
-      "valid_nodes": 1246,
+      "valid_nodes": 1198,
       "quality_score": 46.0
     },
     {
-      "repository": "huiwin/NodeCollection",
-      "stars": 3,
+      "repository": "nichecer/v2ray-node-share",
+      "stars": 6,
       "forks": 1,
-      "extracted_nodes": 3000,
-      "valid_nodes": 2885,
-      "quality_score": 43.4
+      "extracted_nodes": 38,
+      "valid_nodes": 6,
+      "quality_score": 45.8
     },
     {
       "repository": "g-star1024/my-clash-subscribe",
       "stars": 1,
       "forks": 0,
-      "extracted_nodes": 150,
-      "valid_nodes": 150,
+      "extracted_nodes": 149,
+      "valid_nodes": 149,
       "quality_score": 40.8
     },
     {
@@ -100,28 +92,28 @@
       "repository": "AriyanMLZM/github-v2ray-configs",
       "stars": 0,
       "forks": 0,
-      "extracted_nodes": 2173,
-      "valid_nodes": 641,
+      "extracted_nodes": 2172,
+      "valid_nodes": 802,
       "quality_score": 40.0
     },
     {
       "repository": "xzm1219311/node-pipeline",
       "stars": 0,
       "forks": 0,
-      "extracted_nodes": 1094,
-      "valid_nodes": 702,
+      "extracted_nodes": 1050,
+      "valid_nodes": 670,
       "quality_score": 40.0
     },
     {
-      "repository": "LeilaoMi/preferred-sub-generator",
-      "stars": 10,
-      "forks": 49,
+      "repository": "ddfhfgx888/Snowlink",
+      "stars": 2,
+      "forks": 0,
       "extracted_nodes": 0,
       "valid_nodes": 0,
-      "quality_score": 28.0
+      "quality_score": 1.6
     },
     {
-      "repository": "lloremmmnmmnmn/kaikou",
+      "repository": "zhang-shiyang/job-radar",
       "stars": 0,
       "forks": 0,
       "extracted_nodes": 0,
@@ -129,7 +121,7 @@
       "quality_score": 0.0
     },
     {
-      "repository": "sz-ws/peel",
+      "repository": "yiyucm/shiyuan",
       "stars": 0,
       "forks": 0,
       "extracted_nodes": 0,
@@ -137,5 +129,5 @@
       "quality_score": 0.0
     }
   ],
-  "updated_at": "2026-12-23 18:23:18"
+  "updated_at": "2026-12-23 23:54:47"
 }
