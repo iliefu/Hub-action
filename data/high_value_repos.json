@@ -10951,6 +10951,114 @@
       "last_nodes_update": "2026-12-22T04:46:23.615171Z"
     },
     {
+      "repository": "Barabama/FreeNodes",
+      "stars": 3604,
+      "forks": 413,
+      "extracted_nodes": 3000,
+      "valid_nodes": 0,
+      "quality_score": 0.0,
+      "node_files": [
+        {
+          "path": "nodes/cfmem.txt",
+          "node_count": 27,
+          "last_checked": "2026-12-24T11:12:20.338844Z",
+          "url": "https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/cfmem.txt"
+        },
+        {
+          "path": "nodes/cfmem.yaml",
+          "node_count": 54,
+          "last_checked": "2026-12-24T11:12:20.495915Z",
+          "url": "https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/cfmem.yaml"
+        },
+        {
+          "path": "nodes/clashmeta.txt",
+          "node_count": 3180,
+          "last_checked": "2026-12-24T11:12:20.670920Z",
+          "url": "https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/clashmeta.txt"
+        },
+        {
+          "path": "nodes/clashmeta.yaml",
+          "node_count": 494,
+          "last_checked": "2026-12-24T11:12:22.722145Z",
+          "url": "https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/clashmeta.yaml"
+        },
+        {
+          "path": "nodes/clashnode.txt",
+          "node_count": 137,
+          "last_checked": "2026-12-24T11:12:22.837685Z",
+          "url": "https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/clashnode.txt"
+        },
+        {
+          "path": "nodes/clashstair.txt",
+          "node_count": 11,
+          "last_checked": "2026-12-24T11:12:22.932786Z",
+          "url": "https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/clashstair.txt"
+        },
+        {
+          "path": "nodes/clashstair.yaml",
+          "node_count": 69,
+          "last_checked": "2026-12-24T11:12:23.041355Z",
+          "url": "https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/clashstair.yaml"
+        },
+        {
+          "path": "nodes/datiya.yaml",
+          "node_count": 64,
+          "last_checked": "2026-12-24T11:12:23.211536Z",
+          "url": "https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/datiya.yaml"
+        },
+        {
+          "path": "nodes/freeclashnode.txt",
+          "node_count": 3912,
+          "last_checked": "2026-12-24T11:12:23.431893Z",
+          "url": "https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/freeclashnode.txt"
+        },
+        {
+          "path": "nodes/fxrj.yaml",
+          "node_count": 500,
+          "last_checked": "2026-12-24T11:12:24.359975Z",
+          "url": "https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/fxrj.yaml"
+        },
+        {
+          "path": "nodes/jichangx.txt",
+          "node_count": 53,
+          "last_checked": "2026-12-24T11:12:24.437671Z",
+          "url": "https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/jichangx.txt"
+        },
+        {
+          "path": "nodes/nodev2ray.txt",
+          "node_count": 3912,
+          "last_checked": "2026-12-24T11:12:24.610508Z",
+          "url": "https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/nodev2ray.txt"
+        },
+        {
+          "path": "nodes/oneclash.txt",
+          "node_count": 20,
+          "last_checked": "2026-12-24T11:12:24.717113Z",
+          "url": "https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/oneclash.txt"
+        },
+        {
+          "path": "nodes/oneclash.yaml",
+          "node_count": 50,
+          "last_checked": "2026-12-24T11:12:24.815013Z",
+          "url": "https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/oneclash.yaml"
+        },
+        {
+          "path": "nodes/yudou.txt",
+          "node_count": 243,
+          "last_checked": "2026-12-24T11:12:25.041675Z",
+          "url": "https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/yudou.txt"
+        },
+        {
+          "path": "nodes/yudou.yaml",
+          "node_count": 241,
+          "last_checked": "2026-12-24T11:12:25.327424Z",
+          "url": "https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/yudou.yaml"
+        }
+      ],
+      "last_full_scan": "2026-12-24T11:12:29.239723Z",
+      "last_nodes_update": "2026-12-24T11:12:29.239741Z"
+    },
+    {
       "repository": "wa3duck/freenodes",
       "stars": 0,
       "forks": 0,
@@ -14671,7 +14779,7 @@
       "last_nodes_update": "2026-08-15T04:19:48.979177Z"
     }
   ],
-  "updated_at": "2026-12-24 04:00:33",
-  "total_whitelisted_repos": 71,
-  "total_cached_nodes": 78971
+  "updated_at": "2026-12-24 11:12:29",
+  "total_whitelisted_repos": 72,
+  "total_cached_nodes": 81971
 }

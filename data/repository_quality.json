@@ -1,11 +1,27 @@
 {
   "repositories": [
     {
+      "repository": "MohammadBahemmat/V2ray-Collector",
+      "stars": 99,
+      "forks": 85,
+      "extracted_nodes": 621,
+      "valid_nodes": 76,
+      "quality_score": 100
+    },
+    {
       "repository": "ermaozi/get_subscribe",
-      "stars": 9781,
+      "stars": 9784,
       "forks": 687,
       "extracted_nodes": 612,
       "valid_nodes": 225,
+      "quality_score": 100
+    },
+    {
+      "repository": "Barabama/FreeNodes",
+      "stars": 3604,
+      "forks": 413,
+      "extracted_nodes": 3000,
+      "valid_nodes": 1377,
       "quality_score": 100
     },
     {
@@ -13,30 +29,22 @@
       "stars": 717,
       "forks": 33,
       "extracted_nodes": 14,
-      "valid_nodes": 5,
+      "valid_nodes": 6,
       "quality_score": 100
     },
     {
-      "repository": "mohamadfg-dev/telegram-v2ray-configs-collector",
-      "stars": 101,
-      "forks": 8,
-      "extracted_nodes": 361,
-      "valid_nodes": 33,
-      "quality_score": 88.0
-    },
-    {
       "repository": "looomix/Node-Configs",
-      "stars": 38,
+      "stars": 39,
       "forks": 5,
       "extracted_nodes": 3000,
-      "valid_nodes": 2309,
-      "quality_score": 75.4
+      "valid_nodes": 2329,
+      "quality_score": 76.2
     },
     {
       "repository": "marshall888666/free_clash_subscribe",
       "stars": 25,
       "forks": 2,
-      "extracted_nodes": 59,
+      "extracted_nodes": 58,
       "valid_nodes": 11,
       "quality_score": 62.0
     },
@@ -45,16 +53,32 @@
       "stars": 5,
       "forks": 2,
       "extracted_nodes": 3000,
-      "valid_nodes": 1345,
+      "valid_nodes": 1313,
       "quality_score": 46.0
     },
     {
-      "repository": "nichecer/v2ray-node-share",
+      "repository": "myominn062-svg/mk-studio-vpn-service",
       "stars": 6,
-      "forks": 1,
-      "extracted_nodes": 51,
-      "valid_nodes": 8,
-      "quality_score": 45.8
+      "forks": 0,
+      "extracted_nodes": 3000,
+      "valid_nodes": 1307,
+      "quality_score": 44.8
+    },
+    {
+      "repository": "g-star1024/my-clash-subscribe",
+      "stars": 1,
+      "forks": 0,
+      "extracted_nodes": 150,
+      "valid_nodes": 139,
+      "quality_score": 40.8
+    },
+    {
+      "repository": "awwy1222/node-checker-sub",
+      "stars": 1,
+      "forks": 0,
+      "extracted_nodes": 13,
+      "valid_nodes": 7,
+      "quality_score": 40.8
     },
     {
       "repository": "rrzt/get_subscribe",
@@ -76,20 +100,36 @@
       "repository": "AriyanMLZM/github-v2ray-configs",
       "stars": 0,
       "forks": 0,
-      "extracted_nodes": 2266,
-      "valid_nodes": 873,
+      "extracted_nodes": 2267,
+      "valid_nodes": 760,
       "quality_score": 40.0
     },
     {
-      "repository": "xzm1219311/node-pipeline",
-      "stars": 0,
+      "repository": "masterli0312/urnode",
+      "stars": 19,
+      "forks": 6,
+      "extracted_nodes": 0,
+      "valid_nodes": 0,
+      "quality_score": 21.2
+    },
+    {
+      "repository": "zinhan666/LoonRadar",
+      "stars": 20,
+      "forks": 1,
+      "extracted_nodes": 0,
+      "valid_nodes": 0,
+      "quality_score": 17.0
+    },
+    {
+      "repository": "gitliu-my/codex_subscription_client",
+      "stars": 1,
       "forks": 0,
-      "extracted_nodes": 1330,
-      "valid_nodes": 783,
-      "quality_score": 40.0
+      "extracted_nodes": 0,
+      "valid_nodes": 0,
+      "quality_score": 0.8
     },
     {
-      "repository": "moprodna/antigravity-zh-patch",
+      "repository": "JackyLoveSunshine/orbityao",
       "stars": 0,
       "forks": 0,
       "extracted_nodes": 0,
@@ -97,7 +137,7 @@
       "quality_score": 0.0
     },
     {
-      "repository": "onefeedapi/wechat-feed-reader",
+      "repository": "AndrewGPU/dsh-codex-cli-native",
       "stars": 0,
       "forks": 0,
       "extracted_nodes": 0,
@@ -105,7 +145,15 @@
       "quality_score": 0.0
     },
     {
-      "repository": "onefeedapi/n8n-nodes-onefeedapi",
+      "repository": "SYJ4223/qwen-plan-usage",
+      "stars": 0,
+      "forks": 0,
+      "extracted_nodes": 0,
+      "valid_nodes": 0,
+      "quality_score": 0.0
+    },
+    {
+      "repository": "wzx207/Misty_Forest",
       "stars": 0,
       "forks": 0,
       "extracted_nodes": 0,
@@ -113,5 +161,5 @@
       "quality_score": 0.0
     }
   ],
-  "updated_at": "2026-12-24 04:00:51"
+  "updated_at": "2026-12-24 11:12:50"
 }
