@@ -4,32 +4,24 @@
       "repository": "MohammadBahemmat/V2ray-Collector",
       "stars": 99,
       "forks": 85,
-      "extracted_nodes": 621,
-      "valid_nodes": 76,
+      "extracted_nodes": 1003,
+      "valid_nodes": 147,
       "quality_score": 100
     },
     {
       "repository": "ermaozi/get_subscribe",
-      "stars": 9784,
+      "stars": 9786,
       "forks": 687,
-      "extracted_nodes": 612,
-      "valid_nodes": 225,
+      "extracted_nodes": 730,
+      "valid_nodes": 290,
       "quality_score": 100
     },
     {
-      "repository": "Barabama/FreeNodes",
-      "stars": 3604,
-      "forks": 413,
-      "extracted_nodes": 3000,
-      "valid_nodes": 1377,
-      "quality_score": 100
-    },
-    {
-      "repository": "hello-world-1989/cn-news",
-      "stars": 717,
-      "forks": 33,
-      "extracted_nodes": 14,
-      "valid_nodes": 6,
+      "repository": "kooker/FreeSubsCheck",
+      "stars": 541,
+      "forks": 65,
+      "extracted_nodes": 554,
+      "valid_nodes": 84,
       "quality_score": 100
     },
     {
@@ -37,23 +29,39 @@
       "stars": 39,
       "forks": 5,
       "extracted_nodes": 3000,
-      "valid_nodes": 2329,
+      "valid_nodes": 2301,
       "quality_score": 76.2
     },
     {
       "repository": "marshall888666/free_clash_subscribe",
       "stars": 25,
       "forks": 2,
-      "extracted_nodes": 58,
-      "valid_nodes": 11,
+      "extracted_nodes": 60,
+      "valid_nodes": 12,
       "quality_score": 62.0
+    },
+    {
+      "repository": "WLget/V2Ray_configs_64",
+      "stars": 320,
+      "forks": 25,
+      "extracted_nodes": 1,
+      "valid_nodes": 0,
+      "quality_score": 60
+    },
+    {
+      "repository": "nichecer/v2ray-node-share",
+      "stars": 7,
+      "forks": 1,
+      "extracted_nodes": 42,
+      "valid_nodes": 9,
+      "quality_score": 46.6
     },
     {
       "repository": "mirrorrepomagic/free-v2ray-public-list",
       "stars": 5,
       "forks": 2,
       "extracted_nodes": 3000,
-      "valid_nodes": 1313,
+      "valid_nodes": 1305,
       "quality_score": 46.0
     },
     {
@@ -61,23 +69,23 @@
       "stars": 6,
       "forks": 0,
       "extracted_nodes": 3000,
-      "valid_nodes": 1307,
+      "valid_nodes": 1259,
       "quality_score": 44.8
+    },
+    {
+      "repository": "huiwin/NodeCollection",
+      "stars": 3,
+      "forks": 1,
+      "extracted_nodes": 2124,
+      "valid_nodes": 2019,
+      "quality_score": 43.4
     },
     {
       "repository": "g-star1024/my-clash-subscribe",
       "stars": 1,
       "forks": 0,
       "extracted_nodes": 150,
-      "valid_nodes": 139,
-      "quality_score": 40.8
-    },
-    {
-      "repository": "awwy1222/node-checker-sub",
-      "stars": 1,
-      "forks": 0,
-      "extracted_nodes": 13,
-      "valid_nodes": 7,
+      "valid_nodes": 147,
       "quality_score": 40.8
     },
     {
@@ -97,39 +105,15 @@
       "quality_score": 40.0
     },
     {
-      "repository": "AriyanMLZM/github-v2ray-configs",
+      "repository": "xzm1219311/node-pipeline",
       "stars": 0,
       "forks": 0,
-      "extracted_nodes": 2267,
-      "valid_nodes": 760,
+      "extracted_nodes": 1118,
+      "valid_nodes": 704,
       "quality_score": 40.0
     },
     {
-      "repository": "masterli0312/urnode",
-      "stars": 19,
-      "forks": 6,
-      "extracted_nodes": 0,
-      "valid_nodes": 0,
-      "quality_score": 21.2
-    },
-    {
-      "repository": "zinhan666/LoonRadar",
-      "stars": 20,
-      "forks": 1,
-      "extracted_nodes": 0,
-      "valid_nodes": 0,
-      "quality_score": 17.0
-    },
-    {
-      "repository": "gitliu-my/codex_subscription_client",
-      "stars": 1,
-      "forks": 0,
-      "extracted_nodes": 0,
-      "valid_nodes": 0,
-      "quality_score": 0.8
-    },
-    {
-      "repository": "JackyLoveSunshine/orbityao",
+      "repository": "Hertzsheuncouple/sharp-honkai-star-rail-cheat-2027",
       "stars": 0,
       "forks": 0,
       "extracted_nodes": 0,
@@ -137,7 +121,7 @@
       "quality_score": 0.0
     },
     {
-      "repository": "AndrewGPU/dsh-codex-cli-native",
+      "repository": "Remars78/freeturn-awg",
       "stars": 0,
       "forks": 0,
       "extracted_nodes": 0,
@@ -145,7 +129,7 @@
       "quality_score": 0.0
     },
     {
-      "repository": "SYJ4223/qwen-plan-usage",
+      "repository": "courtheartlift/honkai-star-rail-new-free-mod",
       "stars": 0,
       "forks": 0,
       "extracted_nodes": 0,
@@ -153,7 +137,7 @@
       "quality_score": 0.0
     },
     {
-      "repository": "wzx207/Misty_Forest",
+      "repository": "zhaoxuwang65-wq/a-share-market-calendar",
       "stars": 0,
       "forks": 0,
       "extracted_nodes": 0,
@@ -161,5 +145,5 @@
       "quality_score": 0.0
     }
   ],
-  "updated_at": "2026-12-24 11:12:50"
+  "updated_at": "2026-12-24 18:03:58"
 }

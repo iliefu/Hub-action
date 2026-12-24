@@ -13172,45 +13172,45 @@
     },
     {
       "repository": "kooker/FreeSubsCheck",
-      "stars": 540,
-      "forks": 66,
-      "extracted_nodes": 543,
+      "stars": 541,
+      "forks": 65,
+      "extracted_nodes": 554,
       "valid_nodes": 0,
       "quality_score": 0.0,
       "node_files": [
         {
           "path": "all.yaml",
-          "node_count": 1,
-          "last_checked": "2026-12-14T20:11:39.491028Z",
+          "node_count": 3,
+          "last_checked": "2026-12-24T18:03:21.650375Z",
           "url": "https://raw.githubusercontent.com/kooker/FreeSubsCheck/main/all.yaml"
         },
         {
           "path": "base64.txt",
-          "node_count": 1,
-          "last_checked": "2026-12-14T20:11:39.821615Z",
+          "node_count": 3,
+          "last_checked": "2026-12-24T18:03:21.826697Z",
           "url": "https://raw.githubusercontent.com/kooker/FreeSubsCheck/main/base64.txt"
         },
         {
           "path": "byxiaoxi.txt",
           "node_count": 2,
-          "last_checked": "2026-12-14T20:11:40.143862Z",
+          "last_checked": "2026-12-24T18:03:22.006198Z",
           "url": "https://raw.githubusercontent.com/kooker/FreeSubsCheck/main/byxiaoxi.txt"
         },
         {
           "path": "kooker.jp.txt",
-          "node_count": 552,
-          "last_checked": "2026-12-14T20:11:40.488668Z",
+          "node_count": 558,
+          "last_checked": "2026-12-24T18:03:22.205114Z",
           "url": "https://raw.githubusercontent.com/kooker/FreeSubsCheck/main/kooker.jp.txt"
         },
         {
           "path": "mihomo.yaml",
-          "node_count": 1,
-          "last_checked": "2026-12-14T20:11:40.824713Z",
+          "node_count": 3,
+          "last_checked": "2026-12-24T18:03:22.430002Z",
           "url": "https://raw.githubusercontent.com/kooker/FreeSubsCheck/main/mihomo.yaml"
         }
       ],
-      "last_full_scan": "2026-12-14T20:11:41.589907Z",
-      "last_nodes_update": "2026-12-14T20:11:41.589926Z"
+      "last_full_scan": "2026-12-24T18:03:23.559585Z",
+      "last_nodes_update": "2026-12-24T18:03:23.559630Z"
     },
     {
       "repository": "sdise/vpngate",
@@ -14779,7 +14779,7 @@
       "last_nodes_update": "2026-08-15T04:19:48.979177Z"
     }
   ],
-  "updated_at": "2026-12-24 11:12:29",
+  "updated_at": "2026-12-24 18:03:23",
   "total_whitelisted_repos": 72,
-  "total_cached_nodes": 81971
+  "total_cached_nodes": 81982
 }
