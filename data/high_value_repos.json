@@ -11060,381 +11060,459 @@
     },
     {
       "repository": "wa3duck/freenodes",
-      "stars": 0,
+      "stars": 2,
       "forks": 0,
-      "extracted_nodes": 2241,
+      "extracted_nodes": 2628,
       "valid_nodes": 0,
       "quality_score": 0.0,
       "node_files": [
         {
           "path": "output/by-country/clash-AE.yaml",
-          "node_count": 7,
-          "last_checked": "2026-10-01T23:34:36.247500Z",
+          "node_count": 4,
+          "last_checked": "2026-12-25T23:38:28.991615Z",
           "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-AE.yaml"
         },
         {
+          "path": "output/by-country/clash-AR.yaml",
+          "node_count": 5,
+          "last_checked": "2026-12-25T23:38:29.157115Z",
+          "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-AR.yaml"
+        },
+        {
           "path": "output/by-country/clash-AT.yaml",
-          "node_count": 3,
-          "last_checked": "2026-10-01T23:34:36.356047Z",
+          "node_count": 37,
+          "last_checked": "2026-12-25T23:38:29.541764Z",
           "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-AT.yaml"
         },
         {
           "path": "output/by-country/clash-AU.yaml",
-          "node_count": 2,
-          "last_checked": "2026-10-01T23:34:36.487965Z",
+          "node_count": 6,
+          "last_checked": "2026-12-25T23:38:29.704254Z",
           "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-AU.yaml"
         },
         {
+          "path": "output/by-country/clash-BD.yaml",
+          "node_count": 6,
+          "last_checked": "2026-12-25T23:38:29.868519Z",
+          "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-BD.yaml"
+        },
+        {
           "path": "output/by-country/clash-BE.yaml",
-          "node_count": 2,
-          "last_checked": "2026-10-01T23:34:36.609177Z",
+          "node_count": 96,
+          "last_checked": "2026-12-25T23:38:30.108379Z",
           "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-BE.yaml"
         },
         {
           "path": "output/by-country/clash-BG.yaml",
-          "node_count": 10,
-          "last_checked": "2026-10-01T23:34:36.741244Z",
+          "node_count": 17,
+          "last_checked": "2026-12-25T23:38:30.265951Z",
           "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-BG.yaml"
         },
         {
           "path": "output/by-country/clash-BR.yaml",
-          "node_count": 1,
-          "last_checked": "2026-10-01T23:34:36.859953Z",
+          "node_count": 20,
+          "last_checked": "2026-12-25T23:38:30.448310Z",
           "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-BR.yaml"
         },
         {
-          "path": "output/by-country/clash-BY.yaml",
-          "node_count": 1,
-          "last_checked": "2026-10-01T23:34:36.977049Z",
-          "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-BY.yaml"
-        },
-        {
           "path": "output/by-country/clash-CA.yaml",
-          "node_count": 27,
-          "last_checked": "2026-10-01T23:34:37.100501Z",
+          "node_count": 119,
+          "last_checked": "2026-12-25T23:38:30.715771Z",
           "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-CA.yaml"
         },
         {
           "path": "output/by-country/clash-CH.yaml",
-          "node_count": 9,
-          "last_checked": "2026-10-01T23:34:37.222734Z",
+          "node_count": 114,
+          "last_checked": "2026-12-25T23:38:30.899683Z",
           "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-CH.yaml"
         },
         {
           "path": "output/by-country/clash-CL.yaml",
-          "node_count": 2,
-          "last_checked": "2026-10-01T23:34:37.359107Z",
+          "node_count": 3,
+          "last_checked": "2026-12-25T23:38:31.050407Z",
           "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-CL.yaml"
         },
         {
-          "path": "output/by-country/clash-CO.yaml",
+          "path": "output/by-country/clash-CN.yaml",
           "node_count": 1,
-          "last_checked": "2026-10-01T23:34:37.482645Z",
+          "last_checked": "2026-12-25T23:38:31.194608Z",
+          "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-CN.yaml"
+        },
+        {
+          "path": "output/by-country/clash-CO.yaml",
+          "node_count": 5,
+          "last_checked": "2026-12-25T23:38:31.356715Z",
           "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-CO.yaml"
         },
         {
-          "path": "output/by-country/clash-CY.yaml",
-          "node_count": 5,
-          "last_checked": "2026-10-01T23:34:37.594887Z",
-          "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-CY.yaml"
-        },
-        {
           "path": "output/by-country/clash-CZ.yaml",
-          "node_count": 1,
-          "last_checked": "2026-10-01T23:34:37.711262Z",
+          "node_count": 5,
+          "last_checked": "2026-12-25T23:38:31.530344Z",
           "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-CZ.yaml"
         },
         {
           "path": "output/by-country/clash-DE.yaml",
-          "node_count": 49,
-          "last_checked": "2026-10-01T23:34:37.876213Z",
+          "node_count": 319,
+          "last_checked": "2026-12-25T23:38:31.935784Z",
           "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-DE.yaml"
         },
         {
+          "path": "output/by-country/clash-DK.yaml",
+          "node_count": 4,
+          "last_checked": "2026-12-25T23:38:32.086018Z",
+          "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-DK.yaml"
+        },
+        {
           "path": "output/by-country/clash-EE.yaml",
-          "node_count": 5,
-          "last_checked": "2026-10-01T23:34:38.003549Z",
+          "node_count": 11,
+          "last_checked": "2026-12-25T23:38:32.243744Z",
           "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-EE.yaml"
         },
         {
+          "path": "output/by-country/clash-EG.yaml",
+          "node_count": 6,
+          "last_checked": "2026-12-25T23:38:32.602529Z",
+          "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-EG.yaml"
+        },
+        {
           "path": "output/by-country/clash-ES.yaml",
-          "node_count": 11,
-          "last_checked": "2026-10-01T23:34:38.126271Z",
+          "node_count": 77,
+          "last_checked": "2026-12-25T23:38:32.832944Z",
           "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-ES.yaml"
         },
         {
           "path": "output/by-country/clash-FI.yaml",
-          "node_count": 8,
-          "last_checked": "2026-10-01T23:34:38.240062Z",
+          "node_count": 11,
+          "last_checked": "2026-12-25T23:38:33.013221Z",
           "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-FI.yaml"
         },
         {
           "path": "output/by-country/clash-FR.yaml",
-          "node_count": 28,
-          "last_checked": "2026-10-01T23:34:38.364779Z",
+          "node_count": 248,
+          "last_checked": "2026-12-25T23:38:33.320733Z",
           "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-FR.yaml"
         },
         {
           "path": "output/by-country/clash-GB.yaml",
-          "node_count": 36,
-          "last_checked": "2026-10-01T23:34:38.501863Z",
+          "node_count": 194,
+          "last_checked": "2026-12-25T23:38:33.537585Z",
           "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-GB.yaml"
         },
         {
           "path": "output/by-country/clash-GR.yaml",
-          "node_count": 2,
-          "last_checked": "2026-10-01T23:34:38.692630Z",
+          "node_count": 4,
+          "last_checked": "2026-12-25T23:38:33.681169Z",
           "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-GR.yaml"
         },
         {
-          "path": "output/by-country/clash-GT.yaml",
-          "node_count": 1,
-          "last_checked": "2026-10-01T23:34:38.812422Z",
-          "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-GT.yaml"
-        },
-        {
           "path": "output/by-country/clash-HK.yaml",
-          "node_count": 22,
-          "last_checked": "2026-10-01T23:34:38.933579Z",
+          "node_count": 13,
+          "last_checked": "2026-12-25T23:38:33.844716Z",
           "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-HK.yaml"
         },
         {
+          "path": "output/by-country/clash-HR.yaml",
+          "node_count": 7,
+          "last_checked": "2026-12-25T23:38:34.001796Z",
+          "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-HR.yaml"
+        },
+        {
+          "path": "output/by-country/clash-HU.yaml",
+          "node_count": 5,
+          "last_checked": "2026-12-25T23:38:34.161581Z",
+          "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-HU.yaml"
+        },
+        {
           "path": "output/by-country/clash-ID.yaml",
-          "node_count": 4,
-          "last_checked": "2026-10-01T23:34:39.052536Z",
+          "node_count": 9,
+          "last_checked": "2026-12-25T23:38:34.331460Z",
           "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-ID.yaml"
         },
         {
           "path": "output/by-country/clash-IE.yaml",
-          "node_count": 3,
-          "last_checked": "2026-10-01T23:34:39.159693Z",
+          "node_count": 17,
+          "last_checked": "2026-12-25T23:38:34.496991Z",
           "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-IE.yaml"
         },
         {
           "path": "output/by-country/clash-IL.yaml",
-          "node_count": 1,
-          "last_checked": "2026-10-01T23:34:39.278085Z",
+          "node_count": 9,
+          "last_checked": "2026-12-25T23:38:34.648729Z",
           "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-IL.yaml"
         },
         {
           "path": "output/by-country/clash-IN.yaml",
-          "node_count": 4,
-          "last_checked": "2026-10-01T23:34:39.404854Z",
+          "node_count": 10,
+          "last_checked": "2026-12-25T23:38:34.805732Z",
           "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-IN.yaml"
         },
         {
+          "path": "output/by-country/clash-IS.yaml",
+          "node_count": 9,
+          "last_checked": "2026-12-25T23:38:34.989944Z",
+          "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-IS.yaml"
+        },
+        {
           "path": "output/by-country/clash-IT.yaml",
-          "node_count": 18,
-          "last_checked": "2026-10-01T23:34:39.518512Z",
+          "node_count": 89,
+          "last_checked": "2026-12-25T23:38:35.188479Z",
           "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-IT.yaml"
         },
         {
           "path": "output/by-country/clash-JP.yaml",
-          "node_count": 39,
-          "last_checked": "2026-10-01T23:34:39.645372Z",
+          "node_count": 62,
+          "last_checked": "2026-12-25T23:38:35.413168Z",
           "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-JP.yaml"
         },
         {
+          "path": "output/by-country/clash-KH.yaml",
+          "node_count": 6,
+          "last_checked": "2026-12-25T23:38:35.563609Z",
+          "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-KH.yaml"
+        },
+        {
           "path": "output/by-country/clash-KR.yaml",
-          "node_count": 29,
-          "last_checked": "2026-10-01T23:34:39.770245Z",
+          "node_count": 25,
+          "last_checked": "2026-12-25T23:38:35.731301Z",
           "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-KR.yaml"
         },
         {
           "path": "output/by-country/clash-KZ.yaml",
-          "node_count": 4,
-          "last_checked": "2026-10-01T23:34:39.877055Z",
+          "node_count": 6,
+          "last_checked": "2026-12-25T23:38:35.917245Z",
           "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-KZ.yaml"
         },
         {
           "path": "output/by-country/clash-LK.yaml",
-          "node_count": 2,
-          "last_checked": "2026-10-01T23:34:40.003378Z",
+          "node_count": 7,
+          "last_checked": "2026-12-25T23:38:36.069698Z",
           "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-LK.yaml"
         },
         {
           "path": "output/by-country/clash-LT.yaml",
-          "node_count": 10,
-          "last_checked": "2026-10-01T23:34:40.121222Z",
+          "node_count": 22,
+          "last_checked": "2026-12-25T23:38:36.248686Z",
           "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-LT.yaml"
         },
         {
+          "path": "output/by-country/clash-LU.yaml",
+          "node_count": 6,
+          "last_checked": "2026-12-25T23:38:36.407854Z",
+          "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-LU.yaml"
+        },
+        {
           "path": "output/by-country/clash-LV.yaml",
-          "node_count": 1,
-          "last_checked": "2026-10-01T23:34:40.237698Z",
+          "node_count": 11,
+          "last_checked": "2026-12-25T23:38:36.566512Z",
           "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-LV.yaml"
         },
         {
+          "path": "output/by-country/clash-MD.yaml",
+          "node_count": 7,
+          "last_checked": "2026-12-25T23:38:36.717553Z",
+          "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-MD.yaml"
+        },
+        {
+          "path": "output/by-country/clash-MX.yaml",
+          "node_count": 14,
+          "last_checked": "2026-12-25T23:38:36.868185Z",
+          "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-MX.yaml"
+        },
+        {
           "path": "output/by-country/clash-MY.yaml",
-          "node_count": 2,
-          "last_checked": "2026-10-01T23:34:40.460542Z",
+          "node_count": 5,
+          "last_checked": "2026-12-25T23:38:37.028011Z",
           "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-MY.yaml"
         },
         {
+          "path": "output/by-country/clash-NG.yaml",
+          "node_count": 4,
+          "last_checked": "2026-12-25T23:38:37.200921Z",
+          "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-NG.yaml"
+        },
+        {
           "path": "output/by-country/clash-NL.yaml",
-          "node_count": 109,
-          "last_checked": "2026-10-01T23:34:40.635749Z",
+          "node_count": 147,
+          "last_checked": "2026-12-25T23:38:37.534718Z",
           "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-NL.yaml"
         },
         {
           "path": "output/by-country/clash-NO.yaml",
-          "node_count": 1,
-          "last_checked": "2026-10-01T23:34:40.739017Z",
+          "node_count": 10,
+          "last_checked": "2026-12-25T23:38:37.682038Z",
           "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-NO.yaml"
         },
         {
+          "path": "output/by-country/clash-NP.yaml",
+          "node_count": 6,
+          "last_checked": "2026-12-25T23:38:37.827452Z",
+          "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-NP.yaml"
+        },
+        {
+          "path": "output/by-country/clash-NZ.yaml",
+          "node_count": 7,
+          "last_checked": "2026-12-25T23:38:37.991590Z",
+          "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-NZ.yaml"
+        },
+        {
+          "path": "output/by-country/clash-OTHER.yaml",
+          "node_count": 6,
+          "last_checked": "2026-12-25T23:38:38.156036Z",
+          "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-OTHER.yaml"
+        },
+        {
+          "path": "output/by-country/clash-PE.yaml",
+          "node_count": 7,
+          "last_checked": "2026-12-25T23:38:38.288516Z",
+          "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-PE.yaml"
+        },
+        {
           "path": "output/by-country/clash-PH.yaml",
-          "node_count": 2,
-          "last_checked": "2026-10-01T23:34:40.868678Z",
+          "node_count": 6,
+          "last_checked": "2026-12-25T23:38:38.447044Z",
           "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-PH.yaml"
         },
         {
           "path": "output/by-country/clash-PL.yaml",
-          "node_count": 21,
-          "last_checked": "2026-10-01T23:34:41.001933Z",
+          "node_count": 26,
+          "last_checked": "2026-12-25T23:38:38.616940Z",
           "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-PL.yaml"
         },
         {
           "path": "output/by-country/clash-PT.yaml",
-          "node_count": 1,
-          "last_checked": "2026-10-01T23:34:41.116453Z",
+          "node_count": 8,
+          "last_checked": "2026-12-25T23:38:38.776755Z",
           "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-PT.yaml"
         },
         {
-          "path": "output/by-country/clash-QA.yaml",
-          "node_count": 1,
-          "last_checked": "2026-10-01T23:34:41.231761Z",
-          "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-QA.yaml"
-        },
-        {
           "path": "output/by-country/clash-RO.yaml",
-          "node_count": 9,
-          "last_checked": "2026-10-01T23:34:41.378199Z",
+          "node_count": 6,
+          "last_checked": "2026-12-25T23:38:38.936235Z",
           "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-RO.yaml"
         },
         {
           "path": "output/by-country/clash-RS.yaml",
-          "node_count": 1,
-          "last_checked": "2026-10-01T23:34:41.516359Z",
+          "node_count": 7,
+          "last_checked": "2026-12-25T23:38:39.095946Z",
           "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-RS.yaml"
         },
         {
           "path": "output/by-country/clash-RU.yaml",
-          "node_count": 13,
-          "last_checked": "2026-10-01T23:34:41.658857Z",
+          "node_count": 5,
+          "last_checked": "2026-12-25T23:38:39.244823Z",
           "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-RU.yaml"
         },
         {
           "path": "output/by-country/clash-SC.yaml",
           "node_count": 1,
-          "last_checked": "2026-10-01T23:34:41.776596Z",
+          "last_checked": "2026-12-25T23:38:39.391529Z",
           "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-SC.yaml"
         },
         {
           "path": "output/by-country/clash-SE.yaml",
-          "node_count": 17,
-          "last_checked": "2026-10-01T23:34:41.898753Z",
+          "node_count": 62,
+          "last_checked": "2026-12-25T23:38:39.574852Z",
           "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-SE.yaml"
         },
         {
           "path": "output/by-country/clash-SG.yaml",
-          "node_count": 44,
-          "last_checked": "2026-10-01T23:34:42.033902Z",
+          "node_count": 95,
+          "last_checked": "2026-12-25T23:38:39.822250Z",
           "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-SG.yaml"
         },
         {
+          "path": "output/by-country/clash-SK.yaml",
+          "node_count": 7,
+          "last_checked": "2026-12-25T23:38:39.970301Z",
+          "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-SK.yaml"
+        },
+        {
           "path": "output/by-country/clash-TH.yaml",
-          "node_count": 4,
-          "last_checked": "2026-10-01T23:34:42.136877Z",
+          "node_count": 9,
+          "last_checked": "2026-12-25T23:38:40.118290Z",
           "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-TH.yaml"
         },
         {
-          "path": "output/by-country/clash-TR.yaml",
+          "path": "output/by-country/clash-TJ.yaml",
           "node_count": 5,
-          "last_checked": "2026-10-01T23:34:42.248846Z",
+          "last_checked": "2026-12-25T23:38:40.275562Z",
+          "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-TJ.yaml"
+        },
+        {
+          "path": "output/by-country/clash-TM.yaml",
+          "node_count": 8,
+          "last_checked": "2026-12-25T23:38:40.429525Z",
+          "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-TM.yaml"
+        },
+        {
+          "path": "output/by-country/clash-TR.yaml",
+          "node_count": 6,
+          "last_checked": "2026-12-25T23:38:40.575720Z",
           "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-TR.yaml"
         },
         {
           "path": "output/by-country/clash-TW.yaml",
-          "node_count": 4,
-          "last_checked": "2026-10-01T23:34:42.375162Z",
+          "node_count": 10,
+          "last_checked": "2026-12-25T23:38:40.733897Z",
           "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-TW.yaml"
         },
         {
+          "path": "output/by-country/clash-UA.yaml",
+          "node_count": 9,
+          "last_checked": "2026-12-25T23:38:40.884128Z",
+          "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-UA.yaml"
+        },
+        {
           "path": "output/by-country/clash-US.yaml",
-          "node_count": 341,
-          "last_checked": "2026-10-01T23:34:42.722532Z",
+          "node_count": 500,
+          "last_checked": "2026-12-25T23:38:41.760539Z",
           "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-US.yaml"
         },
         {
           "path": "output/by-country/clash-VN.yaml",
-          "node_count": 1,
-          "last_checked": "2026-10-01T23:34:42.850283Z",
+          "node_count": 2,
+          "last_checked": "2026-12-25T23:38:41.922880Z",
           "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-VN.yaml"
         },
         {
           "path": "output/by-country/clash-ZA.yaml",
-          "node_count": 3,
-          "last_checked": "2026-10-01T23:34:42.965027Z",
+          "node_count": 10,
+          "last_checked": "2026-12-25T23:38:42.174650Z",
           "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/by-country/clash-ZA.yaml"
         },
         {
-          "path": "output/clash.yaml",
-          "node_count": 500,
-          "last_checked": "2026-10-01T23:34:43.690538Z",
-          "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/clash.yaml"
-        },
-        {
-          "path": "output/residential-by-country/clash-NL.yaml",
+          "path": "output/residential-by-country/clash-GB.yaml",
           "node_count": 1,
-          "last_checked": "2026-10-01T23:34:43.784662Z",
-          "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/residential-by-country/clash-NL.yaml"
+          "last_checked": "2026-12-25T23:38:42.318344Z",
+          "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/residential-by-country/clash-GB.yaml"
         },
         {
-          "path": "output/residential-by-country/clash-SG.yaml",
+          "path": "output/residential-by-country/clash-JP.yaml",
           "node_count": 1,
-          "last_checked": "2026-10-01T23:34:43.895819Z",
-          "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/residential-by-country/clash-SG.yaml"
+          "last_checked": "2026-12-25T23:38:42.466180Z",
+          "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/residential-by-country/clash-JP.yaml"
         },
         {
-          "path": "output/residential-by-country/clash-TR.yaml",
+          "path": "output/residential-by-country/clash-VN.yaml",
           "node_count": 1,
-          "last_checked": "2026-10-01T23:34:43.988963Z",
-          "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/residential-by-country/clash-TR.yaml"
-        },
-        {
-          "path": "output/residential-by-country/clash-TW.yaml",
-          "node_count": 2,
-          "last_checked": "2026-10-01T23:34:44.109577Z",
-          "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/residential-by-country/clash-TW.yaml"
-        },
-        {
-          "path": "output/residential-by-country/clash-US.yaml",
-          "node_count": 3,
-          "last_checked": "2026-10-01T23:34:44.224024Z",
-          "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/residential-by-country/clash-US.yaml"
+          "last_checked": "2026-12-25T23:38:42.618711Z",
+          "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/residential-by-country/clash-VN.yaml"
         },
         {
           "path": "output/residential-clash.yaml",
-          "node_count": 8,
-          "last_checked": "2026-10-01T23:34:44.336746Z",
+          "node_count": 3,
+          "last_checked": "2026-12-25T23:38:42.771593Z",
           "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/residential-clash.yaml"
         },
         {
           "path": "output/residential.txt",
-          "node_count": 8,
-          "last_checked": "2026-10-01T23:34:44.542569Z",
+          "node_count": 3,
+          "last_checked": "2026-12-25T23:38:43.084179Z",
           "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/residential.txt"
-        },
-        {
-          "path": "output/v2ray.txt",
-          "node_count": 936,
-          "last_checked": "2026-10-01T23:34:44.958119Z",
-          "url": "https://raw.githubusercontent.com/wa3duck/freenodes/main/output/v2ray.txt"
         }
       ],
-      "last_full_scan": "2026-10-01T23:34:46.534910Z",
-      "last_nodes_update": "2026-10-01T23:34:46.534914Z"
+      "last_full_scan": "2026-12-25T23:38:45.920208Z",
+      "last_nodes_update": "2026-12-25T23:38:45.920210Z"
     },
     {
       "repository": "AriyanMLZM/github-v2ray-configs",
@@ -11594,75 +11672,75 @@
     },
     {
       "repository": "Leechuihui/FreeHarbor",
-      "stars": 14,
+      "stars": 21,
       "forks": 0,
-      "extracted_nodes": 1620,
+      "extracted_nodes": 1628,
       "valid_nodes": 0,
       "quality_score": 0.0,
       "node_files": [
         {
           "path": "clients/clash.yaml",
-          "node_count": 27,
-          "last_checked": "2026-12-17T17:26:26.227149Z",
+          "node_count": 29,
+          "last_checked": "2026-12-25T23:38:24.804887Z",
           "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/clients/clash.yaml"
         },
         {
           "path": "data/region-cand.json",
           "node_count": 1769,
-          "last_checked": "2026-12-17T17:26:27.527416Z",
+          "last_checked": "2026-12-25T23:38:26.377878Z",
           "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/data/region-cand.json"
         },
         {
           "path": "data/verified.json",
-          "node_count": 27,
-          "last_checked": "2026-12-17T17:26:27.703114Z",
+          "node_count": 29,
+          "last_checked": "2026-12-25T23:38:26.514643Z",
           "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/data/verified.json"
         },
         {
           "path": "sub/all.base64.txt",
-          "node_count": 27,
-          "last_checked": "2026-12-17T17:26:28.158089Z",
+          "node_count": 29,
+          "last_checked": "2026-12-25T23:38:26.910042Z",
           "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/all.base64.txt"
         },
         {
           "path": "sub/all.txt",
-          "node_count": 27,
-          "last_checked": "2026-12-17T17:26:28.290738Z",
+          "node_count": 29,
+          "last_checked": "2026-12-25T23:38:27.028060Z",
           "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/all.txt"
         },
         {
           "path": "sub/best.txt",
-          "node_count": 27,
-          "last_checked": "2026-12-17T17:26:28.453417Z",
+          "node_count": 29,
+          "last_checked": "2026-12-25T23:38:27.157219Z",
           "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/best.txt"
         },
         {
           "path": "sub/trojan.txt",
-          "node_count": 2,
-          "last_checked": "2026-12-17T17:26:28.601825Z",
+          "node_count": 1,
+          "last_checked": "2026-12-25T23:38:27.277277Z",
           "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/trojan.txt"
         },
         {
           "path": "sub/verified.txt",
-          "node_count": 27,
-          "last_checked": "2026-12-17T17:26:28.740324Z",
+          "node_count": 29,
+          "last_checked": "2026-12-25T23:38:27.390046Z",
           "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/verified.txt"
         },
         {
           "path": "sub/vless.txt",
           "node_count": 12,
-          "last_checked": "2026-12-17T17:26:28.878714Z",
+          "last_checked": "2026-12-25T23:38:27.503014Z",
           "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/vless.txt"
         },
         {
           "path": "sub/vmess.txt",
-          "node_count": 13,
-          "last_checked": "2026-12-17T17:26:29.012259Z",
+          "node_count": 16,
+          "last_checked": "2026-12-25T23:38:27.622917Z",
           "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/vmess.txt"
         }
       ],
-      "last_full_scan": "2026-12-17T17:26:33.833928Z",
-      "last_nodes_update": "2026-12-17T17:26:33.833950Z"
+      "last_full_scan": "2026-12-25T23:38:45.920161Z",
+      "last_nodes_update": "2026-12-25T23:38:45.920185Z"
     },
     {
       "repository": "bily1258-design/beimi",
@@ -14167,6 +14245,30 @@
       "last_nodes_update": "2026-12-19T02:59:11.089335Z"
     },
     {
+      "repository": "mjx5118/my-node-pulse",
+      "stars": 1,
+      "forks": 0,
+      "extracted_nodes": 210,
+      "valid_nodes": 0,
+      "quality_score": 0.0,
+      "node_files": [
+        {
+          "path": "nodes.txt",
+          "node_count": 223,
+          "last_checked": "2026-12-25T23:38:44.365357Z",
+          "url": "https://raw.githubusercontent.com/mjx5118/my-node-pulse/main/nodes.txt"
+        },
+        {
+          "path": "sub_base64.txt",
+          "node_count": 223,
+          "last_checked": "2026-12-25T23:38:45.179351Z",
+          "url": "https://raw.githubusercontent.com/mjx5118/my-node-pulse/main/sub_base64.txt"
+        }
+      ],
+      "last_full_scan": "2026-12-25T23:38:45.920229Z",
+      "last_nodes_update": "2026-12-25T23:38:45.920230Z"
+    },
+    {
       "repository": "peasoft/NoMoreWalls",
       "stars": 3353,
       "forks": 534,
@@ -14785,7 +14887,7 @@
       "last_nodes_update": "2026-08-15T04:19:48.979177Z"
     }
   ],
-  "updated_at": "2026-12-25 18:02:17",
-  "total_whitelisted_repos": 72,
-  "total_cached_nodes": 82394
+  "updated_at": "2026-12-25 23:38:45",
+  "total_whitelisted_repos": 73,
+  "total_cached_nodes": 82999
 }

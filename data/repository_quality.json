@@ -3,97 +3,97 @@
     {
       "repository": "MohammadBahemmat/V2ray-Collector",
       "stars": 99,
-      "forks": 85,
-      "extracted_nodes": 1183,
-      "valid_nodes": 234,
+      "forks": 86,
+      "extracted_nodes": 772,
+      "valid_nodes": 149,
       "quality_score": 100
     },
     {
       "repository": "ermaozi/get_subscribe",
-      "stars": 9795,
+      "stars": 9794,
       "forks": 687,
       "extracted_nodes": 792,
-      "valid_nodes": 306,
+      "valid_nodes": 366,
       "quality_score": 100
     },
     {
-      "repository": "kooker/FreeSubsCheck",
-      "stars": 543,
-      "forks": 65,
-      "extracted_nodes": 592,
-      "valid_nodes": 107,
+      "repository": "hello-world-1989/cn-news",
+      "stars": 721,
+      "forks": 33,
+      "extracted_nodes": 14,
+      "valid_nodes": 6,
       "quality_score": 100
     },
     {
-      "repository": "lanzm/MetaFetch",
-      "stars": 80,
-      "forks": 15,
-      "extracted_nodes": 860,
-      "valid_nodes": 496,
-      "quality_score": 95.0
+      "repository": "mohamadfg-dev/telegram-v2ray-configs-collector",
+      "stars": 101,
+      "forks": 8,
+      "extracted_nodes": 365,
+      "valid_nodes": 37,
+      "quality_score": 88.0
     },
     {
       "repository": "looomix/Node-Configs",
       "stars": 41,
       "forks": 5,
       "extracted_nodes": 3000,
-      "valid_nodes": 2253,
+      "valid_nodes": 2348,
       "quality_score": 77.8
     },
     {
       "repository": "marshall888666/free_clash_subscribe",
       "stars": 25,
       "forks": 2,
-      "extracted_nodes": 71,
+      "extracted_nodes": 60,
       "valid_nodes": 13,
       "quality_score": 62.0
     },
     {
-      "repository": "Leadaxe/singbox-launcher",
-      "stars": 758,
-      "forks": 57,
-      "extracted_nodes": 6,
-      "valid_nodes": 0,
-      "quality_score": 60
-    },
-    {
-      "repository": "WLget/V2Ray_configs_64",
-      "stars": 321,
-      "forks": 25,
-      "extracted_nodes": 1,
-      "valid_nodes": 0,
-      "quality_score": 60
-    },
-    {
-      "repository": "nichecer/v2ray-node-share",
-      "stars": 7,
-      "forks": 1,
-      "extracted_nodes": 57,
-      "valid_nodes": 27,
-      "quality_score": 46.6
+      "repository": "Leechuihui/FreeHarbor",
+      "stars": 21,
+      "forks": 0,
+      "extracted_nodes": 1628,
+      "valid_nodes": 176,
+      "quality_score": 56.8
     },
     {
       "repository": "mirrorrepomagic/free-v2ray-public-list",
       "stars": 5,
       "forks": 2,
       "extracted_nodes": 3000,
-      "valid_nodes": 1309,
+      "valid_nodes": 1247,
       "quality_score": 46.0
     },
     {
       "repository": "huiwin/NodeCollection",
       "stars": 3,
       "forks": 1,
-      "extracted_nodes": 840,
-      "valid_nodes": 768,
+      "extracted_nodes": 789,
+      "valid_nodes": 747,
       "quality_score": 43.4
+    },
+    {
+      "repository": "wa3duck/freenodes",
+      "stars": 2,
+      "forks": 0,
+      "extracted_nodes": 2628,
+      "valid_nodes": 2605,
+      "quality_score": 41.6
     },
     {
       "repository": "g-star1024/my-clash-subscribe",
       "stars": 1,
       "forks": 0,
       "extracted_nodes": 150,
-      "valid_nodes": 149,
+      "valid_nodes": 150,
+      "quality_score": 40.8
+    },
+    {
+      "repository": "mjx5118/my-node-pulse",
+      "stars": 1,
+      "forks": 0,
+      "extracted_nodes": 210,
+      "valid_nodes": 2,
       "quality_score": 40.8
     },
     {
@@ -116,26 +116,42 @@
       "repository": "AriyanMLZM/github-v2ray-configs",
       "stars": 0,
       "forks": 0,
-      "extracted_nodes": 2203,
-      "valid_nodes": 684,
+      "extracted_nodes": 2067,
+      "valid_nodes": 645,
       "quality_score": 40.0
     },
     {
       "repository": "xzm1219311/node-pipeline",
       "stars": 0,
       "forks": 0,
-      "extracted_nodes": 1088,
-      "valid_nodes": 682,
+      "extracted_nodes": 1038,
+      "valid_nodes": 648,
       "quality_score": 40.0
     },
     {
-      "repository": "gu12fan/peqianjichang",
-      "stars": 1,
+      "repository": "VrajVyas11/Multilingual_PureJS_Based_OCR",
+      "stars": 12,
       "forks": 0,
       "extracted_nodes": 0,
       "valid_nodes": 0,
-      "quality_score": 0.8
+      "quality_score": 9.6
+    },
+    {
+      "repository": "Josephyhl/Golfer-Golf-Partner-Finder",
+      "stars": 0,
+      "forks": 0,
+      "extracted_nodes": 0,
+      "valid_nodes": 0,
+      "quality_score": 0.0
+    },
+    {
+      "repository": "iwinkers/radio-mac",
+      "stars": 0,
+      "forks": 0,
+      "extracted_nodes": 0,
+      "valid_nodes": 0,
+      "quality_score": 0.0
     }
   ],
-  "updated_at": "2026-12-25 18:02:36"
+  "updated_at": "2026-12-25 23:39:04"
 }
