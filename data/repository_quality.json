@@ -1,19 +1,11 @@
 {
   "repositories": [
     {
-      "repository": "MohammadBahemmat/V2ray-Collector",
-      "stars": 99,
-      "forks": 85,
-      "extracted_nodes": 693,
-      "valid_nodes": 90,
-      "quality_score": 100
-    },
-    {
       "repository": "ermaozi/get_subscribe",
-      "stars": 9786,
+      "stars": 9788,
       "forks": 687,
-      "extracted_nodes": 730,
-      "valid_nodes": 293,
+      "extracted_nodes": 772,
+      "valid_nodes": 322,
       "quality_score": 100
     },
     {
@@ -21,14 +13,6 @@
       "stars": 717,
       "forks": 33,
       "extracted_nodes": 14,
-      "valid_nodes": 6,
-      "quality_score": 100
-    },
-    {
-      "repository": "WLget/V2Ray_configs_64",
-      "stars": 320,
-      "forks": 25,
-      "extracted_nodes": 49,
       "valid_nodes": 5,
       "quality_score": 100
     },
@@ -36,8 +20,8 @@
       "repository": "mohamadfg-dev/telegram-v2ray-configs-collector",
       "stars": 101,
       "forks": 8,
-      "extracted_nodes": 359,
-      "valid_nodes": 30,
+      "extracted_nodes": 350,
+      "valid_nodes": 32,
       "quality_score": 88.0
     },
     {
@@ -45,7 +29,7 @@
       "stars": 39,
       "forks": 5,
       "extracted_nodes": 3000,
-      "valid_nodes": 2325,
+      "valid_nodes": 2293,
       "quality_score": 76.2
     },
     {
@@ -57,19 +41,35 @@
       "quality_score": 62.0
     },
     {
-      "repository": "LalatinaHub/LatinaSub",
+      "repository": "bobvane/VPS-Tailscale-DERP-AutoSetup",
+      "stars": 56,
+      "forks": 19,
+      "extracted_nodes": 0,
+      "valid_nodes": 0,
+      "quality_score": 59.0
+    },
+    {
+      "repository": "v2raynnodes/clashfree",
       "stars": 12,
-      "forks": 3,
-      "extracted_nodes": 500,
-      "valid_nodes": 498,
-      "quality_score": 52.6
+      "forks": 1,
+      "extracted_nodes": 1109,
+      "valid_nodes": 343,
+      "quality_score": 50.6
+    },
+    {
+      "repository": "nichecer/v2ray-node-share",
+      "stars": 7,
+      "forks": 1,
+      "extracted_nodes": 39,
+      "valid_nodes": 15,
+      "quality_score": 46.6
     },
     {
       "repository": "mirrorrepomagic/free-v2ray-public-list",
       "stars": 5,
       "forks": 2,
       "extracted_nodes": 3000,
-      "valid_nodes": 1347,
+      "valid_nodes": 1271,
       "quality_score": 46.0
     },
     {
@@ -100,28 +100,44 @@
       "repository": "AriyanMLZM/github-v2ray-configs",
       "stars": 0,
       "forks": 0,
-      "extracted_nodes": 2145,
-      "valid_nodes": 725,
+      "extracted_nodes": 2156,
+      "valid_nodes": 781,
       "quality_score": 40.0
     },
     {
       "repository": "xzm1219311/node-pipeline",
       "stars": 0,
       "forks": 0,
-      "extracted_nodes": 1080,
-      "valid_nodes": 680,
+      "extracted_nodes": 1313,
+      "valid_nodes": 772,
       "quality_score": 40.0
     },
     {
-      "repository": "chinagoodman999/-",
-      "stars": 0,
+      "repository": "Jmspencer41/omarchy-warpchy-theme",
+      "stars": 1,
       "forks": 0,
-      "extracted_nodes": 20,
-      "valid_nodes": 12,
-      "quality_score": 40.0
+      "extracted_nodes": 0,
+      "valid_nodes": 0,
+      "quality_score": 0.8
     },
     {
-      "repository": "YIMENGLAOSHI/garden-simulator",
+      "repository": "skuraxo/jichangtuijian",
+      "stars": 1,
+      "forks": 0,
+      "extracted_nodes": 0,
+      "valid_nodes": 0,
+      "quality_score": 0.8
+    },
+    {
+      "repository": "Albert-Zhan/relay-panel",
+      "stars": 1,
+      "forks": 0,
+      "extracted_nodes": 0,
+      "valid_nodes": 0,
+      "quality_score": 0.8
+    },
+    {
+      "repository": "istep609kunijiwa/baidu-autosave-task3",
       "stars": 0,
       "forks": 0,
       "extracted_nodes": 0,
@@ -129,7 +145,15 @@
       "quality_score": 0.0
     },
     {
-      "repository": "jasonscos-png/hot-radar",
+      "repository": "shan-jianqing/qx-rules",
+      "stars": 0,
+      "forks": 0,
+      "extracted_nodes": 0,
+      "valid_nodes": 0,
+      "quality_score": 0.0
+    },
+    {
+      "repository": "mq5ip/sulan-ndr",
       "stars": 0,
       "forks": 0,
       "extracted_nodes": 0,
@@ -137,5 +161,5 @@
       "quality_score": 0.0
     }
   ],
-  "updated_at": "2026-12-24 23:50:59"
+  "updated_at": "2026-12-25 03:47:01"
 }
