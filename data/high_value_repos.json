@@ -12613,6 +12613,30 @@
       "last_nodes_update": "2026-06-18T08:32:15.215981Z"
     },
     {
+      "repository": "lanzm/MetaFetch",
+      "stars": 80,
+      "forks": 15,
+      "extracted_nodes": 860,
+      "valid_nodes": 0,
+      "quality_score": 0.0,
+      "node_files": [
+        {
+          "path": "list.meta.yml",
+          "node_count": 434,
+          "last_checked": "2026-12-25T18:02:14.754248Z",
+          "url": "https://raw.githubusercontent.com/lanzm/MetaFetch/master/list.meta.yml"
+        },
+        {
+          "path": "list.txt",
+          "node_count": 429,
+          "last_checked": "2026-12-25T18:02:14.869181Z",
+          "url": "https://raw.githubusercontent.com/lanzm/MetaFetch/master/list.txt"
+        }
+      ],
+      "last_full_scan": "2026-12-25T18:02:17.314499Z",
+      "last_nodes_update": "2026-12-25T18:02:17.314522Z"
+    },
+    {
       "repository": "VPN-Subcription-Links/ClashX-V2Ray-TopFreeProxy",
       "stars": 5889,
       "forks": 435,
@@ -13337,30 +13361,6 @@
       ],
       "last_full_scan": "2026-10-18T15:06:34.731711Z",
       "last_nodes_update": "2026-10-18T15:06:34.731716Z"
-    },
-    {
-      "repository": "lanzm/MetaFetch",
-      "stars": 75,
-      "forks": 14,
-      "extracted_nodes": 429,
-      "valid_nodes": 0,
-      "quality_score": 0.0,
-      "node_files": [
-        {
-          "path": "list.meta.yml",
-          "node_count": 224,
-          "last_checked": "2026-12-16T09:02:01.465630Z",
-          "url": "https://raw.githubusercontent.com/lanzm/MetaFetch/master/list.meta.yml"
-        },
-        {
-          "path": "list.txt",
-          "node_count": 218,
-          "last_checked": "2026-12-16T09:02:01.613644Z",
-          "url": "https://raw.githubusercontent.com/lanzm/MetaFetch/master/list.txt"
-        }
-      ],
-      "last_full_scan": "2026-12-16T09:02:13.114048Z",
-      "last_nodes_update": "2026-12-16T09:02:13.114050Z"
     },
     {
       "repository": "fanqiang123com/free-nodes",
@@ -14785,7 +14785,7 @@
       "last_nodes_update": "2026-08-15T04:19:48.979177Z"
     }
   ],
-  "updated_at": "2026-12-25 11:14:07",
+  "updated_at": "2026-12-25 18:02:17",
   "total_whitelisted_repos": 72,
-  "total_cached_nodes": 81963
+  "total_cached_nodes": 82394
 }
