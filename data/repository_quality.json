@@ -2,75 +2,59 @@
   "repositories": [
     {
       "repository": "ermaozi/get_subscribe",
-      "stars": 9794,
+      "stars": 9795,
       "forks": 687,
       "extracted_nodes": 682,
-      "valid_nodes": 311,
+      "valid_nodes": 307,
       "quality_score": 100
     },
     {
       "repository": "MohammadBahemmat/V2ray-Collector",
       "stars": 99,
       "forks": 86,
-      "extracted_nodes": 651,
-      "valid_nodes": 88,
+      "extracted_nodes": 640,
+      "valid_nodes": 63,
       "quality_score": 100
     },
     {
       "repository": "hello-world-1989/cn-news",
-      "stars": 722,
+      "stars": 723,
       "forks": 33,
-      "extracted_nodes": 11,
-      "valid_nodes": 3,
+      "extracted_nodes": 14,
+      "valid_nodes": 6,
       "quality_score": 100
-    },
-    {
-      "repository": "mohamadfg-dev/telegram-v2ray-configs-collector",
-      "stars": 101,
-      "forks": 8,
-      "extracted_nodes": 362,
-      "valid_nodes": 34,
-      "quality_score": 88.0
     },
     {
       "repository": "looomix/Node-Configs",
       "stars": 41,
       "forks": 5,
       "extracted_nodes": 3000,
-      "valid_nodes": 2327,
+      "valid_nodes": 2408,
       "quality_score": 77.8
     },
     {
-      "repository": "marshall888666/free_clash_subscribe",
-      "stars": 25,
-      "forks": 2,
-      "extracted_nodes": 60,
-      "valid_nodes": 13,
-      "quality_score": 62.0
-    },
-    {
-      "repository": "nichecer/v2ray-node-share",
-      "stars": 7,
-      "forks": 1,
-      "extracted_nodes": 67,
-      "valid_nodes": 29,
-      "quality_score": 46.6
+      "repository": "Leadaxe/singbox-launcher",
+      "stars": 758,
+      "forks": 57,
+      "extracted_nodes": 6,
+      "valid_nodes": 0,
+      "quality_score": 60
     },
     {
       "repository": "mirrorrepomagic/free-v2ray-public-list",
       "stars": 5,
       "forks": 2,
       "extracted_nodes": 3000,
-      "valid_nodes": 1328,
+      "valid_nodes": 1220,
       "quality_score": 46.0
     },
     {
-      "repository": "myominn062-svg/mk-studio-vpn-service",
-      "stars": 6,
-      "forks": 0,
-      "extracted_nodes": 3000,
-      "valid_nodes": 1245,
-      "quality_score": 44.8
+      "repository": "huiwin/NodeCollection",
+      "stars": 3,
+      "forks": 1,
+      "extracted_nodes": 305,
+      "valid_nodes": 303,
+      "quality_score": 43.4
     },
     {
       "repository": "g-star1024/my-clash-subscribe",
@@ -100,44 +84,20 @@
       "repository": "AriyanMLZM/github-v2ray-configs",
       "stars": 0,
       "forks": 0,
-      "extracted_nodes": 2172,
-      "valid_nodes": 624,
+      "extracted_nodes": 2081,
+      "valid_nodes": 693,
       "quality_score": 40.0
     },
     {
       "repository": "xzm1219311/node-pipeline",
       "stars": 0,
       "forks": 0,
-      "extracted_nodes": 1328,
-      "valid_nodes": 768,
+      "extracted_nodes": 1046,
+      "valid_nodes": 660,
       "quality_score": 40.0
     },
     {
-      "repository": "ches2010/free-sub",
-      "stars": 0,
-      "forks": 0,
-      "extracted_nodes": 886,
-      "valid_nodes": 205,
-      "quality_score": 40.0
-    },
-    {
-      "repository": "qilaidev/metaphysics-engine",
-      "stars": 1,
-      "forks": 0,
-      "extracted_nodes": 0,
-      "valid_nodes": 0,
-      "quality_score": 0.8
-    },
-    {
-      "repository": "dawn2766/codex-relay",
-      "stars": 1,
-      "forks": 0,
-      "extracted_nodes": 0,
-      "valid_nodes": 0,
-      "quality_score": 0.8
-    },
-    {
-      "repository": "akil-gif/cn-proxy-sub",
+      "repository": "stoneofTa/legal-ie-lora",
       "stars": 0,
       "forks": 0,
       "extracted_nodes": 0,
@@ -145,7 +105,31 @@
       "quality_score": 0.0
     },
     {
-      "repository": "78757838/cqlan",
+      "repository": "jadedecoder/jadedecoder-schema",
+      "stars": 0,
+      "forks": 0,
+      "extracted_nodes": 0,
+      "valid_nodes": 0,
+      "quality_score": 0.0
+    },
+    {
+      "repository": "q277027141-code/hongguo-v5-source",
+      "stars": 0,
+      "forks": 0,
+      "extracted_nodes": 0,
+      "valid_nodes": 0,
+      "quality_score": 0.0
+    },
+    {
+      "repository": "yumih1129/vpn-cc",
+      "stars": 0,
+      "forks": 0,
+      "extracted_nodes": 0,
+      "valid_nodes": 0,
+      "quality_score": 0.0
+    },
+    {
+      "repository": "hello-yunshu/cf-ipselect",
       "stars": 0,
       "forks": 0,
       "extracted_nodes": 0,
@@ -153,5 +137,5 @@
       "quality_score": 0.0
     }
   ],
-  "updated_at": "2026-12-26 03:45:16"
+  "updated_at": "2026-12-26 10:44:03"
 }
