@@ -1,19 +1,19 @@
 {
   "repositories": [
     {
-      "repository": "ermaozi/get_subscribe",
-      "stars": 9795,
-      "forks": 687,
-      "extracted_nodes": 682,
-      "valid_nodes": 307,
-      "quality_score": 100
-    },
-    {
       "repository": "MohammadBahemmat/V2ray-Collector",
       "stars": 99,
       "forks": 86,
-      "extracted_nodes": 640,
-      "valid_nodes": 63,
+      "extracted_nodes": 1015,
+      "valid_nodes": 141,
+      "quality_score": 100
+    },
+    {
+      "repository": "ermaozi/get_subscribe",
+      "stars": 9800,
+      "forks": 687,
+      "extracted_nodes": 750,
+      "valid_nodes": 320,
       "quality_score": 100
     },
     {
@@ -29,14 +29,30 @@
       "stars": 41,
       "forks": 5,
       "extracted_nodes": 3000,
-      "valid_nodes": 2408,
+      "valid_nodes": 2369,
       "quality_score": 77.8
     },
     {
-      "repository": "Leadaxe/singbox-launcher",
-      "stars": 758,
-      "forks": 57,
-      "extracted_nodes": 6,
+      "repository": "marshall888666/free_clash_subscribe",
+      "stars": 25,
+      "forks": 2,
+      "extracted_nodes": 62,
+      "valid_nodes": 13,
+      "quality_score": 62.0
+    },
+    {
+      "repository": "limbopro/Profiles4limbo",
+      "stars": 3595,
+      "forks": 242,
+      "extracted_nodes": 2,
+      "valid_nodes": 0,
+      "quality_score": 60
+    },
+    {
+      "repository": "WLget/V2Ray_configs_64",
+      "stars": 322,
+      "forks": 25,
+      "extracted_nodes": 1,
       "valid_nodes": 0,
       "quality_score": 60
     },
@@ -45,23 +61,31 @@
       "stars": 5,
       "forks": 2,
       "extracted_nodes": 3000,
-      "valid_nodes": 1220,
+      "valid_nodes": 1217,
       "quality_score": 46.0
     },
     {
-      "repository": "huiwin/NodeCollection",
-      "stars": 3,
+      "repository": "nichecer/v2ray-node-share",
+      "stars": 6,
       "forks": 1,
-      "extracted_nodes": 305,
-      "valid_nodes": 303,
-      "quality_score": 43.4
+      "extracted_nodes": 68,
+      "valid_nodes": 32,
+      "quality_score": 45.8
+    },
+    {
+      "repository": "huiwin/NodeCollection",
+      "stars": 4,
+      "forks": 1,
+      "extracted_nodes": 764,
+      "valid_nodes": 692,
+      "quality_score": 44.2
     },
     {
       "repository": "g-star1024/my-clash-subscribe",
       "stars": 1,
       "forks": 0,
-      "extracted_nodes": 150,
-      "valid_nodes": 150,
+      "extracted_nodes": 132,
+      "valid_nodes": 131,
       "quality_score": 40.8
     },
     {
@@ -84,52 +108,20 @@
       "repository": "AriyanMLZM/github-v2ray-configs",
       "stars": 0,
       "forks": 0,
-      "extracted_nodes": 2081,
-      "valid_nodes": 693,
+      "extracted_nodes": 2096,
+      "valid_nodes": 653,
       "quality_score": 40.0
     },
     {
       "repository": "xzm1219311/node-pipeline",
       "stars": 0,
       "forks": 0,
-      "extracted_nodes": 1046,
-      "valid_nodes": 660,
+      "extracted_nodes": 1130,
+      "valid_nodes": 688,
       "quality_score": 40.0
     },
     {
-      "repository": "stoneofTa/legal-ie-lora",
-      "stars": 0,
-      "forks": 0,
-      "extracted_nodes": 0,
-      "valid_nodes": 0,
-      "quality_score": 0.0
-    },
-    {
-      "repository": "jadedecoder/jadedecoder-schema",
-      "stars": 0,
-      "forks": 0,
-      "extracted_nodes": 0,
-      "valid_nodes": 0,
-      "quality_score": 0.0
-    },
-    {
-      "repository": "q277027141-code/hongguo-v5-source",
-      "stars": 0,
-      "forks": 0,
-      "extracted_nodes": 0,
-      "valid_nodes": 0,
-      "quality_score": 0.0
-    },
-    {
-      "repository": "yumih1129/vpn-cc",
-      "stars": 0,
-      "forks": 0,
-      "extracted_nodes": 0,
-      "valid_nodes": 0,
-      "quality_score": 0.0
-    },
-    {
-      "repository": "hello-yunshu/cf-ipselect",
+      "repository": "2123838195/FlowScope",
       "stars": 0,
       "forks": 0,
       "extracted_nodes": 0,
@@ -137,5 +129,5 @@
       "quality_score": 0.0
     }
   ],
-  "updated_at": "2026-12-26 10:44:03"
+  "updated_at": "2026-12-26 17:05:45"
 }
