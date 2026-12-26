@@ -13279,6 +13279,30 @@
       "last_nodes_update": "2026-11-06T18:40:37.143052Z"
     },
     {
+      "repository": "lfbibi/LFBIBI-DL",
+      "stars": 0,
+      "forks": 0,
+      "extracted_nodes": 600,
+      "valid_nodes": 0,
+      "quality_score": 0.0,
+      "node_files": [
+        {
+          "path": "clash.yaml",
+          "node_count": 300,
+          "last_checked": "2026-12-26T23:13:36.083665Z",
+          "url": "https://raw.githubusercontent.com/lfbibi/LFBIBI-DL/main/clash.yaml"
+        },
+        {
+          "path": "links.txt",
+          "node_count": 300,
+          "last_checked": "2026-12-26T23:13:36.170039Z",
+          "url": "https://raw.githubusercontent.com/lfbibi/LFBIBI-DL/main/links.txt"
+        }
+      ],
+      "last_full_scan": "2026-12-26T23:13:44.297687Z",
+      "last_nodes_update": "2026-12-26T23:13:44.297705Z"
+    },
+    {
       "repository": "TravelLeobai/SCHPD",
       "stars": 0,
       "forks": 0,
@@ -14917,7 +14941,7 @@
       "last_nodes_update": "2026-08-15T04:19:48.979177Z"
     }
   ],
-  "updated_at": "2026-12-26 17:05:31",
-  "total_whitelisted_repos": 74,
-  "total_cached_nodes": 83885
+  "updated_at": "2026-12-26 23:13:44",
+  "total_whitelisted_repos": 75,
+  "total_cached_nodes": 84485
 }
