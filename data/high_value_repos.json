@@ -11515,6 +11515,450 @@
       "last_nodes_update": "2026-12-25T23:38:45.920210Z"
     },
     {
+      "repository": "mrlau801/freesub-sub",
+      "stars": 0,
+      "forks": 0,
+      "extracted_nodes": 2252,
+      "valid_nodes": 0,
+      "quality_score": 0.0,
+      "node_files": [
+        {
+          "path": "output/by-country/clash-AE.yaml",
+          "node_count": 4,
+          "last_checked": "2026-12-27T17:36:45.190053Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-AE.yaml"
+        },
+        {
+          "path": "output/by-country/clash-AR.yaml",
+          "node_count": 6,
+          "last_checked": "2026-12-27T17:36:45.274181Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-AR.yaml"
+        },
+        {
+          "path": "output/by-country/clash-AT.yaml",
+          "node_count": 30,
+          "last_checked": "2026-12-27T17:36:45.394194Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-AT.yaml"
+        },
+        {
+          "path": "output/by-country/clash-AU.yaml",
+          "node_count": 8,
+          "last_checked": "2026-12-27T17:36:45.480352Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-AU.yaml"
+        },
+        {
+          "path": "output/by-country/clash-BD.yaml",
+          "node_count": 6,
+          "last_checked": "2026-12-27T17:36:45.569056Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-BD.yaml"
+        },
+        {
+          "path": "output/by-country/clash-BE.yaml",
+          "node_count": 90,
+          "last_checked": "2026-12-27T17:36:45.721840Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-BE.yaml"
+        },
+        {
+          "path": "output/by-country/clash-BG.yaml",
+          "node_count": 18,
+          "last_checked": "2026-12-27T17:36:45.826186Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-BG.yaml"
+        },
+        {
+          "path": "output/by-country/clash-BR.yaml",
+          "node_count": 7,
+          "last_checked": "2026-12-27T17:36:45.929980Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-BR.yaml"
+        },
+        {
+          "path": "output/by-country/clash-CA.yaml",
+          "node_count": 108,
+          "last_checked": "2026-12-27T17:36:46.073611Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-CA.yaml"
+        },
+        {
+          "path": "output/by-country/clash-CH.yaml",
+          "node_count": 108,
+          "last_checked": "2026-12-27T17:36:46.237194Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-CH.yaml"
+        },
+        {
+          "path": "output/by-country/clash-CL.yaml",
+          "node_count": 3,
+          "last_checked": "2026-12-27T17:36:46.315462Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-CL.yaml"
+        },
+        {
+          "path": "output/by-country/clash-CO.yaml",
+          "node_count": 6,
+          "last_checked": "2026-12-27T17:36:46.399004Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-CO.yaml"
+        },
+        {
+          "path": "output/by-country/clash-CZ.yaml",
+          "node_count": 4,
+          "last_checked": "2026-12-27T17:36:46.476675Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-CZ.yaml"
+        },
+        {
+          "path": "output/by-country/clash-DE.yaml",
+          "node_count": 265,
+          "last_checked": "2026-12-27T17:36:46.722789Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-DE.yaml"
+        },
+        {
+          "path": "output/by-country/clash-DK.yaml",
+          "node_count": 4,
+          "last_checked": "2026-12-27T17:36:46.830888Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-DK.yaml"
+        },
+        {
+          "path": "output/by-country/clash-EE.yaml",
+          "node_count": 10,
+          "last_checked": "2026-12-27T17:36:46.936741Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-EE.yaml"
+        },
+        {
+          "path": "output/by-country/clash-EG.yaml",
+          "node_count": 6,
+          "last_checked": "2026-12-27T17:36:47.054957Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-EG.yaml"
+        },
+        {
+          "path": "output/by-country/clash-ES.yaml",
+          "node_count": 64,
+          "last_checked": "2026-12-27T17:36:47.175052Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-ES.yaml"
+        },
+        {
+          "path": "output/by-country/clash-FI.yaml",
+          "node_count": 10,
+          "last_checked": "2026-12-27T17:36:47.268367Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-FI.yaml"
+        },
+        {
+          "path": "output/by-country/clash-FR.yaml",
+          "node_count": 144,
+          "last_checked": "2026-12-27T17:36:47.433341Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-FR.yaml"
+        },
+        {
+          "path": "output/by-country/clash-GB.yaml",
+          "node_count": 133,
+          "last_checked": "2026-12-27T17:36:47.617271Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-GB.yaml"
+        },
+        {
+          "path": "output/by-country/clash-GR.yaml",
+          "node_count": 3,
+          "last_checked": "2026-12-27T17:36:47.702010Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-GR.yaml"
+        },
+        {
+          "path": "output/by-country/clash-HK.yaml",
+          "node_count": 15,
+          "last_checked": "2026-12-27T17:36:47.781936Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-HK.yaml"
+        },
+        {
+          "path": "output/by-country/clash-HR.yaml",
+          "node_count": 6,
+          "last_checked": "2026-12-27T17:36:47.866044Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-HR.yaml"
+        },
+        {
+          "path": "output/by-country/clash-HU.yaml",
+          "node_count": 5,
+          "last_checked": "2026-12-27T17:36:47.969757Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-HU.yaml"
+        },
+        {
+          "path": "output/by-country/clash-ID.yaml",
+          "node_count": 4,
+          "last_checked": "2026-12-27T17:36:48.060966Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-ID.yaml"
+        },
+        {
+          "path": "output/by-country/clash-IE.yaml",
+          "node_count": 9,
+          "last_checked": "2026-12-27T17:36:48.151717Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-IE.yaml"
+        },
+        {
+          "path": "output/by-country/clash-IL.yaml",
+          "node_count": 7,
+          "last_checked": "2026-12-27T17:36:48.242932Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-IL.yaml"
+        },
+        {
+          "path": "output/by-country/clash-IN.yaml",
+          "node_count": 9,
+          "last_checked": "2026-12-27T17:36:48.321790Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-IN.yaml"
+        },
+        {
+          "path": "output/by-country/clash-IS.yaml",
+          "node_count": 9,
+          "last_checked": "2026-12-27T17:36:48.415263Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-IS.yaml"
+        },
+        {
+          "path": "output/by-country/clash-IT.yaml",
+          "node_count": 81,
+          "last_checked": "2026-12-27T17:36:48.529833Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-IT.yaml"
+        },
+        {
+          "path": "output/by-country/clash-JP.yaml",
+          "node_count": 63,
+          "last_checked": "2026-12-27T17:36:48.656315Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-JP.yaml"
+        },
+        {
+          "path": "output/by-country/clash-KH.yaml",
+          "node_count": 5,
+          "last_checked": "2026-12-27T17:36:48.739428Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-KH.yaml"
+        },
+        {
+          "path": "output/by-country/clash-KR.yaml",
+          "node_count": 24,
+          "last_checked": "2026-12-27T17:36:48.840320Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-KR.yaml"
+        },
+        {
+          "path": "output/by-country/clash-KZ.yaml",
+          "node_count": 1,
+          "last_checked": "2026-12-27T17:36:48.927096Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-KZ.yaml"
+        },
+        {
+          "path": "output/by-country/clash-LK.yaml",
+          "node_count": 6,
+          "last_checked": "2026-12-27T17:36:49.025837Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-LK.yaml"
+        },
+        {
+          "path": "output/by-country/clash-LT.yaml",
+          "node_count": 14,
+          "last_checked": "2026-12-27T17:36:49.138527Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-LT.yaml"
+        },
+        {
+          "path": "output/by-country/clash-LU.yaml",
+          "node_count": 8,
+          "last_checked": "2026-12-27T17:36:49.237545Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-LU.yaml"
+        },
+        {
+          "path": "output/by-country/clash-LV.yaml",
+          "node_count": 6,
+          "last_checked": "2026-12-27T17:36:49.327374Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-LV.yaml"
+        },
+        {
+          "path": "output/by-country/clash-MD.yaml",
+          "node_count": 7,
+          "last_checked": "2026-12-27T17:36:49.434892Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-MD.yaml"
+        },
+        {
+          "path": "output/by-country/clash-MX.yaml",
+          "node_count": 13,
+          "last_checked": "2026-12-27T17:36:49.528722Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-MX.yaml"
+        },
+        {
+          "path": "output/by-country/clash-MY.yaml",
+          "node_count": 4,
+          "last_checked": "2026-12-27T17:36:49.616545Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-MY.yaml"
+        },
+        {
+          "path": "output/by-country/clash-NG.yaml",
+          "node_count": 3,
+          "last_checked": "2026-12-27T17:36:49.704471Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-NG.yaml"
+        },
+        {
+          "path": "output/by-country/clash-NL.yaml",
+          "node_count": 131,
+          "last_checked": "2026-12-27T17:36:49.861371Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-NL.yaml"
+        },
+        {
+          "path": "output/by-country/clash-NO.yaml",
+          "node_count": 11,
+          "last_checked": "2026-12-27T17:36:49.958564Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-NO.yaml"
+        },
+        {
+          "path": "output/by-country/clash-NP.yaml",
+          "node_count": 6,
+          "last_checked": "2026-12-27T17:36:50.040113Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-NP.yaml"
+        },
+        {
+          "path": "output/by-country/clash-NZ.yaml",
+          "node_count": 7,
+          "last_checked": "2026-12-27T17:36:50.125296Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-NZ.yaml"
+        },
+        {
+          "path": "output/by-country/clash-PE.yaml",
+          "node_count": 5,
+          "last_checked": "2026-12-27T17:36:50.218231Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-PE.yaml"
+        },
+        {
+          "path": "output/by-country/clash-PH.yaml",
+          "node_count": 6,
+          "last_checked": "2026-12-27T17:36:50.295709Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-PH.yaml"
+        },
+        {
+          "path": "output/by-country/clash-PL.yaml",
+          "node_count": 17,
+          "last_checked": "2026-12-27T17:36:50.391439Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-PL.yaml"
+        },
+        {
+          "path": "output/by-country/clash-PT.yaml",
+          "node_count": 6,
+          "last_checked": "2026-12-27T17:36:50.474217Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-PT.yaml"
+        },
+        {
+          "path": "output/by-country/clash-RO.yaml",
+          "node_count": 7,
+          "last_checked": "2026-12-27T17:36:50.549771Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-RO.yaml"
+        },
+        {
+          "path": "output/by-country/clash-RS.yaml",
+          "node_count": 6,
+          "last_checked": "2026-12-27T17:36:50.625352Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-RS.yaml"
+        },
+        {
+          "path": "output/by-country/clash-RU.yaml",
+          "node_count": 3,
+          "last_checked": "2026-12-27T17:36:50.693690Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-RU.yaml"
+        },
+        {
+          "path": "output/by-country/clash-SC.yaml",
+          "node_count": 1,
+          "last_checked": "2026-12-27T17:36:50.766554Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-SC.yaml"
+        },
+        {
+          "path": "output/by-country/clash-SE.yaml",
+          "node_count": 65,
+          "last_checked": "2026-12-27T17:36:50.902519Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-SE.yaml"
+        },
+        {
+          "path": "output/by-country/clash-SG.yaml",
+          "node_count": 71,
+          "last_checked": "2026-12-27T17:36:51.029499Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-SG.yaml"
+        },
+        {
+          "path": "output/by-country/clash-SK.yaml",
+          "node_count": 8,
+          "last_checked": "2026-12-27T17:36:51.120408Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-SK.yaml"
+        },
+        {
+          "path": "output/by-country/clash-TH.yaml",
+          "node_count": 8,
+          "last_checked": "2026-12-27T17:36:51.218720Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-TH.yaml"
+        },
+        {
+          "path": "output/by-country/clash-TJ.yaml",
+          "node_count": 7,
+          "last_checked": "2026-12-27T17:36:51.317534Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-TJ.yaml"
+        },
+        {
+          "path": "output/by-country/clash-TM.yaml",
+          "node_count": 7,
+          "last_checked": "2026-12-27T17:36:51.419979Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-TM.yaml"
+        },
+        {
+          "path": "output/by-country/clash-TR.yaml",
+          "node_count": 6,
+          "last_checked": "2026-12-27T17:36:51.563203Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-TR.yaml"
+        },
+        {
+          "path": "output/by-country/clash-TW.yaml",
+          "node_count": 9,
+          "last_checked": "2026-12-27T17:36:51.643702Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-TW.yaml"
+        },
+        {
+          "path": "output/by-country/clash-UA.yaml",
+          "node_count": 11,
+          "last_checked": "2026-12-27T17:36:51.739936Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-UA.yaml"
+        },
+        {
+          "path": "output/by-country/clash-US.yaml",
+          "node_count": 500,
+          "last_checked": "2026-12-27T17:36:52.848102Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-US.yaml"
+        },
+        {
+          "path": "output/by-country/clash-VN.yaml",
+          "node_count": 2,
+          "last_checked": "2026-12-27T17:36:52.933542Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-VN.yaml"
+        },
+        {
+          "path": "output/by-country/clash-ZA.yaml",
+          "node_count": 8,
+          "last_checked": "2026-12-27T17:36:53.015503Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/by-country/clash-ZA.yaml"
+        },
+        {
+          "path": "output/residential-by-country/clash-GB.yaml",
+          "node_count": 1,
+          "last_checked": "2026-12-27T17:36:53.094395Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/residential-by-country/clash-GB.yaml"
+        },
+        {
+          "path": "output/residential-by-country/clash-TW.yaml",
+          "node_count": 1,
+          "last_checked": "2026-12-27T17:36:53.193512Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/residential-by-country/clash-TW.yaml"
+        },
+        {
+          "path": "output/residential-by-country/clash-VN.yaml",
+          "node_count": 1,
+          "last_checked": "2026-12-27T17:36:53.263487Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/residential-by-country/clash-VN.yaml"
+        },
+        {
+          "path": "output/residential-clash.yaml",
+          "node_count": 3,
+          "last_checked": "2026-12-27T17:36:53.332171Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/residential-clash.yaml"
+        },
+        {
+          "path": "output/residential.txt",
+          "node_count": 3,
+          "last_checked": "2026-12-27T17:36:53.511403Z",
+          "url": "https://raw.githubusercontent.com/mrlau801/freesub-sub/main/output/residential.txt"
+        }
+      ],
+      "last_full_scan": "2026-12-27T17:37:01.057504Z",
+      "last_nodes_update": "2026-12-27T17:37:01.057539Z"
+    },
+    {
       "repository": "AriyanMLZM/github-v2ray-configs",
       "stars": 0,
       "forks": 0,
@@ -14983,7 +15427,7 @@
       "last_nodes_update": "2026-08-15T04:19:48.979177Z"
     }
   ],
-  "updated_at": "2026-12-27 10:49:13",
-  "total_whitelisted_repos": 76,
-  "total_cached_nodes": 85163
+  "updated_at": "2026-12-27 17:37:01",
+  "total_whitelisted_repos": 77,
+  "total_cached_nodes": 87415
 }
