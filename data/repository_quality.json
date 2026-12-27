@@ -2,91 +2,59 @@
   "repositories": [
     {
       "repository": "ermaozi/get_subscribe",
-      "stars": 9803,
+      "stars": 9805,
       "forks": 686,
       "extracted_nodes": 771,
-      "valid_nodes": 318,
+      "valid_nodes": 299,
       "quality_score": 100
     },
     {
       "repository": "hello-world-1989/cn-news",
-      "stars": 724,
+      "stars": 727,
       "forks": 33,
       "extracted_nodes": 14,
-      "valid_nodes": 6,
-      "quality_score": 100
-    },
-    {
-      "repository": "WLget/V2Ray_configs_64",
-      "stars": 322,
-      "forks": 25,
-      "extracted_nodes": 28,
-      "valid_nodes": 6,
+      "valid_nodes": 3,
       "quality_score": 100
     },
     {
       "repository": "looomix/Node-Configs",
-      "stars": 42,
+      "stars": 43,
       "forks": 5,
       "extracted_nodes": 3000,
-      "valid_nodes": 2339,
-      "quality_score": 78.6
+      "valid_nodes": 2434,
+      "quality_score": 79.4
     },
     {
       "repository": "marshall888666/free_clash_subscribe",
       "stars": 26,
       "forks": 2,
-      "extracted_nodes": 62,
-      "valid_nodes": 14,
+      "extracted_nodes": 60,
+      "valid_nodes": 13,
       "quality_score": 62.8
     },
     {
       "repository": "Leadaxe/singbox-launcher",
-      "stars": 758,
+      "stars": 759,
       "forks": 58,
       "extracted_nodes": 6,
       "valid_nodes": 0,
       "quality_score": 60
     },
     {
-      "repository": "VPSDance/ai-proxy-rules",
-      "stars": 928,
-      "forks": 60,
-      "extracted_nodes": 0,
-      "valid_nodes": 0,
-      "quality_score": 60
-    },
-    {
-      "repository": "limbopro/JichangTuijian",
-      "stars": 1050,
-      "forks": 20,
-      "extracted_nodes": 0,
-      "valid_nodes": 0,
-      "quality_score": 60.0
-    },
-    {
-      "repository": "v2raynnodes/clashfree",
-      "stars": 12,
-      "forks": 1,
-      "extracted_nodes": 1109,
-      "valid_nodes": 342,
-      "quality_score": 50.6
-    },
-    {
       "repository": "mirrorrepomagic/free-v2ray-public-list",
-      "stars": 5,
+      "stars": 6,
       "forks": 2,
       "extracted_nodes": 3000,
-      "valid_nodes": 1201,
-      "quality_score": 46.0
+      "valid_nodes": 1220,
+      "quality_score": 46.8
     },
     {
-      "repository": "nichecer/v2ray-node-share",
+      "repository": "myominn062-svg/mk-studio-vpn-service",
       "stars": 6,
-      "forks": 1,
-      "extracted_nodes": 72,
-      "valid_nodes": 39,
-      "quality_score": 45.8
+      "forks": 0,
+      "extracted_nodes": 3000,
+      "valid_nodes": 1229,
+      "quality_score": 44.8
     },
     {
       "repository": "rrzt/get_subscribe",
@@ -108,20 +76,28 @@
       "repository": "AriyanMLZM/github-v2ray-configs",
       "stars": 0,
       "forks": 0,
-      "extracted_nodes": 2145,
-      "valid_nodes": 736,
+      "extracted_nodes": 2158,
+      "valid_nodes": 574,
       "quality_score": 40.0
     },
     {
       "repository": "xzm1219311/node-pipeline",
       "stars": 0,
       "forks": 0,
-      "extracted_nodes": 1332,
-      "valid_nodes": 776,
+      "extracted_nodes": 1143,
+      "valid_nodes": 702,
       "quality_score": 40.0
     },
     {
-      "repository": "HenryAILabHQ/henry-mandarin-voice-starter-kit",
+      "repository": "hulibuld/free-nodes-daily",
+      "stars": 0,
+      "forks": 0,
+      "extracted_nodes": 678,
+      "valid_nodes": 463,
+      "quality_score": 40.0
+    },
+    {
+      "repository": "mohammadham/xray-pool-panel",
       "stars": 0,
       "forks": 0,
       "extracted_nodes": 0,
@@ -129,7 +105,7 @@
       "quality_score": 0.0
     },
     {
-      "repository": "Zuo-yan/dafeiyu-lite",
+      "repository": "listen80/react-easyx",
       "stars": 0,
       "forks": 0,
       "extracted_nodes": 0,
@@ -137,7 +113,7 @@
       "quality_score": 0.0
     },
     {
-      "repository": "andykme888/desktop-calendar-widget",
+      "repository": "Listen010/PaperCrane",
       "stars": 0,
       "forks": 0,
       "extracted_nodes": 0,
@@ -145,5 +121,5 @@
       "quality_score": 0.0
     }
   ],
-  "updated_at": "2026-12-27 03:19:48"
+  "updated_at": "2026-12-27 10:49:22"
 }

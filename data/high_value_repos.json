@@ -13105,6 +13105,48 @@
       "last_nodes_update": "2026-11-20T22:25:39.929443Z"
     },
     {
+      "repository": "hulibuld/free-nodes-daily",
+      "stars": 0,
+      "forks": 0,
+      "extracted_nodes": 678,
+      "valid_nodes": 0,
+      "quality_score": 0.0,
+      "node_files": [
+        {
+          "path": "output/base64.txt",
+          "node_count": 73,
+          "last_checked": "2026-12-27T10:49:08.410500Z",
+          "url": "https://raw.githubusercontent.com/hulibuld/free-nodes-daily/main/output/base64.txt"
+        },
+        {
+          "path": "output/clash.yaml",
+          "node_count": 73,
+          "last_checked": "2026-12-27T10:49:08.542408Z",
+          "url": "https://raw.githubusercontent.com/hulibuld/free-nodes-daily/main/output/clash.yaml"
+        },
+        {
+          "path": "output/full_base64.txt",
+          "node_count": 300,
+          "last_checked": "2026-12-27T10:49:08.649792Z",
+          "url": "https://raw.githubusercontent.com/hulibuld/free-nodes-daily/main/output/full_base64.txt"
+        },
+        {
+          "path": "output/full_clash.yaml",
+          "node_count": 300,
+          "last_checked": "2026-12-27T10:49:08.856299Z",
+          "url": "https://raw.githubusercontent.com/hulibuld/free-nodes-daily/main/output/full_clash.yaml"
+        },
+        {
+          "path": "output/plain.txt",
+          "node_count": 73,
+          "last_checked": "2026-12-27T10:49:09.100147Z",
+          "url": "https://raw.githubusercontent.com/hulibuld/free-nodes-daily/main/output/plain.txt"
+        }
+      ],
+      "last_full_scan": "2026-12-27T10:49:13.444243Z",
+      "last_nodes_update": "2026-12-27T10:49:13.444263Z"
+    },
+    {
       "repository": "ermaozi/get_subscribe",
       "stars": 9781,
       "forks": 687,
@@ -14941,7 +14983,7 @@
       "last_nodes_update": "2026-08-15T04:19:48.979177Z"
     }
   ],
-  "updated_at": "2026-12-27 03:19:32",
-  "total_whitelisted_repos": 75,
-  "total_cached_nodes": 84485
+  "updated_at": "2026-12-27 10:49:13",
+  "total_whitelisted_repos": 76,
+  "total_cached_nodes": 85163
 }
