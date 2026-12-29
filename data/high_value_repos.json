@@ -14719,6 +14719,48 @@
       "last_nodes_update": "2026-12-22T21:10:03.474660Z"
     },
     {
+      "repository": "badhope/nodepulse",
+      "stars": 1,
+      "forks": 0,
+      "extracted_nodes": 352,
+      "valid_nodes": 0,
+      "quality_score": 0.0,
+      "node_files": [
+        {
+          "path": "site/clash-lite.yaml",
+          "node_count": 30,
+          "last_checked": "2026-12-29T00:21:02.897661Z",
+          "url": "https://raw.githubusercontent.com/badhope/nodepulse/main/site/clash-lite.yaml"
+        },
+        {
+          "path": "site/clash-pure.yaml",
+          "node_count": 67,
+          "last_checked": "2026-12-29T00:21:03.063979Z",
+          "url": "https://raw.githubusercontent.com/badhope/nodepulse/main/site/clash-pure.yaml"
+        },
+        {
+          "path": "site/clash-stable.yaml",
+          "node_count": 76,
+          "last_checked": "2026-12-29T00:21:03.232675Z",
+          "url": "https://raw.githubusercontent.com/badhope/nodepulse/main/site/clash-stable.yaml"
+        },
+        {
+          "path": "site/clash.yaml",
+          "node_count": 176,
+          "last_checked": "2026-12-29T00:21:03.468754Z",
+          "url": "https://raw.githubusercontent.com/badhope/nodepulse/main/site/clash.yaml"
+        },
+        {
+          "path": "site/v2ray.txt",
+          "node_count": 176,
+          "last_checked": "2026-12-29T00:21:04.031478Z",
+          "url": "https://raw.githubusercontent.com/badhope/nodepulse/main/site/v2ray.txt"
+        }
+      ],
+      "last_full_scan": "2026-12-29T00:21:09.209768Z",
+      "last_nodes_update": "2026-12-29T00:21:09.209801Z"
+    },
+    {
       "repository": "LancelotRar/free-subs",
       "stars": 41,
       "forks": 5,
@@ -15427,7 +15469,7 @@
       "last_nodes_update": "2026-08-15T04:19:48.979177Z"
     }
   ],
-  "updated_at": "2026-12-28 12:39:57",
-  "total_whitelisted_repos": 77,
-  "total_cached_nodes": 87415
+  "updated_at": "2026-12-29 00:21:09",
+  "total_whitelisted_repos": 78,
+  "total_cached_nodes": 87767
 }
