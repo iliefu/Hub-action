@@ -14893,6 +14893,24 @@
       "last_nodes_update": "2026-11-05T00:37:47.847976Z"
     },
     {
+      "repository": "farojen212-collab/sv-vpn",
+      "stars": 1,
+      "forks": 0,
+      "extracted_nodes": 180,
+      "valid_nodes": 0,
+      "quality_score": 0.0,
+      "node_files": [
+        {
+          "path": "assets/free/shadowmere_seed.json",
+          "node_count": 186,
+          "last_checked": "2026-12-30T18:50:57.410053Z",
+          "url": "https://raw.githubusercontent.com/farojen212-collab/sv-vpn/main/assets/free/shadowmere_seed.json"
+        }
+      ],
+      "last_full_scan": "2026-12-30T18:51:18.325544Z",
+      "last_nodes_update": "2026-12-30T18:51:18.325570Z"
+    },
+    {
       "repository": "shaoyouvip/free",
       "stars": 998,
       "forks": 87,
@@ -15355,7 +15373,7 @@
       "last_nodes_update": "2026-08-15T04:19:48.979177Z"
     }
   ],
-  "updated_at": "2026-12-30 11:26:23",
-  "total_whitelisted_repos": 78,
-  "total_cached_nodes": 87911
+  "updated_at": "2026-12-30 18:51:18",
+  "total_whitelisted_repos": 79,
+  "total_cached_nodes": 88091
 }
