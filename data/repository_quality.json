@@ -2,34 +2,34 @@
   "repositories": [
     {
       "repository": "MohammadBahemmat/V2ray-Collector",
-      "stars": 99,
+      "stars": 100,
       "forks": 85,
-      "extracted_nodes": 517,
-      "valid_nodes": 63,
+      "extracted_nodes": 925,
+      "valid_nodes": 115,
       "quality_score": 100
     },
     {
       "repository": "ermaozi/get_subscribe",
-      "stars": 9848,
+      "stars": 9868,
       "forks": 688,
       "extracted_nodes": 761,
-      "valid_nodes": 290,
+      "valid_nodes": 267,
       "quality_score": 100
     },
     {
-      "repository": "lanzm/MetaFetch",
-      "stars": 87,
-      "forks": 15,
-      "extracted_nodes": 502,
-      "valid_nodes": 289,
-      "quality_score": 95.0
+      "repository": "hello-world-1989/cn-news",
+      "stars": 736,
+      "forks": 33,
+      "extracted_nodes": 14,
+      "valid_nodes": 6,
+      "quality_score": 100
     },
     {
       "repository": "mohamadfg-dev/telegram-v2ray-configs-collector",
       "stars": 101,
       "forks": 8,
-      "extracted_nodes": 358,
-      "valid_nodes": 44,
+      "extracted_nodes": 356,
+      "valid_nodes": 40,
       "quality_score": 88.0
     },
     {
@@ -37,20 +37,12 @@
       "stars": 46,
       "forks": 6,
       "extracted_nodes": 3000,
-      "valid_nodes": 2292,
+      "valid_nodes": 2288,
       "quality_score": 82.8
     },
     {
-      "repository": "marshall888666/free_clash_subscribe",
-      "stars": 28,
-      "forks": 2,
-      "extracted_nodes": 63,
-      "valid_nodes": 11,
-      "quality_score": 64.4
-    },
-    {
       "repository": "Leadaxe/singbox-launcher",
-      "stars": 766,
+      "stars": 767,
       "forks": 59,
       "extracted_nodes": 6,
       "valid_nodes": 0,
@@ -69,7 +61,7 @@
       "stars": 6,
       "forks": 2,
       "extracted_nodes": 3000,
-      "valid_nodes": 1310,
+      "valid_nodes": 1301,
       "quality_score": 46.8
     },
     {
@@ -77,15 +69,23 @@
       "stars": 4,
       "forks": 1,
       "extracted_nodes": 3000,
-      "valid_nodes": 2882,
+      "valid_nodes": 2872,
       "quality_score": 44.2
+    },
+    {
+      "repository": "g-star1024/my-clash-subscribe",
+      "stars": 1,
+      "forks": 0,
+      "extracted_nodes": 147,
+      "valid_nodes": 133,
+      "quality_score": 40.8
     },
     {
       "repository": "AriyanMLZM/github-v2ray-configs",
       "stars": 1,
       "forks": 0,
-      "extracted_nodes": 2138,
-      "valid_nodes": 619,
+      "extracted_nodes": 2149,
+      "valid_nodes": 659,
       "quality_score": 40.8
     },
     {
@@ -108,20 +108,20 @@
       "repository": "xzm1219311/node-pipeline",
       "stars": 0,
       "forks": 0,
-      "extracted_nodes": 1038,
-      "valid_nodes": 650,
+      "extracted_nodes": 1102,
+      "valid_nodes": 677,
       "quality_score": 40.0
     },
     {
-      "repository": "DoctorLai/chinese_pinyin",
-      "stars": 4,
-      "forks": 2,
-      "extracted_nodes": 0,
-      "valid_nodes": 0,
-      "quality_score": 5.2
+      "repository": "hulibuld/free-nodes-daily",
+      "stars": 0,
+      "forks": 0,
+      "extracted_nodes": 707,
+      "valid_nodes": 599,
+      "quality_score": 40.0
     },
     {
-      "repository": "metanoetes/stet",
+      "repository": "sdhjl2000/warp-config",
       "stars": 0,
       "forks": 0,
       "extracted_nodes": 0,
@@ -129,7 +129,39 @@
       "quality_score": 0.0
     },
     {
-      "repository": "larxgupaexvhjo4-spec/couple-home-workout",
+      "repository": "buxiangxiedaimacao/einvoice-xml-ledger",
+      "stars": 0,
+      "forks": 0,
+      "extracted_nodes": 0,
+      "valid_nodes": 0,
+      "quality_score": 0.0
+    },
+    {
+      "repository": "Alllynnn/lark-dev-cli",
+      "stars": 0,
+      "forks": 0,
+      "extracted_nodes": 0,
+      "valid_nodes": 0,
+      "quality_score": 0.0
+    },
+    {
+      "repository": "Jackyclearliu/ComfyUI-TopazStarlight",
+      "stars": 0,
+      "forks": 0,
+      "extracted_nodes": 0,
+      "valid_nodes": 0,
+      "quality_score": 0.0
+    },
+    {
+      "repository": "Meteor-XX20/codetree-reader",
+      "stars": 0,
+      "forks": 0,
+      "extracted_nodes": 0,
+      "valid_nodes": 0,
+      "quality_score": 0.0
+    },
+    {
+      "repository": "deepfry666/clash-rules",
       "stars": 0,
       "forks": 0,
       "extracted_nodes": 0,
@@ -137,5 +169,5 @@
       "quality_score": 0.0
     }
   ],
-  "updated_at": "2026-12-30 01:01:28"
+  "updated_at": "2026-12-30 11:26:35"
 }
