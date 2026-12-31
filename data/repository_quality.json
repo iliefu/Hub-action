@@ -4,38 +4,46 @@
       "repository": "MohammadBahemmat/V2ray-Collector",
       "stars": 100,
       "forks": 85,
-      "extracted_nodes": 1079,
-      "valid_nodes": 190,
+      "extracted_nodes": 907,
+      "valid_nodes": 156,
       "quality_score": 100
     },
     {
       "repository": "ermaozi/get_subscribe",
-      "stars": 9882,
+      "stars": 9885,
       "forks": 690,
-      "extracted_nodes": 654,
-      "valid_nodes": 215,
+      "extracted_nodes": 651,
+      "valid_nodes": 219,
       "quality_score": 100
     },
     {
-      "repository": "hello-world-1989/cn-news",
-      "stars": 738,
-      "forks": 33,
-      "extracted_nodes": 14,
-      "valid_nodes": 5,
-      "quality_score": 100
+      "repository": "mohamadfg-dev/telegram-v2ray-configs-collector",
+      "stars": 101,
+      "forks": 8,
+      "extracted_nodes": 353,
+      "valid_nodes": 36,
+      "quality_score": 88.0
     },
     {
       "repository": "looomix/Node-Configs",
       "stars": 47,
       "forks": 6,
       "extracted_nodes": 3000,
-      "valid_nodes": 2353,
+      "valid_nodes": 2346,
       "quality_score": 83.6
     },
     {
-      "repository": "wenxig/alvin9999-sub",
-      "stars": 378,
-      "forks": 44,
+      "repository": "marshall888666/free_clash_subscribe",
+      "stars": 28,
+      "forks": 2,
+      "extracted_nodes": 60,
+      "valid_nodes": 11,
+      "quality_score": 64.4
+    },
+    {
+      "repository": "WLget/V2Ray_configs_64",
+      "stars": 323,
+      "forks": 25,
       "extracted_nodes": 3,
       "valid_nodes": 0,
       "quality_score": 60
@@ -45,31 +53,31 @@
       "stars": 7,
       "forks": 2,
       "extracted_nodes": 3000,
-      "valid_nodes": 1293,
+      "valid_nodes": 1311,
       "quality_score": 47.6
     },
     {
       "repository": "huiwin/NodeCollection",
       "stars": 4,
       "forks": 1,
-      "extracted_nodes": 2226,
-      "valid_nodes": 2158,
+      "extracted_nodes": 2219,
+      "valid_nodes": 2155,
       "quality_score": 44.2
     },
     {
       "repository": "AriyanMLZM/github-v2ray-configs",
       "stars": 2,
       "forks": 0,
-      "extracted_nodes": 1956,
-      "valid_nodes": 450,
+      "extracted_nodes": 1963,
+      "valid_nodes": 553,
       "quality_score": 41.6
     },
     {
       "repository": "g-star1024/my-clash-subscribe",
       "stars": 1,
       "forks": 0,
-      "extracted_nodes": 149,
-      "valid_nodes": 144,
+      "extracted_nodes": 145,
+      "valid_nodes": 142,
       "quality_score": 40.8
     },
     {
@@ -92,76 +100,20 @@
       "repository": "xzm1219311/node-pipeline",
       "stars": 0,
       "forks": 0,
-      "extracted_nodes": 1224,
-      "valid_nodes": 750,
+      "extracted_nodes": 1174,
+      "valid_nodes": 728,
       "quality_score": 40.0
     },
     {
-      "repository": "hulibuld/free-nodes-daily",
-      "stars": 0,
-      "forks": 0,
-      "extracted_nodes": 701,
-      "valid_nodes": 600,
-      "quality_score": 40.0
-    },
-    {
-      "repository": "Dunlebudore/Axiom",
-      "stars": 3,
+      "repository": "Badgertronics/mahsaNG-desktop",
+      "stars": 2,
       "forks": 0,
       "extracted_nodes": 0,
       "valid_nodes": 0,
-      "quality_score": 2.4
+      "quality_score": 1.6
     },
     {
-      "repository": "farojen212-collab/sv-vpn",
-      "stars": 1,
-      "forks": 0,
-      "extracted_nodes": 180,
-      "valid_nodes": 0,
-      "quality_score": 0.8
-    },
-    {
-      "repository": "2061005728lyw-rgb/clash-node-curator",
-      "stars": 1,
-      "forks": 0,
-      "extracted_nodes": 0,
-      "valid_nodes": 0,
-      "quality_score": 0.8
-    },
-    {
-      "repository": "netfly/SSHConf",
-      "stars": 0,
-      "forks": 0,
-      "extracted_nodes": 0,
-      "valid_nodes": 0,
-      "quality_score": 0.0
-    },
-    {
-      "repository": "Liparu/hanjink",
-      "stars": 0,
-      "forks": 0,
-      "extracted_nodes": 0,
-      "valid_nodes": 0,
-      "quality_score": 0.0
-    },
-    {
-      "repository": "nstdata-ai/nstdata-vercel-connect",
-      "stars": 0,
-      "forks": 0,
-      "extracted_nodes": 0,
-      "valid_nodes": 0,
-      "quality_score": 0.0
-    },
-    {
-      "repository": "suzhe-ai/ai-subscription-billing-guide",
-      "stars": 0,
-      "forks": 0,
-      "extracted_nodes": 0,
-      "valid_nodes": 0,
-      "quality_score": 0.0
-    },
-    {
-      "repository": "echocc00/hr-p",
+      "repository": "allenjy/SkiffProxy",
       "stars": 0,
       "forks": 0,
       "extracted_nodes": 0,
@@ -169,5 +121,5 @@
       "quality_score": 0.0
     }
   ],
-  "updated_at": "2026-12-31 11:44:35"
+  "updated_at": "2026-12-31 19:13:25"
 }
