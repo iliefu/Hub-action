@@ -1,4 +1,61 @@
 {
-  "repositories": [],
-  "updated_at": "2027-01-01 19:21:05"
+  "repositories": [
+    {
+      "repository": "MohammadBahemmat/V2ray-Collector",
+      "stars": 100,
+      "forks": 85,
+      "extracted_nodes": 1270,
+      "valid_nodes": 146,
+      "quality_score": 100
+    },
+    {
+      "repository": "hello-world-1989/cn-news",
+      "stars": 739,
+      "forks": 33,
+      "extracted_nodes": 14,
+      "valid_nodes": 6,
+      "quality_score": 100
+    },
+    {
+      "repository": "nichecer/v2ray-node-share",
+      "stars": 10,
+      "forks": 1,
+      "extracted_nodes": 31,
+      "valid_nodes": 9,
+      "quality_score": 49.0
+    },
+    {
+      "repository": "mirrorrepomagic/free-v2ray-public-list",
+      "stars": 7,
+      "forks": 2,
+      "extracted_nodes": 3000,
+      "valid_nodes": 1306,
+      "quality_score": 47.6
+    },
+    {
+      "repository": "AriyanMLZM/github-v2ray-configs",
+      "stars": 2,
+      "forks": 0,
+      "extracted_nodes": 1733,
+      "valid_nodes": 404,
+      "quality_score": 41.6
+    },
+    {
+      "repository": "xwdeshenghuo/ai-subscription-price-compare",
+      "stars": 0,
+      "forks": 0,
+      "extracted_nodes": 0,
+      "valid_nodes": 0,
+      "quality_score": 0.0
+    },
+    {
+      "repository": "shenjiu211/TideRig",
+      "stars": 0,
+      "forks": 0,
+      "extracted_nodes": 0,
+      "valid_nodes": 0,
+      "quality_score": 0.0
+    }
+  ],
+  "updated_at": "2027-01-02 00:59:06"
 }
